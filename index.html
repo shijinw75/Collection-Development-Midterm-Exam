@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>館藏發展／圖書資訊學 考古題作答遊戲</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Inter", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Custom scrollbar for year pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .option-card {
+      transition: all 0.15s ease;
+    }
+    .option-card:active {
+      transform: scale(0.995);
+    }
+    .fade-in {
+      animation: fadeIn 0.25s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .drop-active {
+      outline: 3px dashed #4f46e5;
+      outline-offset: -6px;
+      background-color: #eef2ff !important;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.top-0{top:0px}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mb-5{margin-bottom:1.25rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:0.125rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-\[240px\]{min-width:240px}.max-w-4xl{max-width:56rem}.max-w-full{max-width:100%}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-2{--tw-translate-y:0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-400\/30{border-color:rgb(129 140 248 / 0.3)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-500\/30{background-color:rgb(99 102 241 / 0.3)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-indigo-600\/10{background-color:rgb(79 70 229 / 0.1)}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-indigo-50{--tw-gradient-from:#eef2ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(238 242 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-sky-50{--tw-gradient-to:#f0f9ff var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-8{padding-bottom:2rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-indigo-600\/20{--tw-shadow-color:rgb(79 70 229 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:hidden{display:none}.sm\:w-auto{width:auto}.sm\:max-w-\[65\%\]{max-width:65%}.sm\:grid-cols-10{grid-template-columns:repeat(10, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-2{gap:0.5rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}</style></head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-4xl mx-auto px-3 sm:px-5 py-3">
+      <!-- Top Row: Title + Actions -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
+            題
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-bold text-slate-800 leading-tight">館藏發展／圖書資訊學 考古題作答遊戲</h1>
+            <p id="header-subtitle" class="text-xs text-slate-500">載入中...</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <input id="file-input" type="file" accept=".html,.htm" class="hidden">
+          <button id="btn-import" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 transition cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+            <span>匯入完整題庫 HTML</span>
+          </button>
+          <button id="btn-export" type="button" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-emerald-600 text-white hover:bg-emerald-700 shadow-sm transition cursor-pointer" title="將目前所有年份打包成單一離線 HTML 檔">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            <span class="hidden sm:inline">下載獨立離線 HTML 遊戲檔</span>
+            <span class="sm:hidden">下載離線版</span>
+          </button>
+          <button id="btn-reset-bank" type="button" class="hidden px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-500 hover:text-rose-600 hover:bg-rose-50 border border-slate-200 transition cursor-pointer" title="清除瀏覽器暫存題庫">
+            重設
+          </button>
+        </div>
+      </div>
+
+      <!-- Second Row: Year Selector (Dropdown + Quick Pills) -->
+      <div class="flex items-center gap-2 mb-2.5">
+        <select id="year-select" aria-label="選擇考卷年份" class="shrink-0 text-sm font-semibold bg-slate-100 border border-slate-300 text-slate-800 rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer">
+        </select>
+        <div id="year-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 flex-1">
+        </div>
+      </div>
+
+      <!-- Third Row: Exam Info + Progress Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 mb-1.5">
+        <div id="exam-meta" class="truncate max-w-full sm:max-w-[65%] font-medium"></div>
+        <div class="flex items-center gap-3 shrink-0 ml-auto">
+          <span id="timer-display" class="font-mono text-slate-500">00:00</span>
+          <span id="progress-text" class="font-semibold text-indigo-700">已作答 0 / 25 題</span>
+        </div>
+      </div>
+      <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+        <div id="progress-bar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-3 sm:px-5 py-5 space-y-5">
+
+    <!-- Import Hint Banner (Shown when only 1 year is loaded) -->
+    <div id="import-banner" class="hidden bg-gradient-to-r from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600/10 text-indigo-600 flex items-center justify-center shrink-0 mt-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+        </div>
+        <div class="text-sm text-slate-700">
+          <p class="font-bold text-slate-800 mb-0.5">目前為 115 年示範考卷（25 題）</p>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            點擊上方「<strong>匯入完整題庫 HTML</strong>」或直接將 <code class="bg-white px-1.5 py-0.5 rounded border border-indigo-200 text-indigo-700 text-xs">館藏發展_圖書資訊學_選擇題總整理.html</code> 拖曳至此視窗，即可瞬間解鎖 <strong>95–115 年全 20 份考卷（500 題）</strong>，並可一鍵下載成永久離線單一 HTML 遊戲檔！
+          </p>
+        </div>
+      </div>
+      <button id="btn-banner-import" type="button" class="shrink-0 px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm transition cursor-pointer">
+        立即匯入題庫
+      </button>
+    </div>
+
+    <!-- Score Summary Card (Shown after submission) -->
+    <section id="result-summary" class="hidden fade-in bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden">
+      <div class="bg-slate-800 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span id="result-mode-badge" class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-500/30 text-indigo-200 border border-indigo-400/30 mb-1">測驗完成</span>
+          <h2 id="result-title" class="text-lg sm:text-xl font-bold">115 年 成績報告</h2>
+        </div>
+        <div class="text-right">
+          <div class="text-xs text-slate-300">總分（滿分 100）</div>
+          <div id="result-score" class="text-3xl sm:text-4xl font-extrabold text-amber-300 leading-none mt-0.5">0</div>
+        </div>
+      </div>
+
+      <div class="p-5">
+        <div class="grid grid-cols-3 gap-3 mb-5">
+          <div class="bg-slate-50 rounded-xl p-3 text-center border border-slate-200/80">
+            <div class="text-xs text-slate-500 mb-1">答對題數</div>
+            <div id="result-correct" class="text-lg sm:text-xl font-bold text-emerald-600">0 / 25</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 text-center border border-slate-200/80">
+            <div class="text-xs text-slate-500 mb-1">正確率</div>
+            <div id="result-accuracy" class="text-lg sm:text-xl font-bold text-indigo-600">0%</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 text-center border border-slate-200/80">
+            <div class="text-xs text-slate-500 mb-1">作答耗時</div>
+            <div id="result-time" class="text-lg sm:text-xl font-bold text-slate-700 font-mono">00:00</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100">
+          <!-- Review Filter Tabs -->
+          <div class="inline-flex bg-slate-100 p-1 rounded-xl">
+            <button id="tab-wrong" type="button" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
+              只看錯題 (0 題)
+            </button>
+            <button id="tab-all" type="button" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
+              檢視全部題目 (25 題)
+            </button>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-retry-wrong" type="button" class="hidden px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-600 text-white hover:bg-rose-700 shadow-sm transition cursor-pointer">
+              只重練這次的錯題（重新洗牌）
+            </button>
+            <button id="btn-retry-all" type="button" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm transition cursor-pointer">
+              重新測驗本年份（重新洗牌）
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Control Bar (During Quiz) -->
+    <div id="quiz-controls" class="flex flex-wrap items-center justify-between gap-2 bg-white rounded-xl border border-slate-200 px-4 py-2.5 shadow-sm">
+      <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-600">
+        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-medium">
+          🔀 題目與選項已隨機洗牌
+        </span>
+        <span id="practice-wrong-badge" class="hidden px-2 py-0.5 rounded-md bg-rose-100 text-rose-700 font-semibold">
+          錯題重練模式
+        </span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="btn-toggle-nav" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+          題號總覽
+        </button>
+        <button id="btn-reshuffle" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+          重新洗牌
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Question Navigator -->
+    <div id="question-nav-panel" class="hidden bg-white rounded-2xl border border-slate-200 p-4 shadow-sm fade-in">
+      <div class="flex items-center justify-between mb-2.5">
+        <span class="text-xs font-bold text-slate-600">快速跳題（藍色＝已作答、灰框＝未作答）</span>
+        <button id="btn-jump-unanswered" type="button" class="text-xs font-semibold text-indigo-600 hover:underline cursor-pointer">跳至下一題未作答</button>
+      </div>
+      <div id="question-nav-grid" class="grid grid-cols-5 sm:grid-cols-10 gap-1.5"></div>
+    </div>
+
+    <!-- Questions List Container -->
+    <div id="questions-container" class="space-y-4"></div>
+
+    <!-- Perfect Score Empty State when "Only Wrong" tab is active -->
+    <div id="perfect-banner" class="hidden bg-emerald-50 border border-emerald-200 rounded-2xl p-8 text-center fade-in">
+      <div class="text-4xl mb-2">🎉</div>
+      <h3 class="text-lg font-bold text-emerald-800 mb-1">太神啦！本回測驗全部答對！</h3>
+      <p class="text-sm text-emerald-700">沒有任何錯題，你可以切換至「檢視全部題目」複習，或挑選其他年份繼續挑戰。</p>
+    </div>
+
+    <!-- Bottom Submit Bar -->
+    <div id="submit-bar" class="pt-2 pb-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+      <button id="btn-submit" type="button" class="w-full sm:w-auto min-w-[240px] px-8 py-3.5 rounded-2xl text-base font-bold bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg shadow-indigo-600/20 transition cursor-pointer">
+        交卷看成績
+      </button>
+    </div>
+
+  </main>
+
+  <!-- Custom Confirmation Modal (No native alert/confirm) -->
+  <div id="modal-overlay" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200 fade-in">
+      <h3 id="modal-title" class="text-lg font-bold text-slate-800 mb-2">提示</h3>
+      <p id="modal-message" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+      <div id="modal-actions" class="flex items-center justify-end gap-2"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-2">
+    <div id="toast-inner" class="bg-slate-800 text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+      <span id="toast-text"></span>
+    </div>
+  </div>
+
+  <!-- Embedded Question Bank Data -->
+  <script id="embedded-bank-script">
+    window.__EMBEDDED_BANK__ = /*__BANK_START__*/[{"id":"y115","year":"115 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2412｜25 題","questions":[{"origNum":"1","stem":"關於資訊科學（Information Science）的意涵，下列敘述何者較不適宜？","tag":"","orig":"","options":[{"text":"資訊科學是研究資訊技術的學門","isCorrect":true},{"text":"資訊科學的前身包含目錄學與文獻學","isCorrect":false},{"text":"資訊科學研究範圍包括資訊的性質及行為","isCorrect":false},{"text":"資訊科學是關於資訊起源、庋藏、組織、儲存、檢索、傳遞和運用之知識總體","isCorrect":false}]},{"origNum":"2","stem":"資訊科學的興起可追溯自那個時期？","tag":"","orig":"","options":[{"text":"啟蒙運動時期","isCorrect":false},{"text":"工業革命時期","isCorrect":false},{"text":"第一次世界大戰時期","isCorrect":false},{"text":"第二次世界大戰時期","isCorrect":true}]},{"origNum":"3","stem":"研究調查中採用的A/B 測試（A/B test），在充分控制干擾條件的環境下，將受試者隨機分派到不同實驗狀況的小組來進行實驗處理，其中接受實驗操弄的小組稱為：","tag":"","orig":"","options":[{"text":"對照組","isCorrect":false},{"text":"執行組","isCorrect":false},{"text":"實驗組","isCorrect":true},{"text":"隨機組","isCorrect":false}]},{"origNum":"4","stem":"下列所敘述的狀況，那些符合我國著作權法之規定？<br>①考量學生準備研究所入學考試需要，館員可蒐集各校考古題，按照學科主題置於圖書館網頁，供學生參考<br>②為了解館藏利用狀況，館長責成館員了解校內教師發表著作引用館藏資料的情況，並撰寫報告。完成後，館長將其公開於圖書館發行的電子報上<br>③圖書館想將校內教師著作數位化，並收錄於機構典藏系統，提供有興趣的研究者取用下載。其中部分文獻為多位作者共同著作。圖書館只需要取得其中一位作者同意，即可將資料數位化後，置於機構典藏平台提供全文下載及引用<br>④考量學生學習需求，大學圖書館可以提供學校選課同學教師指定閱讀期刊文章複印服務，每人以一份為限","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":true},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]},{"origNum":"5","stem":"圖書館書目系統遭不明原因入侵，導致書目資料被竄改的第三級資通安全事件。下列處置程序何者正確？","tag":"","orig":"","options":[{"text":"應在2 小時內向指定機關通報資通安全事件","isCorrect":false},{"text":"應在10 小時內完成資安事件等級審核","isCorrect":false},{"text":"應在70 小時內完成損害控制復原作業","isCorrect":false},{"text":"損害控制完成後1 個月內送交事件調查報告","isCorrect":true}]},{"origNum":"6","stem":"下列何者不適宜用來評估網路資源的品質？","tag":"","orig":"","options":[{"text":"資料新穎性","isCorrect":false},{"text":"資料可下載","isCorrect":true},{"text":"資料正確性","isCorrect":false},{"text":"作者權威性","isCorrect":false}]},{"origNum":"7","stem":"依照我國「圖書館設立及營運標準」，專業人員占圖書館工作人員比率係依下列何者訂定？","tag":"","orig":"","options":[{"text":"圖書館類型","isCorrect":true},{"text":"圖書館館藏規模","isCorrect":false},{"text":"圖書館空間大小","isCorrect":false},{"text":"圖書館服務人口數","isCorrect":false}]},{"origNum":"8","stem":"根據中文圖書分類法，《XML 在圖書館的應用》一書分入下列何類最適宜？","tag":"","orig":"","options":[{"text":"總類","isCorrect":true},{"text":"社會科學類","isCorrect":false},{"text":"應用科學類","isCorrect":false},{"text":"自然科學類","isCorrect":false}]},{"origNum":"9","stem":"下列何者不是記述編目的主要特質？","tag":"","orig":"","options":[{"text":"關心的是圖書的智識內容","isCorrect":true},{"text":"關心的是圖書的實質載體","isCorrect":false},{"text":"各部分書目記錄之編製謂之分析","isCorrect":false},{"text":"對圖書的實體特徵提供描述","isCorrect":false}]},{"origNum":"10","stem":"參考館員盡力協助讀者查找所需資料，但部分類型的問題不宜提供答案。下列何者屬於不宜提供答案的範圍內？①協助查找法律主題的資料 ②指引人生方向與感情相關問題 ③代為鑑定藝術品所具有的價值 ④建議治療特殊病徵的醫療方式","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":false},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":true}]},{"origNum":"11","stem":"開放資料有所謂的5 星評等的架構，其中評為1 星的資料具有下列何種特性？","tag":"","orig":"","options":[{"text":"採用開放授權，讓資料可以在網路上取得","isCorrect":true},{"text":"讓資料能以結構化的方式取得","isCorrect":false},{"text":"採用開放資料格式而非專屬格式","isCorrect":false},{"text":"使用固定網址來表示資料，使他人可連結到資料在資料網絡中的位置","isCorrect":false}]},{"origNum":"12","stem":"圖書館可透過社群媒體提供服務，下列何項不是社群媒體？","tag":"","orig":"","options":[{"text":"Facebook","isCorrect":false},{"text":"Firefox","isCorrect":true},{"text":"Instagram","isCorrect":false},{"text":"Twitter","isCorrect":false}]},{"origNum":"13","stem":"有關浮動館藏（floating collection），下列敘述何者正確？","tag":"","orig":"","options":[{"text":"免費的網路資源","isCorrect":false},{"text":"被淘汰的館藏","isCorrect":false},{"text":"無固定館藏地的館藏","isCorrect":true},{"text":"熱門館藏","isCorrect":false}]},{"origNum":"14","stem":"下列那一項圖書館活動旨在推廣讓幼兒提早開始養成閱讀習慣？","tag":"","orig":"","options":[{"text":"閱讀起步走","isCorrect":true},{"text":"臺灣閱讀節","isCorrect":false},{"text":"世界書香日","isCorrect":false},{"text":"區域資源中心","isCorrect":false}]},{"origNum":"15","stem":"XML 文件與HTML 文件最大的差別在於：","tag":"","orig":"","options":[{"text":"XML 文件可以使用一般的文字編輯器開啟","isCorrect":false},{"text":"XML 文件的文字可以粗體、斜體或是字型大小的變化","isCorrect":false},{"text":"XML 文件可以賦予語意","isCorrect":true},{"text":"XML 文件可以加入詮釋資料（metadata）","isCorrect":false}]},{"origNum":"16","stem":"下列那一檢索範例是屬於查找特定主題文獻的檢索策略？","tag":"","orig":"","options":[{"text":"查找村上春樹所寫的《挪威的森林》","isCorrect":false},{"text":"利用資訊檢索系統查找有關環境保護的文章","isCorrect":true},{"text":"利用資訊檢索系統查找作者張系國的所有出版品","isCorrect":false},{"text":"查找到一篇相關文獻後，進一步搜尋該篇文獻作者所參考的文獻","isCorrect":false}]},{"origNum":"17","stem":"學者Gary Marchonini 曾提出數位圖書館四構面說，其主張設計數位圖書館應考量那些面向？<br>①社群面 ②經濟面 ③技術面 ④服務面 ⑤內容面 ⑥文化面","tag":"","orig":"","options":[{"text":"①②③④","isCorrect":false},{"text":"②③④⑥","isCorrect":false},{"text":"①③④⑤","isCorrect":true},{"text":"③④⑤⑥","isCorrect":false}]},{"origNum":"18","stem":"某圖書館的風險評鑑發現，其電子資料庫設置於內部網路，增加了受外部攻擊的風險。下列何種策略是迴避該風險的作法？","tag":"","orig":"","options":[{"text":"將電子資料庫移至內部的一個獨立網段","isCorrect":false},{"text":"增加網路防火牆，並強化對不正常網路活動的監控","isCorrect":false},{"text":"將電子資料庫改設置於圖書館內防火牆的非交戰區（Demilitarized Zone, DMZ）","isCorrect":false},{"text":"將電子資料庫轉移到外部的專業主機空間","isCorrect":true}]},{"origNum":"19","stem":"有關資料去重（data deduplication），下列敘述何者正確？","tag":"","orig":"","options":[{"text":"資料去重是為了清除資料的錯誤","isCorrect":false},{"text":"資料去重是為了建立資料的標記","isCorrect":false},{"text":"資料去重是為了去除重複的資料","isCorrect":true},{"text":"資料去重是為了增加資料的版本","isCorrect":false}]},{"origNum":"20","stem":"有關公共圖書館之敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"各級政府設立之公共圖書館，經費來源來自行政機關編列預算、上級政府補助、民間捐助等三種","isCorrect":false},{"text":"新北市立圖書館隸屬新北市政府文化局，因此，預算編列需經市政府文化局審核","isCorrect":false},{"text":"臺北市立圖書館隸屬臺北市政府教育局，因此，預算編列需經市政府教育局審核","isCorrect":false},{"text":"臺中市的國立公共資訊圖書館隸屬臺中市政府文化局，因此，預算編列需經市政府文化局審核","isCorrect":true}]},{"origNum":"21","stem":"下列何種評量方法係將圖書館所提供的資料與服務的價值與圖書館所得到的經費相比較，以證明該館之服務價值及營運績效？","tag":"","orig":"","options":[{"text":"營運績效率","isCorrect":false},{"text":"投資報酬率","isCorrect":true},{"text":"損益兩平點","isCorrect":false},{"text":"價值鏈分析","isCorrect":false}]},{"origNum":"22","stem":"LibQUAL+量表包含下列那些構面？①服務感受（service affect） ②學習與成長（learning and growth） ③資訊控制（information control） ④圖書館環境（library as place）","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":false},{"text":"①③④","isCorrect":true},{"text":"②③④","isCorrect":false}]},{"origNum":"23","stem":"依我國圖書館統計標準（CNS13151），有關「期刊」的敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"網路上公開取用（open access）的期刊，計入「圖書館電子資源種量」統計","isCorrect":false},{"text":"因訂購電子期刊所增加的紙本期刊，計入「免費取得期刊種數」統計","isCorrect":false},{"text":"網路上之免費電子期刊，經圖書館編入圖書館公用目錄，則該期刊計入「置於遠端伺服器，提供線上使用之現刊期刊種數」統計","isCorrect":false},{"text":"現期期刊的統計，包括現期期刊份數及現期期刊種數，分別統計","isCorrect":true}]},{"origNum":"24","stem":"下列何者主要目的為合作編目？①NBINet ②OCLC ③CONCERT ④TEBNET","tag":"","orig":"","options":[{"text":"①②","isCorrect":true},{"text":"①④","isCorrect":false},{"text":"②③","isCorrect":false},{"text":"②④","isCorrect":false}]},{"origNum":"25","stem":"在館際互借中，貸方圖書館應承擔之責任與義務，下列敘述何者較不合宜？","tag":"","orig":"","options":[{"text":"貸方圖書館可依該館規定決定出借與複製的資料種類","isCorrect":false},{"text":"貸方圖書館應準備館際互借政策及費用之書面文件以供備索","isCorrect":false},{"text":"貸方圖書館為確保本館讀者權益，得不依協議要求借方圖書館提早歸還貸出資料","isCorrect":true},{"text":"貸方圖書館可以衡酌該館的狀況，在不影響該館讀者權益下，訂定館藏資料出借政策","isCorrect":false}]}]},{"id":"y114","year":"114 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2410｜25 題","questions":[{"origNum":"1","stem":"下列那一項不屬於阮甘納桑（S. Ranganathan）所提的圖書館學五律之一？","tag":"","orig":"","options":[{"text":"圖書館無所不在","isCorrect":true},{"text":"圖書是為使用而存在","isCorrect":false},{"text":"每本書都有其讀者","isCorrect":false},{"text":"每位讀者都有其書","isCorrect":false}]},{"origNum":"2","stem":"有關語意網定義，下列敘述何者正確？","tag":"","orig":"","options":[{"text":"以使用者能理解方式描述事物","isCorrect":false},{"text":"目的是在網頁間建立超連結","isCorrect":false},{"text":"用以描述事物的屬性與事物間的關係","isCorrect":true},{"text":"建構電腦易用性介面的基礎架構","isCorrect":false}]},{"origNum":"3","stem":"針對國民中、小學圖書館館舍面積，我國「圖書館設立及營運標準」是以下列那一要項來計算？","tag":"","orig":"","options":[{"text":"師生總人數","isCorrect":false},{"text":"學校班級數","isCorrect":true},{"text":"學生總人數","isCorrect":false},{"text":"校園總面積","isCorrect":false}]},{"origNum":"4","stem":"第二次世界大戰後，日本何所大學首先設立圖書館學校？","tag":"","orig":"","options":[{"text":"慶應義塾大學","isCorrect":true},{"text":"筑波大學","isCorrect":false},{"text":"東京大學","isCorrect":false},{"text":"京都大學","isCorrect":false}]},{"origNum":"5","stem":"期刊引用報告依據各期刊文章被引用狀況提供各種數據，其中期刊影響係數（journal impact factor）越高，表示該期刊的情形為下列何者？","tag":"","orig":"","options":[{"text":"文章發表時間越早","isCorrect":false},{"text":"文章合著作者數越多","isCorrect":false},{"text":"文章被下載次數越高","isCorrect":false},{"text":"文章平均被引用次數越高","isCorrect":true}]},{"origNum":"6","stem":"ISBN 號碼中，中華民國國碼為下列何者？","tag":"","orig":"","options":[{"text":"955","isCorrect":false},{"text":"956","isCorrect":false},{"text":"957","isCorrect":true},{"text":"958","isCorrect":false}]},{"origNum":"7","stem":"有關電子期刊pay-per-view 特性之敘述，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"比訂購低使用率期刊更能節省館藏預算","isCorrect":false},{"text":"比傳統的期刊訂閱方式更能提供讀者取用到更多種類的期刊","isCorrect":false},{"text":"圖書館沒有典藏期刊的成本壓力","isCorrect":false},{"text":"圖書館必須先付費用，才能提供讀者使用","isCorrect":true}]},{"origNum":"8","stem":"圖書館進行交換作業的出版品種類，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"圖書館的複本圖書","isCorrect":false},{"text":"本機構的出版品","isCorrect":false},{"text":"內容過時的圖書","isCorrect":true},{"text":"未符合本館館藏發展政策的贈書","isCorrect":false}]},{"origNum":"9","stem":"有關圖書館館藏評鑑的功用之敘述，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"可作為館際合作的參考","isCorrect":false},{"text":"可作為館藏淘汰的參考","isCorrect":false},{"text":"可作為館藏經費分配的參考","isCorrect":false},{"text":"可作為個別館員績效評鑑的參考","isCorrect":true}]},{"origNum":"10","stem":"下列何者是詞語式（verbal）主題分析工具？","tag":"","orig":"","options":[{"text":"CCL","isCorrect":false},{"text":"DDC","isCorrect":false},{"text":"LCC","isCorrect":false},{"text":"LCSH","isCorrect":true}]},{"origNum":"11","stem":"依我國圖書館統計標準（CNS13151），讀者經由本地圖書館向另一單位的圖書館借閱圖書的一種過程，稱為下列何者？","tag":"","orig":"","options":[{"text":"館際互借","isCorrect":true},{"text":"館際傳遞","isCorrect":false},{"text":"文件傳真","isCorrect":false},{"text":"遠端存取","isCorrect":false}]},{"origNum":"12","stem":"官書是指下列何種資料？","tag":"","orig":"","options":[{"text":"善本書","isCorrect":false},{"text":"政府出版品","isCorrect":true},{"text":"地圖","isCorrect":false},{"text":"統計資料","isCorrect":false}]},{"origNum":"13","stem":"PZB 的SERVQUAL 評量表可用於衡量圖書館使用者滿意度，下列那一項不屬於其中的五個構面？","tag":"","orig":"","options":[{"text":"可靠性（reliability）","isCorrect":false},{"text":"回應性（responsiveness）","isCorrect":false},{"text":"立即性（immediacy）","isCorrect":true},{"text":"關懷性（empathy）","isCorrect":false}]},{"origNum":"14","stem":"4P 行銷組合理論可應用於圖書館中，下列何項不屬於4P 行銷組合？","tag":"","orig":"","options":[{"text":"place","isCorrect":false},{"text":"pricing","isCorrect":false},{"text":"product","isCorrect":false},{"text":"publicity","isCorrect":true}]},{"origNum":"15","stem":"物件是資訊系統物件導向技術（object-oriented technique）的基本單位，其組成包括方法（method，或稱操作operation），以及下列何者？","tag":"","orig":"","options":[{"text":"類別（class）","isCorrect":false},{"text":"屬性（attribute）","isCorrect":true},{"text":"元素（element）","isCorrect":false},{"text":"結構（structure）","isCorrect":false}]},{"origNum":"16","stem":"圖書館資訊系統的ERM 模組主要用以處理下列何者？","tag":"","orig":"","options":[{"text":"地圖資料","isCorrect":false},{"text":"電子資源","isCorrect":true},{"text":"檔案文獻","isCorrect":false},{"text":"紙本圖書","isCorrect":false}]},{"origNum":"17","stem":"創用CC 是數位授權方式之一，「BY—NC—ND」係指下列何種授權條款？","tag":"","orig":"","options":[{"text":"姓名標示─非商業性─禁止改作","isCorrect":true},{"text":"姓名標示─禁止改作─非商業性","isCorrect":false},{"text":"姓名標示─相同方式分享─禁止改作","isCorrect":false},{"text":"姓名標示─非商業性─相同方式分享","isCorrect":false}]},{"origNum":"18","stem":"下列何者不是圖書館在其提供的資源上應用DRM（Digital Rights Management）的主要目的？","tag":"","orig":"","options":[{"text":"保護數位資源，如電子書、電子期刊、和數位影片，防止非法複製、轉發或侵權行為","isCorrect":false},{"text":"控制和管理數位資源的使用和存取權限","isCorrect":false},{"text":"提升讀者使用數位資源的意願和體驗","isCorrect":true},{"text":"確保遵守與出版商或其他數位資源提供者的合約和授權協議","isCorrect":false}]},{"origNum":"19","stem":"有關資料去識別（data de-identification），下列敘述何者正確？","tag":"","orig":"","options":[{"text":"資料去識別是為了增加資料的保存期間","isCorrect":false},{"text":"資料去識別主要用於加密資料，以確保安全傳輸","isCorrect":false},{"text":"資料去識別的主要目的是為了保護個人隱私","isCorrect":true},{"text":"資料去識別是為了將資料生成可閱讀的文字格式","isCorrect":false}]},{"origNum":"20","stem":"李科永紀念圖書館是屬於下列何種類型的圖書館？","tag":"","orig":"","options":[{"text":"公共圖書館","isCorrect":true},{"text":"專門圖書館","isCorrect":false},{"text":"私人圖書館","isCorrect":false},{"text":"宗教圖書館","isCorrect":false}]},{"origNum":"21","stem":"有關平衡計分卡的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"可用來衡量組織的績效","isCorrect":false},{"text":"常用來評估個人工作績效","isCorrect":true},{"text":"分為財務、顧客、內部流程、學習與成長四構面","isCorrect":false},{"text":"「平衡」的觀念可以幫館員建立一套評鑑指標","isCorrect":false}]},{"origNum":"22","stem":"某大學圖書館編制內有90 位館員，根據我國之「圖書館設立及營運標準」的要求，至少應有多少專業人員？","tag":"","orig":"","options":[{"text":"45 人","isCorrect":false},{"text":"50 人","isCorrect":false},{"text":"55 人","isCorrect":false},{"text":"60 人","isCorrect":true}]},{"origNum":"23","stem":"計算圖書館工作人員數量時，必須利用全時等量（full-time equivalent, FTE）的方式表示。例：雇用5 位員工，兩位的工作時數為全職人員的1/4，一位的工作時數為全職人員的1/2，兩位為全職人員，這5 位員工的工作時數以全時等量計算為何？","tag":"","orig":"","options":[{"text":"5（FTE）","isCorrect":false},{"text":"3（FTE）","isCorrect":true},{"text":"1.75（FTE）","isCorrect":false},{"text":"1.5（FTE）","isCorrect":false}]},{"origNum":"24","stem":"根據我國綠建築標章之九項評估指標，與綠地相關的三項指標為何？①生物多樣性 ②日常節能<br>③綠化量 ④基地保水 ⑤二氧化碳減量 ⑥室內環境","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①③④","isCorrect":true},{"text":"①③⑤","isCorrect":false},{"text":"①③⑥","isCorrect":false}]},{"origNum":"25","stem":"有關「全國文獻傳遞服務系統」的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"由國家實驗研究院科技政策研究與資訊中心負責維護","isCorrect":false},{"text":"為目前國內主要的館際合作系統","isCorrect":false},{"text":"提供圖書互借與文獻複印之服務","isCorrect":false},{"text":"可連接博客來網路書店","isCorrect":true}]}]},{"id":"y113","year":"113 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2413｜25 題","questions":[{"origNum":"1","stem":"圖書資訊學知識包含資訊的上游、中游、下游，其中，資訊中游指的是下列何者？","tag":"","orig":"","options":[{"text":"資訊的本質與特性","isCorrect":false},{"text":"資訊的種類及其生產過程","isCorrect":false},{"text":"資訊的蒐集與組織整理","isCorrect":true},{"text":"資訊的傳遞與服務","isCorrect":false}]},{"origNum":"2","stem":"有關大數據之敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"資料量規模是以GB 為單位起算","isCorrect":true},{"text":"包含結構、非結構或文字、影音等多樣性類型","isCorrect":false},{"text":"資料接收、處理、存取以極快的速率進行","isCorrect":false},{"text":"資料品質與不確定性影響分析並妨礙其有用性","isCorrect":false}]},{"origNum":"3","stem":"下列何種社群網路分析常用於社群網路中的朋友推薦？","tag":"","orig":"","options":[{"text":"連結偵測","isCorrect":true},{"text":"社群偵測","isCorrect":false},{"text":"中心度分析","isCorrect":false},{"text":"節點分類","isCorrect":false}]},{"origNum":"4","stem":"有關公開取用（open access）期刊，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"使用者免費取用期刊文章","isCorrect":false},{"text":"出版社擁有所有期刊文章的智慧財產權","isCorrect":true},{"text":"引用時仍須遵守學術倫理","isCorrect":false},{"text":"通常為電子形式的期刊","isCorrect":false}]},{"origNum":"5","stem":"有關於ISSN 的敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"ISSN 由一個識別碼“ISSN”及10 個文數字組成","isCorrect":false},{"text":"ISSN 由一個識別碼“ISSN”及9 個文數字組成","isCorrect":false},{"text":"ISSN 由一個識別碼“ISSN”及8 個文數字組成","isCorrect":true},{"text":"ISSN 由一個識別碼“ISSN”及7 個文數字組成","isCorrect":false}]},{"origNum":"6","stem":"數位圖書館的主要功能，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"授權文創加值","isCorrect":true},{"text":"保存文化資產","isCorrect":false},{"text":"推廣教育學習","isCorrect":false},{"text":"促進學術研究","isCorrect":false}]},{"origNum":"7","stem":"以讀者導向採購方式（patron driven acquisitions, PDA）購買電子書，下列何者為其特點？","tag":"","orig":"","options":[{"text":"確保該電子書有使用者","isCorrect":true},{"text":"基於電子書的學術性而選購","isCorrect":false},{"text":"圖書館容易控制預算","isCorrect":false},{"text":"制定館藏發展政策之主要依據","isCorrect":false}]},{"origNum":"8","stem":"有關圖書分類法的敘述，下列何者正確？①杜威十進分類法的分類號以阿拉伯數字為代表 ②美國國會圖書館分類法僅以英文字母為代表 ③中文圖書分類法以阿拉伯數字為代表 ④中外圖書統一分類法以阿拉伯數字加上＋等符號混合體為代表","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":false},{"text":"①③④","isCorrect":true},{"text":"②③④","isCorrect":false}]},{"origNum":"9","stem":"下列何者是圖書館進行主題編目時的工具？","tag":"","orig":"","options":[{"text":"AACR","isCorrect":false},{"text":"CCR","isCorrect":false},{"text":"RDA","isCorrect":false},{"text":"LCC","isCorrect":true}]},{"origNum":"10","stem":"下列何者為通用之詮釋資料格式（metadata format）？","tag":"","orig":"","options":[{"text":"CDWA","isCorrect":false},{"text":"Dublin Core","isCorrect":true},{"text":"EAD","isCorrect":false},{"text":"GILS","isCorrect":false}]},{"origNum":"11","stem":"下列何者較不屬於館員提供讀者諮詢顧問服務時所應具備之服務技巧？","tag":"","orig":"","options":[{"text":"熟悉各類型之圖書資源","isCorrect":false},{"text":"具備分析圖書內容之技巧","isCorrect":false},{"text":"良好的晤談與溝通技巧","isCorrect":false},{"text":"具備說故事能力","isCorrect":true}]},{"origNum":"12","stem":"Big6（Big Six Skills，簡稱Big6）指稱下列那一方面的技能？","tag":"","orig":"","options":[{"text":"資訊素養","isCorrect":true},{"text":"資訊行為","isCorrect":false},{"text":"資料視覺化","isCorrect":false},{"text":"資料數位化","isCorrect":false}]},{"origNum":"13","stem":"有關使用者資訊尋求行為之敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"人際網絡是資訊尋求管道之一","isCorrect":false},{"text":"布萊德福定律是探索使用者資訊心理的理論","isCorrect":true},{"text":"資訊尋求行為會受到取得資料之方便性因素影響","isCorrect":false},{"text":"不同領域的使用者可能有不同的資訊尋求行為模式","isCorrect":false}]},{"origNum":"14","stem":"圖書館辦理書展、演講及研討會，或與外部單位合作辦理各類展覽等，屬於下列何種服務類型？","tag":"","orig":"","options":[{"text":"館合服務","isCorrect":false},{"text":"流通服務","isCorrect":false},{"text":"技術服務","isCorrect":false},{"text":"推廣服務","isCorrect":true}]},{"origNum":"15","stem":"OAI/PMH 通訊協定可以讓我們達成整合檢索的目的，使用者檢索之資料儲存在下列何者？","tag":"","orig":"","options":[{"text":"Data Provider","isCorrect":false},{"text":"Data Repository","isCorrect":false},{"text":"Institutional Repository","isCorrect":false},{"text":"Service Provider","isCorrect":true}]},{"origNum":"16","stem":"在資源探索系統（discovery systems）之聯合索引資料中，arXiv 屬於下列何種來源資料？","tag":"","orig":"","options":[{"text":"圖書館提供的資料","isCorrect":false},{"text":"開放取用系統的資料","isCorrect":true},{"text":"出版者提供的詮釋資料及全文","isCorrect":false},{"text":"圖書館和資源探索服務皆取得授權的資料","isCorrect":false}]},{"origNum":"17","stem":"隨著機構典藏（institutional repositories）的發展應用，下列何者可查詢全球機構典藏的組織名錄？","tag":"","orig":"","options":[{"text":"DOAB","isCorrect":false},{"text":"DOAJ","isCorrect":false},{"text":"ROAR","isCorrect":true},{"text":"TAIR","isCorrect":false}]},{"origNum":"18","stem":"關於VPN（Virtual Private Network）與隱私保護，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"VPN 可幫助用戶突破地區性的內容限制","isCorrect":false},{"text":"所有VPN 供應商均不記錄用戶的瀏覽活動","isCorrect":true},{"text":"VPN 有助於減少被第三方追蹤的風險","isCorrect":false},{"text":"使用VPN 可以提高在公共Wi-Fi 環境下的安全性","isCorrect":false}]},{"origNum":"19","stem":"下列何者不是資料庋用（data curation）主要關注的課題？","tag":"","orig":"","options":[{"text":"資料組織","isCorrect":false},{"text":"資料加值","isCorrect":false},{"text":"資料利用","isCorrect":false},{"text":"資料規模","isCorrect":true}]},{"origNum":"20","stem":"我國國家圖書館總館提供民眾閱覽服務的年齡限制為幾歲以上之本國國民？","tag":"","orig":"","options":[{"text":"14 歲","isCorrect":false},{"text":"16 歲","isCorrect":true},{"text":"18 歲","isCorrect":false},{"text":"20 歲","isCorrect":false}]},{"origNum":"21","stem":"有關著作權法敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"電腦程式不納入著作權法保護範圍","isCorrect":true},{"text":"憲法、法律、命令或公文不納入著作權法保護範圍","isCorrect":false},{"text":"依法令舉行之各類考試試題不納入著作權法保護範圍","isCorrect":false},{"text":"標語及通用之符號、名詞不納入著作權法保護範圍","isCorrect":false}]},{"origNum":"22","stem":"依我國之「圖書館設立及營運標準」，普通型高級中學圖書館館藏購置費每年至少應占教學設備費的多少額度？","tag":"","orig":"","options":[{"text":"5%以上","isCorrect":false},{"text":"10%以上","isCorrect":false},{"text":"15%以上","isCorrect":true},{"text":"20%以上","isCorrect":false}]},{"origNum":"23","stem":"近幾年圖書館透過評估，找出營運問題與改善方案，以提升營運績效。有關評估之相關概念，下列敘述何者正確？","tag":"","orig":"","options":[{"text":"效率（efficiency）係指達到既定目標的程度","isCorrect":false},{"text":"效能（effectiveness）係指實現既定目標所運用的資源","isCorrect":false},{"text":"效度（validity）係指確實評量所要量測內容所需之成本","isCorrect":false},{"text":"信度（reliability）係指重複且一致地產生相同結果","isCorrect":true}]},{"origNum":"24","stem":"圖書館設置學習共享空間（learning commons）時，宜包含下列那些項目？①牆面具備吸音功能<br>②固定式座椅 ③可供書寫的白板或玻璃牆 ④投影設備 ⑤空間挑高","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①③④","isCorrect":true},{"text":"①③⑤","isCorrect":false},{"text":"②④⑤","isCorrect":false}]},{"origNum":"25","stem":"下列那一國際組織主要由圖書資訊學相關教育單位組成，並定期舉辦學術研討會？","tag":"","orig":"","options":[{"text":"ALA","isCorrect":false},{"text":"IFLA","isCorrect":false},{"text":"iSchools","isCorrect":true},{"text":"OCLC","isCorrect":false}]}]},{"id":"y112","year":"112 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2410｜25 題","questions":[{"origNum":"1","stem":"有關合作編目的目的，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"各合作館均參與預行編目","isCorrect":true},{"text":"精簡圖書館人力資源","isCorrect":false},{"text":"提高書目紀錄品質","isCorrect":false},{"text":"避免重複的編目工作","isCorrect":false}]},{"origNum":"2","stem":"下列圖書館服務中，何者是以介紹讀者認識圖書館服務、各項資訊資源以及資訊搜尋技巧為目標的活動？","tag":"","orig":"","options":[{"text":"閱讀推廣活動","isCorrect":false},{"text":"資訊素養教育","isCorrect":true},{"text":"圖書藝文活動","isCorrect":false},{"text":"親子共讀活動","isCorrect":false}]},{"origNum":"3","stem":"Big Six教學法是一種資訊素養課程常採用的教學法，下列何者是該教學法的內涵？","tag":"","orig":"","options":[{"text":"開始、聚焦、搜尋、辨識、使用、呈現","isCorrect":false},{"text":"分析需求、掌握資源、建構策略、辨識與選擇、使用分析、結果呈現","isCorrect":false},{"text":"定義問題、資訊搜尋、找出資訊、使用資訊、資訊重組呈現、評鑑檢討","isCorrect":true},{"text":"任務、目標、規劃、分配、執行、評估","isCorrect":false}]},{"origNum":"4","stem":"有關於公開取用（open access）資源，下列敘述何者正確？","tag":"","orig":"","options":[{"text":"公開取用資源的概念僅適用於期刊資料","isCorrect":false},{"text":"公開取用將資訊成本轉嫁給資訊使用者","isCorrect":false},{"text":"公開取用的概念僅適用於專業學會出版品","isCorrect":false},{"text":"公開取用資源一般可分為綠色（Green OA）與金色（Gold OA）","isCorrect":true}]},{"origNum":"5","stem":"有關大學圖書館淘汰圖書的作法，下列何者適當？","tag":"","orig":"","options":[{"text":"流通率低的圖書即應淘汰","isCorrect":false},{"text":"罕用圖書多採取移架儲存而非註銷","isCorrect":true},{"text":"應該經常淘汰圖書以確保館藏新穎","isCorrect":false},{"text":"圖書破損即應淘汰","isCorrect":false}]},{"origNum":"6","stem":"數位出版的特色，下列何者錯誤？","tag":"","orig":"","options":[{"text":"比紙本出版容易修正內容","isCorrect":false},{"text":"內容以文字及圖片為限","isCorrect":true},{"text":"使用二進位形式進行傳輸","isCorrect":false},{"text":"以數位形式呈現出版品","isCorrect":false}]},{"origNum":"7","stem":"下列何者不是資源描述架構（Resource Description Framework, RDF）的三元組敘述要項？","tag":"","orig":"","options":[{"text":"主體（subject）","isCorrect":false},{"text":"客體（object）","isCorrect":false},{"text":"謂詞（predicate）","isCorrect":false},{"text":"修飾詞（qualifier）","isCorrect":true}]},{"origNum":"8","stem":"中文圖書分類法將圖書資訊學歸在下列那一類？","tag":"","orig":"","options":[{"text":"總類","isCorrect":true},{"text":"教育類","isCorrect":false},{"text":"資訊科學類","isCorrect":false},{"text":"管理科學類","isCorrect":false}]},{"origNum":"9","stem":"下列何者為分析綜合式（analytico-synthetic classification）的分類法？","tag":"","orig":"","options":[{"text":"冒號分類法","isCorrect":true},{"text":"杜威十進分類法","isCorrect":false},{"text":"中文圖書館分類法","isCorrect":false},{"text":"美國國會圖書館分類法","isCorrect":false}]},{"origNum":"10","stem":"下列何者可顯示青少年的閱讀能力？","tag":"","orig":"","options":[{"text":"ISO","isCorrect":false},{"text":"MARC","isCorrect":false},{"text":"PISA","isCorrect":true},{"text":"SWOT","isCorrect":false}]},{"origNum":"11","stem":"Charles McClure提出「資訊素養」是四種素養的集合體，下列何項不含在內？","tag":"","orig":"","options":[{"text":"倫理素養","isCorrect":true},{"text":"媒體素養","isCorrect":false},{"text":"電腦素養","isCorrect":false},{"text":"網路素養","isCorrect":false}]},{"origNum":"12","stem":"若圖書館運用人際溝通或資訊科技不斷與讀者互動，以獲取新讀者、留住既有讀者，提供讀者客製化服務，讓讀者願意持續到訪，主要是應用下列何種概念提供服務？","tag":"","orig":"","options":[{"text":"全面品質管理","isCorrect":false},{"text":"顧客關係管理","isCorrect":true},{"text":"知識管理","isCorrect":false},{"text":"供應鏈管理","isCorrect":false}]},{"origNum":"13","stem":"有關館際合作文獻傳遞服務的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"可補強圖書館館藏不足的問題","isCorrect":false},{"text":"目的之一在協助讀者取得文獻全文","isCorrect":false},{"text":"公開取用資源之出現有助於讀者減少對館際合作文獻傳遞服務的需求","isCorrect":false},{"text":"透過館際合作管道申請文獻傳遞是所有圖書館提供的免費服務項目","isCorrect":true}]},{"origNum":"14","stem":"附有著者、題名、版次、出版地、出版者、卷冊或頁數、內容評介的書目資料，為下列何種參考資源？","tag":"","orig":"","options":[{"text":"主題書目","isCorrect":false},{"text":"解題書目","isCorrect":true},{"text":"傳記書目","isCorrect":false},{"text":"著者書目","isCorrect":false}]},{"origNum":"15","stem":"對於資訊檢索系統而言，下列何者統計值具有文件鑑別力？","tag":"","orig":"","options":[{"text":"Document Frequency（DF）","isCorrect":true},{"text":"Term Frequency（TF）","isCorrect":false},{"text":"Total Frequency（F）","isCorrect":false},{"text":"Average Precision（AP）","isCorrect":false}]},{"origNum":"16","stem":"XML用來區別文件中元素和屬性名稱的一種方法，並於1999年1月，正式成為W3C的建議是：","tag":"","orig":"","options":[{"text":"數位物件識別（Digital Object Identification, DOI）","isCorrect":false},{"text":"名稱空間（Namespace）","isCorrect":true},{"text":"統一資源名稱（Uniform Resource Name, URN）","isCorrect":false},{"text":"物件識別碼（Object Identifier, OID）","isCorrect":false}]},{"origNum":"17","stem":"有關WorldCat的敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"WorldCat是全世界學術期刊的聯合目錄","isCorrect":false},{"text":"WorldCat是美國國會圖書館發展的全球圖書館公用目錄","isCorrect":false},{"text":"WorldCat收錄的書目格式包含都柏林核心集的紀錄","isCorrect":true},{"text":"WorldCat是一種處理館際互借的自動化系統","isCorrect":false}]},{"origNum":"18","stem":"圖書館可透過下列何者之認證，來確保資訊系統的安全和持續運作？","tag":"","orig":"","options":[{"text":"ISO 9001","isCorrect":false},{"text":"ISO 14001","isCorrect":false},{"text":"ISO 17025","isCorrect":false},{"text":"ISO 27001","isCorrect":true}]},{"origNum":"19","stem":"下列何種檢索功能可減少檢索結果的資料量？","tag":"","orig":"","options":[{"text":"切截（truncation）","isCorrect":false},{"text":"交集（and）","isCorrect":true},{"text":"聯集（or）","isCorrect":false},{"text":"瀏覽（browse）","isCorrect":false}]},{"origNum":"20","stem":"根據我國圖書館法，圖書館之中央主管機關為何？","tag":"","orig":"","options":[{"text":"總統府","isCorrect":false},{"text":"立法院","isCorrect":false},{"text":"行政院","isCorrect":false},{"text":"教育部","isCorrect":true}]},{"origNum":"21","stem":"有關全面品質管理之敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"全面品質管理是一種管理讀者的活動","isCorrect":false},{"text":"全面品質管理的目的是在滿足顧客的需求","isCorrect":true},{"text":"全面品質管理的方法是主管全面動員改良工作流程","isCorrect":false},{"text":"全面品質管理是針對各別制度或系統全面改革","isCorrect":false}]},{"origNum":"22","stem":"依據CNS 13612公共圖書館建築設備標準，為保障安全，一般圖書資料典藏空間之地板載重量應為多少公斤？","tag":"","orig":"","options":[{"text":"每平方公尺不得少於500公斤","isCorrect":false},{"text":"每平方公尺不得少於650公斤","isCorrect":true},{"text":"每平方公尺不得少於700公斤","isCorrect":false},{"text":"每平方公尺不得少於950公斤","isCorrect":false}]},{"origNum":"23","stem":"下列那些圖書館服務的規劃適合樂齡讀者？①點字書區 ②大字書區 ③提供閱讀放大鏡等輔具 ④課後輔導諮詢專區 ⑤健康檢測區（如量血壓）","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①③⑤","isCorrect":false},{"text":"②③⑤","isCorrect":true},{"text":"②④⑤","isCorrect":false}]},{"origNum":"24","stem":"圖書館之分齡分眾之空間規劃需求，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"兒童區宜規劃多色彩的環境","isCorrect":false},{"text":"樂齡區的沙發椅不宜過軟，椅背勿超過110度","isCorrect":false},{"text":"兒童區需考量嬰兒車放置地點，勿佔用通道","isCorrect":false},{"text":"不同功能用途之地板高低差有助於空間的區隔","isCorrect":true}]},{"origNum":"25","stem":"圖書館妥善設計館際合作申請與取件程序，主要是運用下列何項7Ps行銷組合概念？","tag":"","orig":"","options":[{"text":"Promotion","isCorrect":false},{"text":"People","isCorrect":false},{"text":"Process","isCorrect":true},{"text":"Place","isCorrect":false}]}]},{"id":"y111","year":"111 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2411｜25 題","questions":[{"origNum":"1","stem":"有關聯合目錄是館際合作的基本工具，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"將各館書目資料彙集在一起，依館別分別提供檢索與瀏覽，方便讀者就近借書","isCorrect":true},{"text":"能反映多館圖書文獻資料的典藏狀況與資源分布情況","isCorrect":false},{"text":"有助於圖書館之間資源共享、互補有無的實踐","isCorrect":false},{"text":"具有提供書目與館藏訊息、書目辨識與查證的功能","isCorrect":false}]},{"origNum":"2","stem":"美國研究圖書館學會（Association of Research Libraries, ARL）於2002 年提出機構典藏庫的構想，促成機構典藏的誕生。機構典藏的目的為下列何者？①擴大機構所屬成員研究成果之取用 ②擁有機構所屬成員作品之專屬著作權 ③提升機構能見度與學術聲望 ④長期保存機構所屬成員作品","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":false},{"text":"①③④","isCorrect":true},{"text":"②③④","isCorrect":false}]},{"origNum":"3","stem":"書目計量分析理論中，下列何者為洛卡定律（Lotka's Law）的意涵？","tag":"","orig":"","options":[{"text":"文獻數量與期刊量的關係","isCorrect":false},{"text":"文本詞彙共同出現的頻率","isCorrect":false},{"text":"作者發表文獻數量的情況","isCorrect":true},{"text":"學術文獻產出數量的變化","isCorrect":false}]},{"origNum":"4","stem":"依據答案的特性，參考問題可以分為若干不同類型，下列那一類問題屬於事實型的參考問題？","tag":"","orig":"","options":[{"text":"臺灣目前就業率為何","isCorrect":true},{"text":"圖書館影印機放置位置","isCorrect":false},{"text":"美國總統對臺灣的態度","isCorrect":false},{"text":"那些健康資訊方面的圖書適合高中生閱讀","isCorrect":false}]},{"origNum":"5","stem":"閱選訂購（approval plan）的特點，下列何者錯誤？","tag":"","orig":"","options":[{"text":"可以有一定比例的退書","isCorrect":false},{"text":"由讀者推薦圖書","isCorrect":true},{"text":"由代理商依據選書興趣檔選書","isCorrect":false},{"text":"強調just in time","isCorrect":false}]},{"origNum":"6","stem":"有關圖書館聯盟的功能，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"電子資源授權協商","isCorrect":false},{"text":"進行館際互借","isCorrect":false},{"text":"共享館藏儲存設備","isCorrect":false},{"text":"館員工作輪調","isCorrect":true}]},{"origNum":"7","stem":"下列何者為促使公開取用（Open Access）運動產生的主要原因？","tag":"","orig":"","options":[{"text":"數位閱讀興盛","isCorrect":false},{"text":"期刊價格高漲","isCorrect":true},{"text":"解決數位落差問題","isCorrect":false},{"text":"推動無紙化社會","isCorrect":false}]},{"origNum":"8","stem":"下列何項分類架構經常用來同時描述兩個特質，分別以兩個選定的特質為軸，交叉繪製成列聯表？","tag":"","orig":"","options":[{"text":"階層式分類架構","isCorrect":false},{"text":"樹狀分類架構","isCorrect":false},{"text":"矩陣式分類架構","isCorrect":true},{"text":"層面分析式分類架構","isCorrect":false}]},{"origNum":"9","stem":"下列何者不是資訊領域所指知識本體（ontology）的要項？","tag":"","orig":"","options":[{"text":"是關於類、關係、功能、規則和實例的組合","isCorrect":false},{"text":"用於描述或表達某一領域知識的一組概念或術語","isCorrect":false},{"text":"是一個邏輯理論，用來說明一系列字彙的特定意義","isCorrect":false},{"text":"源於語言學理論，用來系統化解釋何謂「結構主義」","isCorrect":true}]},{"origNum":"10","stem":"有關公共圖書館讀書會的敘述，下列何者不適當？","tag":"","orig":"","options":[{"text":"圖書館可以針對不同類型的讀者成立讀書會","isCorrect":false},{"text":"圖書館須提供讀書會參與者免費書籍","isCorrect":true},{"text":"讀書會的精神之一是「對話」","isCorrect":false},{"text":"讀書會的討論範圍可以延伸至電影、畫作、音樂等","isCorrect":false}]},{"origNum":"11","stem":"數位參考服務依諮詢及參考問題解答的方式可分為數種類型，chat reference 屬於下列何種數位參考服務的形式？","tag":"","orig":"","options":[{"text":"同步","isCorrect":true},{"text":"非同步","isCorrect":false},{"text":"自動化","isCorrect":false},{"text":"導覽式","isCorrect":false}]},{"origNum":"12","stem":"有關「國際學生評量計畫PISA」的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"由經濟合作暨發展組織（OECD）籌畫的計畫，最早始於2000 年，每3 年進行一次","isCorrect":false},{"text":"針對12 歲學生的生活知能學習成效提供跨國際比較","isCorrect":true},{"text":"評量內容涵蓋閱讀、數學和科學3 個領域的素養程度","isCorrect":false},{"text":"評量題材取自生活中廣泛的文字訊息，文本形式多元化","isCorrect":false}]},{"origNum":"13","stem":"下列何者不是查檢有關圖書資訊學文獻的工具？","tag":"","orig":"","options":[{"text":"LISTA","isCorrect":false},{"text":"LISA","isCorrect":false},{"text":"ERIC","isCorrect":false},{"text":"CA","isCorrect":true}]},{"origNum":"14","stem":"依據所需資訊內容的特性，參考問題可以分為指示、事實、主題、研究、建議等不同類型，參考資源也因應不同需求設計。下列那一種參考資源適用於查找可供進一步閱讀的相關文獻？","tag":"","orig":"","options":[{"text":"統計資訊","isCorrect":false},{"text":"期刊索引","isCorrect":true},{"text":"法規資訊","isCorrect":false},{"text":"手冊便覽","isCorrect":false}]},{"origNum":"15","stem":"關於XML 的描述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"XML 的元素（element）包括標籤（tag）、屬性（attribute）和指標（indicator）三種","isCorrect":true},{"text":"XML 屬於剖析語言，必須透過剖析器（parser）來分析或處理XML 文件的資料","isCorrect":false},{"text":"XML 必須搭配DTD 或XML Schema 檢驗是否符合型態結構的有效性驗證","isCorrect":false},{"text":"XML Schema 文件本身即為一well-formed XML 文件","isCorrect":false}]},{"origNum":"16","stem":"資訊檢索結果的績效評估指標「查全（recall）」關注的檢索結果為下列何者？","tag":"","orig":"","options":[{"text":"準確性","isCorrect":false},{"text":"完全性","isCorrect":true},{"text":"新穎性","isCorrect":false},{"text":"排他性","isCorrect":false}]},{"origNum":"17","stem":"關於全球資訊網（World Wide Web, WWW）的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"文件格式除了一般文字型態，必須採用HTML 來表達文件資訊","isCorrect":true},{"text":"最早由歐洲核子研究組織CERN 在1989 年開始發展的服務","isCorrect":false},{"text":"網路文件或資源由URL 來定址","isCorrect":false},{"text":"使用HTTP 透過伺服器負責將文件送出或接受使用者的訊息","isCorrect":false}]},{"origNum":"18","stem":"圖書館OPAC 提供的功能主要包括下列何者？①查詢該館之館藏 ②線上預約 ③查詢個人借閱記錄 ④查詢某本書為何人所借","tag":"","orig":"","options":[{"text":"①②③","isCorrect":true},{"text":"①②④","isCorrect":false},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]},{"origNum":"19","stem":"想找出包含woman 和women 的資料，下列何種方法較為適合？①鄰近運算元 ②切截 ③布林邏輯 ④限制欄位檢索","tag":"","orig":"","options":[{"text":"①②","isCorrect":false},{"text":"①④","isCorrect":false},{"text":"②③","isCorrect":true},{"text":"②④","isCorrect":false}]},{"origNum":"20","stem":"根據我國教育部發布之「圖書館設立及營運標準」，公共圖書館專業人員占圖書館工作人員之比率為何？","tag":"","orig":"","options":[{"text":"二分之一","isCorrect":false},{"text":"三分之一","isCorrect":true},{"text":"三分之二","isCorrect":false},{"text":"四分之三","isCorrect":false}]},{"origNum":"21","stem":"創客空間（makerspace）特別鼓勵年輕人參與STEAM 相關專案活動，STEAM 所指為何？","tag":"","orig":"","options":[{"text":"科學、技術、工程、藝術和數學","isCorrect":true},{"text":"科學、技術、工程、建築和數學","isCorrect":false},{"text":"科學、技術、工程、建築和醫學","isCorrect":false},{"text":"科學、技術、工程、藝術和醫學","isCorrect":false}]},{"origNum":"22","stem":"有關圖書館配合政府新南向政策的服務策略之敘述，下列何者不適當？","tag":"","orig":"","options":[{"text":"圖書館應充實東南亞、印度及紐澳之館藏資料","isCorrect":false},{"text":"圖書館應強化日文資料的蒐集","isCorrect":true},{"text":"圖書館應蒐集新住民語言館藏","isCorrect":false},{"text":"新臺灣之子也是圖書館的服務對象","isCorrect":false}]},{"origNum":"23","stem":"綠建築為圖書館建築之發展趨勢，下列何項不屬於我國綠建築標章所使用的指標？","tag":"","orig":"","options":[{"text":"綠化量","isCorrect":false},{"text":"防火建材","isCorrect":true},{"text":"基地保水","isCorrect":false},{"text":"生物多樣性","isCorrect":false}]},{"origNum":"24","stem":"有關模矩式圖書館（modular library）之敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"強調閱覽桌椅排列的組合模式","isCorrect":false},{"text":"模矩尺寸大小係依據圖書館藏書量及工作人員的多寡來決定","isCorrect":false},{"text":"模矩式圖書館能夠滿足易於改變，符合需求的經營原則","isCorrect":true},{"text":"完美的書架高低模式，使圖書館的各項功能做最有效用的應用","isCorrect":false}]},{"origNum":"25","stem":"下列何者為圖書館實施目標管理（management by objectives）的基本精神？","tag":"","orig":"","options":[{"text":"上司告知部屬的工作目標，並以此為考核標準","isCorrect":false},{"text":"上司和部屬共同商訂整個圖書館的營運目標","isCorrect":false},{"text":"上司和部屬共同商訂部屬的工作目標","isCorrect":true},{"text":"上司和部屬共同商訂上司的工作目標","isCorrect":false}]}]},{"id":"y110","year":"110 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2411｜25 題","questions":[{"origNum":"1","stem":"分區組合（Block Building）檢索法是常見的檢索類型，下列那一檢索屬於這種方式？","tag":"","orig":"","options":[{"text":"查找到一篇相關文獻，進一步檢索作者所羅列的參考書目","isCorrect":false},{"text":"想要查找張文亮教授所寫的《當青蛙念到蝸牛大學》","isCorrect":false},{"text":"找出所需資料的內容主題，列出相關詞彙，再利用OR 連結詞彙","isCorrect":true},{"text":"利用博碩士論文知識加值系統搜尋討論環境保護議題的文章","isCorrect":false}]},{"origNum":"2","stem":"我國制定的「圖書館法」中，下列那一類圖書館以社會大眾為主要服務對象，提供圖書資訊服務，推廣終身學習及辦理閱讀等文教活動？","tag":"","orig":"","options":[{"text":"學術圖書館","isCorrect":false},{"text":"公共圖書館","isCorrect":true},{"text":"國家圖書館","isCorrect":false},{"text":"專門圖書館","isCorrect":false}]},{"origNum":"3","stem":"為有效進行圖書館館藏之建立，圖書館應制定館藏發展政策，其內容應包括下列那些項目？①各類型圖書資訊之蒐藏範圍 ②圖書資訊徵集工具 ③圖書館諮詢會議代表名單 ④館藏圖書資訊採訪分級 ⑤館藏評鑑及維護","tag":"","orig":"","options":[{"text":"①②③④","isCorrect":false},{"text":"①②④⑤","isCorrect":true},{"text":"①③④⑤","isCorrect":false},{"text":"②③④⑤","isCorrect":false}]},{"origNum":"4","stem":"依據我國圖書館統計標準（CNS 13151），關於圖書館開放時數的計算，下列敘述何者正確？","tag":"","orig":"","options":[{"text":"使用者服務時數的計算係指開放館藏的時數","isCorrect":false},{"text":"使用者服務時數的計算係指開放使用者進館的時數","isCorrect":false},{"text":"開放閱覽時數的計算，不包括自習室開放給使用者進館或使用的時數","isCorrect":false},{"text":"使用者服務時數的計算係指開放館藏，並設有專人提供使用者服務的時數","isCorrect":true}]},{"origNum":"5","stem":"出版品ISBN 號碼的編配原則，下列何者錯誤？","tag":"","orig":"","options":[{"text":"相同圖書之電子版與紙本版有不同的ISBN","isCorrect":false},{"text":"相同圖書的第一刷及第二刷有不同ISBN","isCorrect":true},{"text":"相同圖書之精裝本及平裝本有不同ISBN","isCorrect":false},{"text":"相同圖書之第一、二版有各自ISBN","isCorrect":false}]},{"origNum":"6","stem":"館藏淘汰之主要目的，下列敘述何者較不適合？","tag":"","orig":"","options":[{"text":"找出可供交換的圖書","isCorrect":true},{"text":"提高圖書使用率","isCorrect":false},{"text":"節省館藏的維護費用","isCorrect":false},{"text":"節省館舍空間，以容納新書","isCorrect":false}]},{"origNum":"7","stem":"一位讀者如果想知道某本中文圖書，在全臺灣那些圖書館有館藏，需要查詢下列何種目錄？","tag":"","orig":"","options":[{"text":"臺灣人文及社會科學引文索引資料庫","isCorrect":false},{"text":"全國新書資訊網","isCorrect":false},{"text":"全國圖書書目資訊網","isCorrect":true},{"text":"臺灣期刊論文索引系統","isCorrect":false}]},{"origNum":"8","stem":"下列何項不是簡易知識組織系統（Simple Knowledge Organization System, SKOS）的特性？","tag":"","orig":"","options":[{"text":"以電腦可理解方式來表達知識組織系統","isCorrect":false},{"text":"以資源描述架構（RDF）為基礎的語法","isCorrect":false},{"text":"核心語法主要描述對象是專有名稱（appellation）","isCorrect":true},{"text":"由W3C 組織負責制定和維護的標準","isCorrect":false}]},{"origNum":"9","stem":"層面分類是主題分析的其中一種應用，下列何項不是層面分類在應用上的優點？","tag":"","orig":"","options":[{"text":"提供各學科主題分類的彈性","isCorrect":false},{"text":"標記簡易而不複雜","isCorrect":true},{"text":"主題表達性強","isCorrect":false},{"text":"組合方式多元","isCorrect":false}]},{"origNum":"10","stem":"有關公共圖書館區域資源中心的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"臺灣建置北、中、南、東四個區域資源中心及八個分區資源中心","isCorrect":false},{"text":"各區域資源中心的圖書限該區讀者借閱","isCorrect":true},{"text":"各區域資源中心有各自的館藏特色","isCorrect":false},{"text":"各區域資源中心透過專家選書機制以選擇核心館藏","isCorrect":false}]},{"origNum":"11","stem":"有關圖書館讀者服務的敘述，下列何者不適合？","tag":"","orig":"","options":[{"text":"讀者服務包含採編、閱覽、流通、參考等項目","isCorrect":true},{"text":"讀者服務的目的在於媒合資料與有需求的使用者","isCorrect":false},{"text":"轉介服務是讀者服務的一種","isCorrect":false},{"text":"讀者服務之對象不限於到館之讀者","isCorrect":false}]},{"origNum":"12","stem":"有關顧客關係管理（customer relationship management, CRM）的敘述，下列何者不適合？","tag":"","orig":"","options":[{"text":"CRM 包含顧客知識的取得以及分析，透過溝通來了解和影響顧客的行為，以提高顧客忠誠度","isCorrect":false},{"text":"CRM 只能利用ICT 技術達成","isCorrect":true},{"text":"對部分讀者而言，登入CRM 資訊系統的意願不如直接與人接觸","isCorrect":false},{"text":"圖書館宜規劃CRM 資訊系統","isCorrect":false}]},{"origNum":"13","stem":"依照民國104 年修正頒布的「圖書館法」第9 條有關特殊讀者的規定，下列那一項不屬於特殊讀者？","tag":"","orig":"","options":[{"text":"視覺障礙者","isCorrect":false},{"text":"聽覺障礙者","isCorrect":false},{"text":"學習障礙者","isCorrect":false},{"text":"問題讀者","isCorrect":true}]},{"origNum":"14","stem":"有關「臺灣期刊論文索引系統」的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"收錄之期刊論文性質可區分為學術性及一般性","isCorrect":false},{"text":"收錄之期刊論文性質包含文藝作品及隨筆漫談","isCorrect":true},{"text":"收錄自民國59 年以來，國家圖書館館藏之臺灣出版的學術期刊、學報以及部分港澳地區出版的期刊","isCorrect":false},{"text":"在著作權法的規範下開放全資料庫的查詢，並提供已取得無償授權之原文影像瀏覽列印","isCorrect":false}]},{"origNum":"15","stem":"有關資訊檢索進行相關判斷的測試，TREC（Text REtrieval Conference）所採用的方法為何？","tag":"","orig":"","options":[{"text":"情境相關","isCorrect":false},{"text":"邏輯相關","isCorrect":false},{"text":"主題相關","isCorrect":true},{"text":"心理相關","isCorrect":false}]},{"origNum":"16","stem":"資訊檢索系統提供使用者的檢索點，必須對應系統建置之索引點，索引點即是索引的欄位。建置欄位索引的實際意義是針對該欄位的資料進行下列何者工作？","tag":"","orig":"","options":[{"text":"去除重複資料","isCorrect":false},{"text":"去除停用詞","isCorrect":false},{"text":"排序資料","isCorrect":true},{"text":"插入標記符號","isCorrect":false}]},{"origNum":"17","stem":"目前最新的MARC 標準是下列何者？","tag":"","orig":"","options":[{"text":"CMARC","isCorrect":false},{"text":"MARC21","isCorrect":true},{"text":"UNIMARC","isCorrect":false},{"text":"USMARC","isCorrect":false}]},{"origNum":"18","stem":"欲觀察資料之間的親疏關係，可使用之方法為下列何者？","tag":"","orig":"","options":[{"text":"時間序列分析（Time Series Analysis）","isCorrect":false},{"text":"社會網絡分析（Social Network Analysis）","isCorrect":true},{"text":"普萊斯法則（Price Law）","isCorrect":false},{"text":"齊夫法則（Zipf Law）","isCorrect":false}]},{"origNum":"19","stem":"使用者透過行動裝置的攝影機與定位資訊，顯示相對該地點的實體影像與虛擬物件的虛實整合技術，與下列那一項技術最相關？","tag":"","orig":"","options":[{"text":"擴增實境（augmented reality, AR）","isCorrect":true},{"text":"虛擬實境（virtual reality, VR）","isCorrect":false},{"text":"影像實境（cinematic reality, CR）","isCorrect":false},{"text":"替代實境（substitutional reality, SR）","isCorrect":false}]},{"origNum":"20","stem":"經濟部標準檢驗局101 年公布之CNS15543「圖書館績效指標」中的績效指標，以下列那四個構面建立指標架構？①內部流程 ②資源、取用與基礎建設 ③使用 ④效率 ⑤學習與成長 ⑥潛力與開發","tag":"","orig":"","options":[{"text":"①②③④","isCorrect":false},{"text":"②③④⑤","isCorrect":false},{"text":"②③④⑥","isCorrect":true},{"text":"②③⑤⑥","isCorrect":false}]},{"origNum":"21","stem":"根據IFLAGuidelines for Library Services to Children aged 0-18，圖書館兒童空間的規劃設計需要考慮下列那些因素？①位於中央位置，盡可能不要放在一樓 ②適合各年齡層的設計 ③多功能空間設計以滿足各種活動之需求 ④盡可能依不同功能單獨隔間以避免噪音干擾 ⑤配合不同年齡層設計標示系統 ⑥設計圖書封面可平放展示之書架，在架上行銷館藏","tag":"","orig":"","options":[{"text":"①②③④","isCorrect":false},{"text":"②③④⑥","isCorrect":false},{"text":"②③⑤⑥","isCorrect":true},{"text":"③④⑤⑥","isCorrect":false}]},{"origNum":"22","stem":"依據2015 年國際圖書館聯盟協會（International Coalition of Library Consortia, ICOLC）的調查，圖書館聯盟排名第一的功能為下列何者？","tag":"","orig":"","options":[{"text":"電子內容授權","isCorrect":true},{"text":"館際互借","isCorrect":false},{"text":"聯合目錄","isCorrect":false},{"text":"人員訓練","isCorrect":false}]},{"origNum":"23","stem":"我國著作權法所保障的著作（包括文字及視聽資料）必須具有下列何者？","tag":"","orig":"","options":[{"text":"娛樂性","isCorrect":false},{"text":"原創性","isCorrect":true},{"text":"教育性","isCorrect":false},{"text":"宣傳性","isCorrect":false}]},{"origNum":"24","stem":"依據我國105 年公告之「圖書館設立及營運標準」，要求公共圖書館館藏量以服務人口總數每人多少冊（件）為發展目標？","tag":"","orig":"","options":[{"text":"1 冊（件）","isCorrect":false},{"text":"1.5 冊（件）","isCorrect":false},{"text":"2 冊（件）","isCorrect":true},{"text":"3 冊（件）","isCorrect":false}]},{"origNum":"25","stem":"依我國圖書館法之規定，臺北市立圖書館之主管機關為下列何者？","tag":"","orig":"","options":[{"text":"文化部","isCorrect":false},{"text":"教育部","isCorrect":false},{"text":"國家圖書館","isCorrect":false},{"text":"臺北市政府","isCorrect":true}]}]},{"id":"y109","year":"109 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2411｜25 題","questions":[{"origNum":"1","stem":"圖書館是用科學的方法，採訪、組織整理、保存維護各類圖書資料，並提供查詢資訊的途徑，以便使用者利用的機構。其中對組織整理的敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"組織與整理是分別指稱不同的工作","isCorrect":false},{"text":"是圖書資訊領域所稱的編目與分類","isCorrect":true},{"text":"索引與摘要不屬於組織整理的範疇","isCorrect":false},{"text":"權威控制屬於保存維護的工作範疇","isCorrect":false}]},{"origNum":"2","stem":"阮甘納桑提出的圖書館學五律，對圖書館的經營有相當深遠的影響。融合現代圖書資訊學的觀點，五律中所指稱的圖書館營運要件不包括下列何者？","tag":"","orig":"","options":[{"text":"各種類型的圖書資訊","isCorrect":false},{"text":"實際到館或透過網路連線的使用者","isCorrect":false},{"text":"實體圖書館與數位圖書館","isCorrect":false},{"text":"支援圖書館營運的各項經費資源","isCorrect":true}]},{"origNum":"3","stem":"大專校院圖書館以其師生為主要服務對象，並適度開放供社會大眾使用。下列那些是大專校院圖書館的核心功能？①支援學校師生研究需求 ②支援學校師生教學學習需求 ③滿足所在地區社區資訊需求 ④培養學生資訊素養能力","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":true},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]},{"origNum":"4","stem":"為有利於社區民眾使用公共圖書館，依據我國「圖書館設立及營運標準」，針對公立公共圖書館開放時間訂定相關規定，下列敘述何者正確？","tag":"","orig":"","options":[{"text":"各級公立公共圖書館午間及夜間均應開放","isCorrect":false},{"text":"各級公立公共圖書館週六或週日至少開放1日","isCorrect":true},{"text":"各級公立公共圖書館可視人力狀況自行調整開放時間","isCorrect":false},{"text":"各級公立公共圖書館每週開放時間至少56小時","isCorrect":false}]},{"origNum":"5","stem":"電子資源館藏對圖書館的影響，下列何者錯誤？","tag":"","orig":"","options":[{"text":"造成圖書館組織重整","isCorrect":false},{"text":"減輕館藏發展館員工作負擔","isCorrect":true},{"text":"出現電子資源館員職務","isCorrect":false},{"text":"壓縮紙本館藏預算","isCorrect":false}]},{"origNum":"6","stem":"選擇具權威性圖書的依據，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"作者學術地位崇高","isCorrect":false},{"text":"出版社聲譽卓著","isCorrect":false},{"text":"被標準書目收錄","isCorrect":false},{"text":"代理商提供加值服務","isCorrect":true}]},{"origNum":"7","stem":"有關數位閱讀特性的敘述，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"可具多媒體互動瀏覽功能","isCorrect":false},{"text":"電子書每一頁的範圍均須等同紙本書的每一頁","isCorrect":true},{"text":"可利用超連結進行跳躍性閱讀","isCorrect":false},{"text":"電子書較易提供全文檢索功能","isCorrect":false}]},{"origNum":"8","stem":"下列何者不屬於書目架構模式（BIBFRAME Model）2.0版界定的核心層面？","tag":"","orig":"","options":[{"text":"權威（authority）","isCorrect":true},{"text":"實例（instance）","isCorrect":false},{"text":"作品（work）","isCorrect":false},{"text":"單件（item）","isCorrect":false}]},{"origNum":"9","stem":"在中文編目著錄叢書時，下列何者不是適當的分析方式？","tag":"","orig":"","options":[{"text":"每本獨立編目，在集叢項著錄集叢名與叢書號","isCorrect":false},{"text":"以叢書名編目，將各部分之書目著錄在附註項","isCorrect":false},{"text":"以叢書名編目，將各部分之書目著錄在稽核項","isCorrect":true},{"text":"全套作品之書目以多層次的方式著錄","isCorrect":false}]},{"origNum":"10","stem":"讀者詢問「世界上最高的山是那座？有多高？」是屬於那一類型的參考問題？","tag":"","orig":"","options":[{"text":"即時型（Ready Reference）","isCorrect":true},{"text":"指示型（Direction）","isCorrect":false},{"text":"特殊查詢型（Specific Search）","isCorrect":false},{"text":"研究型（Research）","isCorrect":false}]},{"origNum":"11","stem":"Robert Taylor認為資訊需求的產生有四個層次，「使用者可以描述自己的需求，但不是那麼清晰」是屬於那一個層次？","tag":"","orig":"","options":[{"text":"內藏式的需求（visceral need）","isCorrect":false},{"text":"有意識的需求（conscious need）","isCorrect":true},{"text":"正式的需求（formalized need）","isCorrect":false},{"text":"妥協的需求（compromised need）","isCorrect":false}]},{"origNum":"12","stem":"下列那個系統的主要內容是收錄期刊的出版資訊？","tag":"","orig":"","options":[{"text":"中華民國出版期刊指南系統","isCorrect":true},{"text":"臺灣期刊論文索引系統","isCorrect":false},{"text":"臺灣人文及社會科學引文索引資料庫","isCorrect":false},{"text":"國家圖書館期刊目次服務系統","isCorrect":false}]},{"origNum":"13","stem":"根據摘要撰寫目的，摘要的種類可區分為下列何種類型？","tag":"","orig":"","options":[{"text":"指示型摘要、資訊型摘要和評論型摘要","isCorrect":true},{"text":"學科導向、任務導向和主題導向摘要","isCorrect":false},{"text":"作者、學科專家和專業撰寫者摘要","isCorrect":false},{"text":"短篇、中篇、長篇型摘要","isCorrect":false}]},{"origNum":"14","stem":"美國圖書館學會所屬之參考與讀者服務學會（Reference &amp; User Services Association）所建議的《參考與資訊服務行為指南》中，「後續追蹤」所指稱的為下列那一行為？","tag":"","orig":"","options":[{"text":"對讀者問題持續展現高度興趣","isCorrect":false},{"text":"讀者可接近館員提出後續需求","isCorrect":false},{"text":"持續精進檢索能力令讀者滿意","isCorrect":false},{"text":"提供協助後，關心讀者是否解決問題","isCorrect":true}]},{"origNum":"15","stem":"探索服務系統（discovery service system）所稱的knowledge base實際上所指為下列何者？","tag":"","orig":"","options":[{"text":"原始物件資料庫","isCorrect":false},{"text":"數位物件資料庫","isCorrect":false},{"text":"集中索引資料庫","isCorrect":true},{"text":"虛擬索引資料庫","isCorrect":false}]},{"origNum":"16","stem":"查詢問句擴展（query expansion）係指經過第一次查詢後，在原始查詢問句加入新的查詢詞彙，再進行第二次的檢索。無需使用者主動新增檢索詞彙，由系統自行新增檢索詞彙的方法為下列何者？","tag":"","orig":"","options":[{"text":"遞增查詢問句擴展","isCorrect":false},{"text":"盲目查詢問句擴展","isCorrect":true},{"text":"互動查詢問句擴展","isCorrect":false},{"text":"即時查詢問句擴展","isCorrect":false}]},{"origNum":"17","stem":"由國際數位出版論壇（International Digital Publishing Forum, IDPF）提出下列那一個用來取代舊的電子書標準OEBPS的開放標準？","tag":"","orig":"","options":[{"text":"EPUB","isCorrect":true},{"text":"PDF","isCorrect":false},{"text":"RDF","isCorrect":false},{"text":"MARC21","isCorrect":false}]},{"origNum":"18","stem":"數位憑證是資訊安全中用來進行公開金鑰加密的工具，其內容不包含下列那一項資訊？","tag":"","orig":"","options":[{"text":"憑證的到期日期","isCorrect":false},{"text":"擁有者的私鑰","isCorrect":true},{"text":"擁有者的識別名稱","isCorrect":false},{"text":"簽發者的數位簽章","isCorrect":false}]},{"origNum":"19","stem":"有關數位浮水印技術，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"分為可視與不可視兩種技術","isCorrect":false},{"text":"圖片被下載經過處理後，也不會被破壞","isCorrect":false},{"text":"只能將簽名圖像隱藏在電子媒體中，圖章則不適用","isCorrect":true},{"text":"可防止使用者在未授權的情形下，複製或轉換電子媒體形式","isCorrect":false}]},{"origNum":"20","stem":"下列何者不屬於管理學中決定控制幅度（span of control）的考量要項？","tag":"","orig":"","options":[{"text":"工作數量","isCorrect":false},{"text":"工作內容多樣性","isCorrect":false},{"text":"溝通時間長短","isCorrect":false},{"text":"主管的溝通技巧","isCorrect":true}]},{"origNum":"21","stem":"某圖書館某年度經費支出為620萬元，該館提供服務的價值估計為820萬元，則其投資報酬率（return on investment, ROI）為多少？","tag":"[更正：A或C]","orig":"（原公告答案 C）","options":[{"text":"132%","isCorrect":true},{"text":"76%","isCorrect":false},{"text":"32%","isCorrect":true},{"text":"24%","isCorrect":false}]},{"origNum":"22","stem":"關於圖書館創客空間（makerspace）的敘述，下列何者較不適宜？","tag":"","orig":"","options":[{"text":"提供使用者實作與協作的場域","isCorrect":false},{"text":"服務對象為具設計背景的專業人士","isCorrect":true},{"text":"擺設方便移動式之桌椅，以調整成符合共同討論工作需要","isCorrect":false},{"text":"一般配備有多媒體製作的軟硬體、3D列印與掃描設備、音樂作品創作設備、電腦遊戲體驗等設備","isCorrect":false}]},{"origNum":"23","stem":"根據我國圖書館統計標準（CNS13151），收集圖書館業務相關統計資料，可能遭遇回收不完整的狀況。為進行後續分析，必須以估算方式補充回收資料，以窺全貌。此過程稱為「總數估算」。下列有關總數估算的敘述何者錯誤？（以發出160份大學圖書館問卷，回收128份問卷為例）","tag":"","orig":"","options":[{"text":"整理統計資料時，即使原始數據不完整，亦可列出、進行總數估算時，亦可合併使用不同估算方法；惟統計報告應註明估算的範圍與採用程序","isCorrect":false},{"text":"以圖書館為單位填寫問卷，因此不需考慮提供資料之圖書館規模，也就是不需以使用者人口數進行估算","isCorrect":true},{"text":"個別圖書館未填覆的資料，可以其前幾年的資料替代，或依照前幾年資料進行推估","isCorrect":false},{"text":"可利用「大概估算」方式進行總數估算，包括使用權值計算160/128，或加重32/128（25%）","isCorrect":false}]},{"origNum":"24","stem":"某所公立公共圖書館其館藏總量為50萬冊（件），依照105年公布之「圖書館設立及營運標準」，每年可允許自行報廢館藏的最高數量為何？","tag":"","orig":"","options":[{"text":"7,500冊（件）","isCorrect":false},{"text":"10,000冊（件）","isCorrect":false},{"text":"12,500冊（件）","isCorrect":false},{"text":"15,000冊（件）","isCorrect":true}]},{"origNum":"25","stem":"依據我國圖書館法，擬定下列何項服務規定時，得基於使用者權利義務均衡原則？","tag":"","orig":"","options":[{"text":"圖書資訊檢索","isCorrect":true},{"text":"圖書館財產管理","isCorrect":false},{"text":"圖書館館藏淘汰","isCorrect":false},{"text":"圖書資料採購招標","isCorrect":false}]}]},{"id":"y108","year":"108 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2426｜25 題","questions":[{"origNum":"1","stem":"有一類檢索需求是針對特定作品進行搜尋，此類檢索被稱為「已知書目檢索」。下列那一檢索屬於此種型態？","tag":"","orig":"","options":[{"text":"查找出所需資料的內容主題，列出相關詞彙，再利用OR 連結詞彙","isCorrect":false},{"text":"找到一篇相關文獻，進一步搜尋作者所參考的文獻","isCorrect":false},{"text":"利用期刊文獻索引查找有關再生能源的文章","isCorrect":false},{"text":"想要查找村上春樹所寫的《海邊的卡夫卡》","isCorrect":true}]},{"origNum":"2","stem":"下列那一項不屬於我國「圖書館法」的內容範圍？","tag":"","orig":"","options":[{"text":"制定圖書館業務相關技術規範之權責機構","isCorrect":false},{"text":"規範圖書館專業人員學經歷之認定條件內容","isCorrect":true},{"text":"各類圖書館主管機關設立諮詢會委員性別比例","isCorrect":false},{"text":"圖書館服務對象獲取圖書資訊之公平、自由 、事實及便利之圖書資訊權益","isCorrect":false}]},{"origNum":"3","stem":"大學圖書館主要的任務為滿足所屬學校師生學術研究與教學之資訊需求，應蒐集相關資料並提供服務。但為保障著作人之權益，相關服務亦必須遵循著作權法之規定執行。在提供資訊服務的前提下，大學圖書館可重製典藏的著作。下列有關可重製之相關敘述，何者錯誤？","tag":"","orig":"","options":[{"text":"基於保存資料之必要者，可重製所典藏的著作","isCorrect":false},{"text":"應同性質機構之要求者，可就絕版或難以購得之著作重製","isCorrect":false},{"text":"應同性質機構之要求，可重製依學位授予法撰寫之碩士、博士論文全文","isCorrect":true},{"text":"已公開發表著作之一部分，或期刊或已公開發表之研討會論文集之單篇著作，每人以一份為限","isCorrect":false}]},{"origNum":"4","stem":"「我國圖書館員專業倫理守則」是館員執行工作時奉行的專業指引之一。守則內容提到，館員應給予讀者相同待遇，這是依據民主理念那一項內涵原則所訂定的？","tag":"","orig":"","options":[{"text":"自由","isCorrect":false},{"text":"平等","isCorrect":true},{"text":"中立","isCorrect":false},{"text":"和平","isCorrect":false}]},{"origNum":"5","stem":"圖書館採用代理商進行圖書採購的原因，下列何者錯誤？","tag":"","orig":"","options":[{"text":"節省館員處理訂單作業時間","isCorrect":false},{"text":"代理商可協助新書編目","isCorrect":false},{"text":"代理商可協助圖書加工","isCorrect":false},{"text":"節省給代理商之服務費","isCorrect":true}]},{"origNum":"6","stem":"有關圖書館所採購之電子期刊的特點，下列何者錯誤？","tag":"","orig":"","options":[{"text":"館際互借須經授權同意","isCorrect":false},{"text":"完全採用公開取用政策","isCorrect":true},{"text":"多種計價與銷售方式","isCorrect":false},{"text":"圖書館可能有機構典藏權利","isCorrect":false}]},{"origNum":"7","stem":"下列何項主要針對數位化的研究資料加以維護、保存和加值，以利現在和未來的使用？","tag":"","orig":"","options":[{"text":"數位保存（digital preservation）","isCorrect":false},{"text":"資料庋用（data curation）","isCorrect":true},{"text":"數位典藏（digital archives ）","isCorrect":false},{"text":"數位策展（digital curation）","isCorrect":false}]},{"origNum":"8","stem":"為因應網路資源的處理，《中國機讀編目格式》增加了下列那個欄位？","tag":"","orig":"","options":[{"text":"805","isCorrect":false},{"text":"856","isCorrect":true},{"text":"865","isCorrect":false},{"text":"896","isCorrect":false}]},{"origNum":"9","stem":"主題術語之分面式應用（Faceted Application of Subject Terminology, FAST）由八個不同的層面所組成，其目的在保留LCSH 詞彙的豐富性並簡化其複雜的語法，以便將主題標目應用於網路檢索。下列何者不屬於其中一個層面？","tag":"","orig":"","options":[{"text":"事件（event）","isCorrect":true},{"text":"論題（topical）","isCorrect":false},{"text":"地區（geographic）","isCorrect":false},{"text":"年代（chronological）","isCorrect":false}]},{"origNum":"10","stem":"圖書館進行讀者服務前需先了解讀者資訊需求。下列有關資訊需求的敘述，何者不適當？","tag":"","orig":"","options":[{"text":"了解讀者資訊需求時，需了解資訊需求產生的情境","isCorrect":false},{"text":"資訊需求源自於人的認知狀態無法完成工作的需求","isCorrect":false},{"text":"Nicholas Belkin 認為資訊需求是一種認知的異常狀態","isCorrect":false},{"text":"讀者總是可以清楚的表達自己的資訊需求","isCorrect":true}]},{"origNum":"11","stem":"下列那一類參考問題在我國國家圖書館的參考服務準則中，被列入「限制回答的問題」？","tag":"","orig":"","options":[{"text":"休閒與旅遊","isCorrect":false},{"text":"世界記錄締造者","isCorrect":false},{"text":"法律與醫藥","isCorrect":true},{"text":"地方特色","isCorrect":false}]},{"origNum":"12","stem":"4P 行銷組合理論可應用於圖書館中，若圖書館考量某些服務項目應否酌收費用或免費提供，是屬於下列那一項策略？","tag":"","orig":"","options":[{"text":"產品（product）","isCorrect":false},{"text":"定價（price）","isCorrect":true},{"text":"場所（place）","isCorrect":false},{"text":"促銷（promotion）","isCorrect":false}]},{"origNum":"13","stem":"下列有關「Library 2.0」的敘述何項錯誤？","tag":"","orig":"","options":[{"text":"Library 2.0 核心概念是提供使用者導向（user-centered）的服務","isCorrect":false},{"text":"Library 2.0 可運用Web 2.0 相關的資訊技術提供服務，包括blog、RSS 等","isCorrect":false},{"text":"Library 2.0 必備條件是提供Web 2.0 容納影像、聲音組件的收集和服務能力","isCorrect":true},{"text":"Library 2.0 需讓圖書館使用者參與，進行共同創新（communally innovative）","isCorrect":false}]},{"origNum":"14","stem":"有關我國Nationwide Document Delivery Service（NDDS）的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"可以查詢科技政策研究與資訊中心收錄國內各大學院校已授權之碩博士學位論文","isCorrect":false},{"text":"可以查詢國內典藏的期刊聯合目錄","isCorrect":false},{"text":"可查詢國內舉辦的學術會議論文摘要","isCorrect":false},{"text":"可查詢中國期刊網的資料","isCorrect":true}]},{"origNum":"15","stem":"片語檢索（phrase search）的功能可以在索引時建置，亦可在檢索時達成。在檢索時方達成片語檢索之需求，為下列何種形式之檢索？","tag":"","orig":"","options":[{"text":"近似檢索","isCorrect":false},{"text":"模糊檢索","isCorrect":false},{"text":"鄰近檢索","isCorrect":true},{"text":"自然語言檢索","isCorrect":false}]},{"origNum":"16","stem":"當使用者想要同時檢索多所圖書館的圖書館藏資料，下列何者最適宜？","tag":"","orig":"","options":[{"text":"科技政策研究與資訊中心的NDDS","isCorrect":false},{"text":"國家圖書館的NBINet","isCorrect":true},{"text":"清華大學的Metalib","isCorrect":false},{"text":"臺灣大學的Primo","isCorrect":false}]},{"origNum":"17","stem":"下列何者為影音檔的格式？","tag":"","orig":"","options":[{"text":"MP3","isCorrect":false},{"text":"JPG","isCorrect":false},{"text":"RAW","isCorrect":false},{"text":"AVI","isCorrect":true}]},{"origNum":"18","stem":"雲端運算依據服務類型分類，可以分為平台服務（platform as a service, PaaS）、軟體服務（software as a service, SaaS），以及下列何種服務？","tag":"","orig":"","options":[{"text":"知識服務（knowledge as a service）","isCorrect":false},{"text":"商務服務（business as a service）","isCorrect":false},{"text":"基礎建設服務（infrastructure as a service）","isCorrect":true},{"text":"網路服務（web services）","isCorrect":false}]},{"origNum":"19","stem":"除停用字（stop word）外，擷取文獻中每一個字，依字典方式排列，記錄其在文獻中的位置，製作成的索引檔稱之為下列何者？","tag":"","orig":"","options":[{"text":"字典檔（dictionary file）","isCorrect":false},{"text":"簽名檔（signature file）","isCorrect":false},{"text":"聚集檔（cluster file）","isCorrect":false},{"text":"倒置檔（inverted file）","isCorrect":true}]},{"origNum":"20","stem":"策略規劃之程序為何？①策略分析 ②目的及目標 ③願景使命 ④作業計劃 ⑤執行","tag":"","orig":"","options":[{"text":"①②③④⑤","isCorrect":false},{"text":"②①③④⑤","isCorrect":false},{"text":"③①②④⑤","isCorrect":true},{"text":"④②①③⑤","isCorrect":false}]},{"origNum":"21","stem":"根據我國圖書館設立及營運標準，有關公立公共圖書館基本館舍開放時間之敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"縣（市）立圖書館每週至少開放56 小時","isCorrect":true},{"text":"鄉（鎮、市）立圖書館每週至少開放50 小時","isCorrect":false},{"text":"直轄市山地原住民區立圖書館每週至少開放50 小時","isCorrect":false},{"text":"週六及週日開放；午間或夜間應至少開放1 小時","isCorrect":false}]},{"origNum":"22","stem":"依據CNS 13612 公共圖書館建築設備標準，下列那些空間為機能性空間？①機電設備空間<br>②兒童活動空間 ③警衛室 ④視聽室 ⑤討論室 ⑥電梯間","tag":"","orig":"","options":[{"text":"①③⑥","isCorrect":false},{"text":"①④⑤","isCorrect":false},{"text":"①④⑥","isCorrect":false},{"text":"②④⑤","isCorrect":true}]},{"origNum":"23","stem":"圖書館之電子化資訊檢索區管理系統有使用者資料管理、螢幕監控管理等功能，可使管理上能更完善與嚴密，但館員應小心處理使用者下列何種權利？","tag":"","orig":"","options":[{"text":"隱私權","isCorrect":true},{"text":"公民權","isCorrect":false},{"text":"著作權","isCorrect":false},{"text":"身分權","isCorrect":false}]},{"origNum":"24","stem":"根據我國「圖書館法」條文的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"為完整保存國家圖書文獻，國家圖書館為全國出版品之法定送存機關","isCorrect":false},{"text":"圖書館如因館藏毀損滅失、喪失保存價值或不堪使用者，每年在不超過館藏量百分之三範圍內，得辦理報廢","isCorrect":false},{"text":"政府機關（構）、學校、個人、法人、團體或出版機構發行第2 條第2 項之出版品，出版人應於發行時送存國家圖書館及立法院國會圖書館各一份","isCorrect":false},{"text":"出版人違反第15 條第2 項規定，經國家圖書館通知限期寄送，屆期仍不寄送者，由國家圖書館處該出版品定價三倍之罰鍰，並得按次連續處罰至其寄送為止","isCorrect":true}]},{"origNum":"25","stem":"影印整本書可能違反我國什麼法律？","tag":"","orig":"","options":[{"text":"商標法","isCorrect":false},{"text":"專利法","isCorrect":false},{"text":"圖書館法","isCorrect":false},{"text":"著作權法","isCorrect":true}]}]},{"id":"y107","year":"107 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2427｜25 題","questions":[{"origNum":"1","stem":"下列那一個管理的概念強調其技術與內涵應該包括自我超越、改變心智模式、建立共同願景、團隊學習、系統性思考等五項修煉？","tag":"","orig":"","options":[{"text":"程序學派","isCorrect":false},{"text":"官僚體制","isCorrect":false},{"text":"人道學派","isCorrect":false},{"text":"學習型組織","isCorrect":true}]},{"origNum":"2","stem":"為回應開放近用（open access）運動，近年來大學多利用下列何種服務將所產出之作品放在網路上供大眾取用？","tag":"","orig":"","options":[{"text":"機構典藏","isCorrect":true},{"text":"館際互借","isCorrect":false},{"text":"圖書館之友","isCorrect":false},{"text":"數位學習","isCorrect":false}]},{"origNum":"3","stem":"近年來在醫學領域，由於下列何者的發展逐漸受到重視，使得健康科學資訊的完整性也顯得更為重要？","tag":"","orig":"","options":[{"text":"實務醫學","isCorrect":false},{"text":"實習醫學","isCorrect":false},{"text":"實體醫學","isCorrect":false},{"text":"實證醫學","isCorrect":true}]},{"origNum":"4","stem":"下列何種概念對圖書館提供創客空間（makerspace）服務有重要的影響？","tag":"","orig":"","options":[{"text":"STEAM（Science、Technology、Engineering、Art、Mathematics）跨域教育潮流的興起","isCorrect":true},{"text":"STM（Science、Technology、Medicine）出版的盛行","isCorrect":false},{"text":"STI（Science &amp; Technology Indicator）評鑑指標的應用","isCorrect":false},{"text":"SWOT（Strengths、Weaknesses、Opportunities、Threats）分析的重視","isCorrect":false}]},{"origNum":"5","stem":"下列何者屬於圖書館相關的統計標準？","tag":"","orig":"","options":[{"text":"CNS13167","isCorrect":false},{"text":"CNS13157","isCorrect":false},{"text":"CNS13161","isCorrect":false},{"text":"CNS13151","isCorrect":true}]},{"origNum":"6","stem":"我國「個人資料保護法」中，關於同一原因事實造成多數當事人權利受侵害之事件，經當事人請求損害賠償合計最高總額的限制為下列何者？","tag":"","orig":"","options":[{"text":"新臺幣一億元","isCorrect":false},{"text":"新臺幣二億元","isCorrect":true},{"text":"新臺幣三億元","isCorrect":false},{"text":"新臺幣四億元","isCorrect":false}]},{"origNum":"7","stem":"下列何者是與醫學相關且可供免費檢索的資料庫？","tag":"","orig":"","options":[{"text":"ERIC","isCorrect":false},{"text":"IEL","isCorrect":false},{"text":"PubMed","isCorrect":true},{"text":"Embase","isCorrect":false}]},{"origNum":"8","stem":"標籤（tagging）並非新興的人類資訊活動，但在以下那個行為之後，就形成了當前網路世界中的社會性標籤（social tagging）？","tag":"","orig":"","options":[{"text":"登記","isCorrect":false},{"text":"儲存","isCorrect":false},{"text":"分享","isCorrect":true},{"text":"虛擬化","isCorrect":false}]},{"origNum":"9","stem":"下列何者為圖書館可進行數位行銷的核心概念？","tag":"","orig":"","options":[{"text":"讀者從參與者變旁觀者","isCorrect":false},{"text":"讀者從主導者變協同者","isCorrect":false},{"text":"讀者從旁觀者變參與者","isCorrect":true},{"text":"讀者與館員從雙向溝通變單向溝通","isCorrect":false}]},{"origNum":"10","stem":"下列何者為專供檢索開放近用期刊之期刊目錄？","tag":"","orig":"","options":[{"text":"DOAJ","isCorrect":true},{"text":"Ulrichsweb","isCorrect":false},{"text":"LISA","isCorrect":false},{"text":"Scopus","isCorrect":false}]},{"origNum":"11","stem":"「由作者支付額外出版費用，使個別文章在非全OA 的期刊中單獨開放免費取用」是指那一種OA 出版形式？","tag":"","orig":"","options":[{"text":"Hyper OA","isCorrect":false},{"text":"Bridge OA","isCorrect":false},{"text":"Blue OA","isCorrect":false},{"text":"Hybrid OA","isCorrect":true}]},{"origNum":"12","stem":"詮釋資料（metadata）的功能不包括以下何項？","tag":"","orig":"","options":[{"text":"定位","isCorrect":false},{"text":"探索","isCorrect":false},{"text":"文件記錄","isCorrect":false},{"text":"社群媒體分享®","isCorrect":true}]},{"origNum":"13","stem":"圖書館常用的評鑑工具LibQual+ 最主要的關懷面向為下列何者？","tag":"","orig":"","options":[{"text":"經費編列","isCorrect":false},{"text":"服務品質","isCorrect":true},{"text":"館藏發展政策","isCorrect":false},{"text":"資訊組織","isCorrect":false}]},{"origNum":"14","stem":"美國學者J. Shera 指出傳統圖書館學明顯受到功利主義和實用主義影響，他以下列何項敘述此觀點？","tag":"","orig":"","options":[{"text":"美國圖書館史的主要人物多為實行家（doer）而不是思想家（thinker）","isCorrect":true},{"text":"圖書館工作處理觀念問題重於資料問題","isCorrect":false},{"text":"圖書館工作關注目的（purpose）而非程序（process）","isCorrect":false},{"text":"圖書館工作以人為特色而不是工具","isCorrect":false}]},{"origNum":"15","stem":"Memex（Memory + Index）機器是由下列何人所構想提出？","tag":"","orig":"","options":[{"text":"Vannevar Bush","isCorrect":true},{"text":"Tefko Saracevic","isCorrect":false},{"text":"Robert Taylor","isCorrect":false},{"text":"Patrick Wilson","isCorrect":false}]},{"origNum":"16","stem":"目前世界上使用最廣的圖書分類法為下列何者？","tag":"","orig":"","options":[{"text":"美國國會分類法（LCC）","isCorrect":false},{"text":"杜威十進分類法（DDC）","isCorrect":true},{"text":"中文圖書分類法（CDC）","isCorrect":false},{"text":"國際十進分類法（UDC）","isCorrect":false}]},{"origNum":"17","stem":"《中文圖書分類法》將一般性傳記歸入以下那一類？","tag":"","orig":"","options":[{"text":"670 類","isCorrect":false},{"text":"680 類","isCorrect":false},{"text":"780 類","isCorrect":true},{"text":"790 類","isCorrect":false}]},{"origNum":"18","stem":"因應資訊科技的發展，有關書目控制與服務的各項系統、規則、標準之發展順序，下列何者最正確？","tag":"","orig":"","options":[{"text":"AACR、UNIMARC、MARC21、CMARC、RDA","isCorrect":false},{"text":"AACR、USMARC、CMARC、MARC21、RDA","isCorrect":true},{"text":"USMARC、AACR、CMARC、MARC21、RDA","isCorrect":false},{"text":"USMARC、AACR、MARC21、CMARC、RDA","isCorrect":false}]},{"origNum":"19","stem":"根據民國91 年國家圖書館委託中國圖書館學會研訂之《我國圖書館員專業倫理守則》中，明確訂定10 條守則，其中第1 條為下列何者？","tag":"","orig":"","options":[{"text":"館員應本中立原則，蒐集各種圖書資訊，維護讀者權益","isCorrect":false},{"text":"館員應積極維護閱讀自由，並抗拒不當壓力","isCorrect":true},{"text":"館員應基於平等原則提供服務，不得為差別待遇","isCorrect":false},{"text":"館員執行職務時，應嚴守業務機密、維護讀者隱私，不圖利自己或加損害他人","isCorrect":false}]},{"origNum":"20","stem":"XML 使用上通常會依使用目的另以其他規範語法來定義標籤集與結構，例如XML Schema 等，下列何者不屬於應用於XML 的規範語法？","tag":"","orig":"","options":[{"text":"DTD","isCorrect":false},{"text":"RSS","isCorrect":false},{"text":"RDA","isCorrect":true},{"text":"XHTML","isCorrect":false}]},{"origNum":"21","stem":"根據民國105 年教育部發布之《圖書館設立及營運標準》，公立公共圖書館之館藏量應以人口總數每人多少冊（件）為發展目標？","tag":"","orig":"","options":[{"text":"0.5 冊（件）","isCorrect":false},{"text":"1.5 冊（件）","isCorrect":false},{"text":"2 冊（件）","isCorrect":true},{"text":"4 冊（件）","isCorrect":false}]},{"origNum":"22","stem":"中國現存最早的類書是那一部？","tag":"","orig":"","options":[{"text":"冊府元龜","isCorrect":false},{"text":"皇覽","isCorrect":true},{"text":"藝文類聚","isCorrect":false},{"text":"永樂大典","isCorrect":false}]},{"origNum":"23","stem":"下列何者不屬於一次文獻？","tag":"","orig":"","options":[{"text":"會議論文","isCorrect":false},{"text":"備忘錄","isCorrect":false},{"text":"摘要","isCorrect":true},{"text":"技術報告","isCorrect":false}]},{"origNum":"24","stem":"美國「研究圖書館組織」（RLG）最早提出「館藏綱要」（conspectus）作為分析和規畫館藏的工具，該綱要將館藏分為幾個層級？","tag":"","orig":"","options":[{"text":"4 個層級","isCorrect":false},{"text":"5 個層級","isCorrect":false},{"text":"6 個層級","isCorrect":true},{"text":"7 個層級","isCorrect":false}]},{"origNum":"25","stem":"下列何者不屬於資訊中游的範圍？","tag":"","orig":"","options":[{"text":"分類","isCorrect":false},{"text":"引文分析","isCorrect":false},{"text":"資訊傳輸","isCorrect":true},{"text":"權威控制","isCorrect":false}]}]},{"id":"y106","year":"106 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2426｜25 題","questions":[{"origNum":"1","stem":"下列何者為全世界最大的書目中心？","tag":"","orig":"","options":[{"text":"OCLC","isCorrect":true},{"text":"RLIN","isCorrect":false},{"text":"STICNet","isCorrect":false},{"text":"NBINet","isCorrect":false}]},{"origNum":"2","stem":"何者為我國最大的圖書館從業人員及圖書資訊學專業人士所組成之社會團體？","tag":"","orig":"","options":[{"text":"中華民國圖書館學會","isCorrect":true},{"text":"中華圖書資訊學教育學會","isCorrect":false},{"text":"中華圖書資訊館際合作協會","isCorrect":false},{"text":"中華民國資訊素養學會","isCorrect":false}]},{"origNum":"3","stem":"為倡導人人閱讀，聯合國教科文組織從1996 年起，訂每年的幾月幾日為「世界圖書與版權日」？","tag":"","orig":"","options":[{"text":"1 月23 日","isCorrect":false},{"text":"4 月23 日","isCorrect":true},{"text":"5 月4 日","isCorrect":false},{"text":"7 月4 日","isCorrect":false}]},{"origNum":"4","stem":"中國最早的分類目錄是：","tag":"","orig":"","options":[{"text":"七略","isCorrect":true},{"text":"漢書藝文志","isCorrect":false},{"text":"隋書經籍志","isCorrect":false},{"text":"文獻通考","isCorrect":false}]},{"origNum":"5","stem":"在中國創辦第一所圖書館學校的韋棣華女士為那一國家的人？","tag":"","orig":"","options":[{"text":"美國人","isCorrect":true},{"text":"英國人","isCorrect":false},{"text":"中國人","isCorrect":false},{"text":"西班牙人","isCorrect":false}]},{"origNum":"6","stem":"國際圖書館協會聯盟（IFLA）於2010 年出版的公共圖書館服務綱領（The Public Library Service Guidelines），建議圖書館一般的館藏依照被服務人口計算，以每人多少冊為基準？","tag":"","orig":"","options":[{"text":"0.5 冊至1 冊","isCorrect":false},{"text":"2 冊至3 冊","isCorrect":true},{"text":"3 冊至4 冊","isCorrect":false},{"text":"4.5 冊至5 冊","isCorrect":false}]},{"origNum":"7","stem":"中國機讀編目格式中，欄位856 的功用為記載下列何項？","tag":"","orig":"","options":[{"text":"索書號","isCorrect":false},{"text":"登錄號","isCorrect":false},{"text":"電子資源存取相關資訊","isCorrect":true},{"text":"輔助檢索款目","isCorrect":false}]},{"origNum":"8","stem":"下列何者為電子書的目錄系統？","tag":"","orig":"","options":[{"text":"電子圖書標準（Electronic Publication，ePub）","isCorrect":false},{"text":"書籍線上資訊交換標準（Online Information eXchange，ONIX）","isCorrect":false},{"text":"線上公用目錄系統（Online Public Access Catalog，OPAC）","isCorrect":false},{"text":"開放式出版發布系統（Open Publication Distribution System，OPDS）","isCorrect":true}]},{"origNum":"9","stem":"杜威十進分類法中之索引是一種：","tag":"","orig":"","options":[{"text":"相關索引（Relative Index）","isCorrect":true},{"text":"列舉索引（Enumerative Index）","isCorrect":false},{"text":"人名索引（Name Index）","isCorrect":false},{"text":"地名索引（Geographic Index）","isCorrect":false}]},{"origNum":"10","stem":"下列何者為階層式結構的分類法？①杜威十進分類法 ②美國國會圖書館分類法 ③中國圖書分類法 ④冒號分類法","tag":"","orig":"","options":[{"text":"①②","isCorrect":false},{"text":"②④","isCorrect":false},{"text":"①④","isCorrect":false},{"text":"①③","isCorrect":true}]},{"origNum":"11","stem":"下列何者不是全面品質管理（Total Quality Management, TQM）的核心觀點？","tag":"","orig":"","options":[{"text":"強調顧客","isCorrect":false},{"text":"全員參與","isCorrect":false},{"text":"持續改進","isCorrect":false},{"text":"加強對員工的控制","isCorrect":true}]},{"origNum":"12","stem":"資訊素養（information literacy）這個名詞是在1974 年，由下列何者提出？","tag":"","orig":"","options":[{"text":"Carol C. Kuhlthau","isCorrect":false},{"text":"Paul G. Zurkowski","isCorrect":true},{"text":"Mike Eisenberg","isCorrect":false},{"text":"Patricia Breivikl","isCorrect":false}]},{"origNum":"13","stem":"Web of Knowledge（WOK）是網路版的：","tag":"","orig":"","options":[{"text":"引文索引系統","isCorrect":true},{"text":"數據資料庫系統","isCorrect":false},{"text":"電子書資料庫系統","isCorrect":false},{"text":"名錄資料庫系統","isCorrect":false}]},{"origNum":"14","stem":"下列那一個系統最適合查詢某一本圖書資料在國內那些圖書館有館藏？","tag":"","orig":"","options":[{"text":"Google Scholar","isCorrect":false},{"text":"全國圖書書目資訊網","isCorrect":true},{"text":"全國新書資訊網","isCorrect":false},{"text":"國家圖書館館藏目錄系統","isCorrect":false}]},{"origNum":"15","stem":"下列那一個資料庫最適合用來查詢美國法院判決全文？","tag":"","orig":"","options":[{"text":"BIOSIS","isCorrect":false},{"text":"SCI","isCorrect":false},{"text":"LEXIS/NEXIS","isCorrect":true},{"text":"ABI/INFORM","isCorrect":false}]},{"origNum":"16","stem":"有關CSS（Cascading Style Sheet）的敘述，下列何者正確？","tag":"","orig":"","options":[{"text":"是一種資料庫查詢語言","isCorrect":false},{"text":"可用於網頁排版","isCorrect":true},{"text":"主要用來取代HTML","isCorrect":false},{"text":"主要用來分析網頁內容主題","isCorrect":false}]},{"origNum":"17","stem":"ISO2709 是指：","tag":"","orig":"","options":[{"text":"國際標準書目著錄方式","isCorrect":false},{"text":"國際標準書號","isCorrect":false},{"text":"資料查尋與檢索標準","isCorrect":false},{"text":"國際標準書目記錄交換格式","isCorrect":true}]},{"origNum":"18","stem":"URL 以https://表示的網站，是使用下列何種加密網頁技術？","tag":"","orig":"","options":[{"text":"PGP（Pretty Good Privacy）","isCorrect":false},{"text":"SET（Secure Electronic Transaction）","isCorrect":false},{"text":"SSL（Secure Socket Layer）","isCorrect":true},{"text":"WEP（Wired Equivalent Privacy）","isCorrect":false}]},{"origNum":"19","stem":"下列那個類型之圖書館的任務為「徵集、整理及典藏全國圖書資訊，保存文化，弘揚學術，研究、推動及輔導全國各類圖書館之發展」？","tag":"","orig":"","options":[{"text":"公共圖書館","isCorrect":false},{"text":"專門圖書館","isCorrect":false},{"text":"國家圖書館","isCorrect":true},{"text":"中小學圖書館","isCorrect":false}]},{"origNum":"20","stem":"下列何種裝置可防止圖書資料在未完成借閱手續時，被取出圖書館？","tag":"","orig":"","options":[{"text":"圖書館自動化管理系統","isCorrect":false},{"text":"圖書出納系統","isCorrect":false},{"text":"自助借／還書系統","isCorrect":false},{"text":"圖書館安全系統","isCorrect":true}]},{"origNum":"21","stem":"根據我國圖書館法，圖書館每年得自行報廢之館藏，至多不得超過館藏量之多少比率？","tag":"","orig":"","options":[{"text":"1%","isCorrect":false},{"text":"2%","isCorrect":false},{"text":"3%","isCorrect":true},{"text":"4%","isCorrect":false}]},{"origNum":"22","stem":"圖書館研擬總體目標，為圖書館在其所處環境中定位，是下列那一種計畫？","tag":"","orig":"","options":[{"text":"訓練計畫","isCorrect":false},{"text":"作業計畫","isCorrect":false},{"text":"策略計畫","isCorrect":true},{"text":"行動計畫","isCorrect":false}]},{"origNum":"23","stem":"國立自然科學博物館圖書室以該館員工為主要服務對象，該館屬於那一類型的圖書館？","tag":"","orig":"","options":[{"text":"國家圖書館","isCorrect":false},{"text":"公共圖書館","isCorrect":false},{"text":"研究圖書館","isCorrect":false},{"text":"專門圖書館","isCorrect":true}]},{"origNum":"24","stem":"一般來說，美國大學之University Librarian 一詞，專指圖書館的：","tag":"","orig":"","options":[{"text":"館員","isCorrect":false},{"text":"書目專家","isCorrect":false},{"text":"館長","isCorrect":true},{"text":"諮詢委員","isCorrect":false}]},{"origNum":"25","stem":"對於精神疾病讀者的處理措施，何者不恰當？","tag":"","orig":"","options":[{"text":"館員保持冷靜","isCorrect":false},{"text":"安排到其他空間，與一般讀者隔離","isCorrect":false},{"text":"請館員從事心理諮商","isCorrect":true},{"text":"依據館方作業程序，通知相關單位處理","isCorrect":false}]}]},{"id":"y105","year":"105 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2426｜25 題","questions":[{"origNum":"1","stem":"下列何者是將原本單本流傳的書籍，匯集成一套書，並給予一個概括各書的總名稱而成？","tag":"","orig":"","options":[{"text":"政書","isCorrect":false},{"text":"類書","isCorrect":false},{"text":"叢書","isCorrect":true},{"text":"百科全書","isCorrect":false}]},{"origNum":"2","stem":"依我國著作權法規定，下列何者不是「合理使用」的判斷標準？","tag":"","orig":"","options":[{"text":"利用之目的","isCorrect":false},{"text":"著作之性質","isCorrect":false},{"text":"利用占整體之比例","isCorrect":false},{"text":"對創作者名譽之影響","isCorrect":true}]},{"origNum":"3","stem":"下列那一位目錄學家認為編製目錄應當以人類書，而非以書類人？","tag":"","orig":"","options":[{"text":"鄭樵","isCorrect":true},{"text":"馬端臨","isCorrect":false},{"text":"晁公武","isCorrect":false},{"text":"陳振孫","isCorrect":false}]},{"origNum":"4","stem":"我國錄音錄影資料為促進銷售與出版統計，需向國家圖書館國際書號中心申請錄音/錄影資料代碼，此代碼為下列何者？","tag":"","orig":"","options":[{"text":"ISBN","isCorrect":false},{"text":"ISSN","isCorrect":false},{"text":"CIP","isCorrect":false},{"text":"ISRC","isCorrect":true}]},{"origNum":"5","stem":"下列何者可以作為控制詞彙的工具？","tag":"","orig":"","options":[{"text":"LCSH","isCorrect":true},{"text":"NEXIS","isCorrect":false},{"text":"MEDLARS","isCorrect":false},{"text":"OhioLINK","isCorrect":false}]},{"origNum":"6","stem":"下列何者是由美國出版者協會（AAP）制定屬於電子書與數位出版相關資訊的metadata 格式？","tag":"","orig":"","options":[{"text":"ONIX","isCorrect":true},{"text":"OAIS","isCorrect":false},{"text":"FRBR","isCorrect":false},{"text":"MODS","isCorrect":false}]},{"origNum":"7","stem":"針對每年出版的名錄、指南等工具書的採購，圖書館宜採用那一種方式？","tag":"","orig":"","options":[{"text":"一次購買（regular order）","isCorrect":false},{"text":"長期訂購（standing order）","isCorrect":true},{"text":"指令統購（blanket order）","isCorrect":false},{"text":"全數訂購（over all order）","isCorrect":false}]},{"origNum":"8","stem":"欲分析不同職業別（如士、農、工、商等四類）讀者，給予圖書館滿意度分數（若以100 分為滿分）差距是否達顯著差異，下列那一種統計分析方法最適用？","tag":"","orig":"","options":[{"text":"t 檢定","isCorrect":false},{"text":"卡方檢定","isCorrect":false},{"text":"變異數分析","isCorrect":true},{"text":"迴歸分析","isCorrect":false}]},{"origNum":"9","stem":"「世界閱讀日」的由來跟下列那一位文學家有關係？","tag":"","orig":"","options":[{"text":"賽萬提斯（Miguel de Cervantes Saavedra）","isCorrect":true},{"text":"唐吉軻德（Don Quixote）","isCorrect":false},{"text":"歌德（Johann Wolfgang von Goethe）","isCorrect":false},{"text":"海明威（Ernest Hemingway）","isCorrect":false}]},{"origNum":"10","stem":"中國圖書分類法中，有關圖書資訊學方面的書籍屬於那一類號？","tag":"","orig":"","options":[{"text":"120","isCorrect":false},{"text":"240","isCorrect":false},{"text":"020","isCorrect":true},{"text":"520","isCorrect":false}]},{"origNum":"11","stem":"某所公立公共圖書館其館藏總量為20 萬冊（件），因借閱頻繁而資料破損或遺失，如依「公共圖書館設立及營運基準」，每一年可以自行報廢的資料上限為何？","tag":"","orig":"","options":[{"text":"2000 冊（件）","isCorrect":false},{"text":"4000 冊（件）","isCorrect":false},{"text":"6000 冊（件）","isCorrect":true},{"text":"8000 冊（件）","isCorrect":false}]},{"origNum":"12","stem":"下列那一個英文簡稱的目錄檢索系統無法找尋政府出版品？","tag":"","orig":"","options":[{"text":"NBINet","isCorrect":false},{"text":"GRB","isCorrect":false},{"text":"OPEN","isCorrect":false},{"text":"PQDD","isCorrect":true}]},{"origNum":"13","stem":"下列資料庫，何者可查詢到其所收錄之期刊文章的參考文獻？","tag":"","orig":"","options":[{"text":"Web of Science","isCorrect":true},{"text":"Journal Citation Reports","isCorrect":false},{"text":"中文圖書資訊學文獻摘要資料庫","isCorrect":false},{"text":"臺灣期刊論文索引系統","isCorrect":false}]},{"origNum":"14","stem":"由國際標準組織制定的「資訊與文獻‒圖書館績效指標」是下列那一項？","tag":"","orig":"","options":[{"text":"ISO 11620","isCorrect":true},{"text":"ISO 9000","isCorrect":false},{"text":"ISO 9001","isCorrect":false},{"text":"CNS13151","isCorrect":false}]},{"origNum":"15","stem":"資訊素養教學時，讓學生利用資訊去探索問題或解決問題，這是下列那一種學習方法的應用？","tag":"","orig":"","options":[{"text":"能力導向學習（Competency-based learning）","isCorrect":false},{"text":"問題導向學習（Problem-based learning）","isCorrect":true},{"text":"資源導向學習（Resource-based learning）","isCorrect":false},{"text":"專題導向學習（Project-based learning）","isCorrect":false}]},{"origNum":"16","stem":"為讀者舉辦讀書會是圖書館的那一項工作？","tag":"","orig":"","options":[{"text":"轉介服務","isCorrect":false},{"text":"流通服務","isCorrect":false},{"text":"推廣服務","isCorrect":true},{"text":"技術服務","isCorrect":false}]},{"origNum":"17","stem":"下列那一項參考資源可以依綜合、社會科學、人文學、科技四大領域查找美加出版圖書的書評？","tag":"","orig":"","options":[{"text":"ABC Clio","isCorrect":false},{"text":"ARBA","isCorrect":true},{"text":"RUSA","isCorrect":false},{"text":"LDAP","isCorrect":false}]},{"origNum":"18","stem":"下列何者不是按需印刷（Print On Demand，POD）的特點？","tag":"","orig":"","options":[{"text":"庫存壓力低","isCorrect":false},{"text":"出版速度快","isCorrect":false},{"text":"客製化列印","isCorrect":false},{"text":"印刷量固定","isCorrect":true}]},{"origNum":"19","stem":"智慧型資訊檢索技術主要結合人工智慧與下列那一種處理技術？","tag":"","orig":"","options":[{"text":"權威控制","isCorrect":false},{"text":"控制詞彙","isCorrect":false},{"text":"自然語言","isCorrect":true},{"text":"布林邏輯","isCorrect":false}]},{"origNum":"20","stem":"檢索功能的萬用字元（wild card）與下列那一項檢索功能相似？","tag":"","orig":"","options":[{"text":"布林邏輯（Boolean logic）","isCorrect":false},{"text":"切截查詢（truncation）","isCorrect":true},{"text":"字詞的鄰近程度（proximity）","isCorrect":false},{"text":"片語查詢（phrase search）","isCorrect":false}]},{"origNum":"21","stem":"下列何者不是我國圖書館相關法規規定之國民小學圖書館館藏基準數量？","tag":"","orig":"","options":[{"text":"館藏圖書六千種以上","isCorrect":false},{"text":"每位學生四十種以上的圖書","isCorrect":false},{"text":"館藏期刊十五種以上","isCorrect":false},{"text":"館藏報紙五種以上","isCorrect":true}]},{"origNum":"22","stem":"根據我國圖書館相關法規規定，大學圖書館專業人員應占的比例是多少？","tag":"","orig":"","options":[{"text":"二分之一","isCorrect":false},{"text":"三分之一","isCorrect":false},{"text":"三分之二","isCorrect":true},{"text":"四分之一","isCorrect":false}]},{"origNum":"23","stem":"臺灣地區那一類圖書館館數最多？","tag":"","orig":"","options":[{"text":"專門圖書館","isCorrect":false},{"text":"中小學圖書館","isCorrect":true},{"text":"公共圖書館","isCorrect":false},{"text":"大專校院圖書館","isCorrect":false}]},{"origNum":"24","stem":"某出版社出版定價一千元之新書，未依規定送存國家圖書館。經國家圖書館通知後，該出版社屆時仍不送存。依法該出版社將被處以多少之罰鍰？","tag":"","orig":"","options":[{"text":"一千元","isCorrect":false},{"text":"五千元","isCorrect":false},{"text":"一萬元","isCorrect":true},{"text":"一萬五千元","isCorrect":false}]},{"origNum":"25","stem":"同一類書，著者相同，而作品不同時，下列那些敘述正確？<br>①需再以作品號為區別 ②作品號包括種次號、版次號以及部冊號 ③種次號用以區分不同版本的書 ④一部書分數冊印行時，加部冊號","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":true},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]}]},{"id":"y104","year":"104 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2423｜25 題","questions":[{"origNum":"1","stem":"尤金．加菲爾德（Eugene Garfield）將一種分析方法推廣到所有科學領域，對於學術評鑑及學術研究有相當重要的影響，請問此方法為何？","tag":"","orig":"","options":[{"text":"書目耦合分析","isCorrect":false},{"text":"引文分析","isCorrect":true},{"text":"布萊德福定律分析","isCorrect":false},{"text":"齊夫定律分析","isCorrect":false}]},{"origNum":"2","stem":"下列何者裝幀方式的產生時間大約在中唐以後，改革書籍裝幀方式，並正式進入冊葉書籍的階段？","tag":"","orig":"","options":[{"text":"葉子裝","isCorrect":false},{"text":"經摺裝","isCorrect":true},{"text":"蝴蝶裝","isCorrect":false},{"text":"包背裝","isCorrect":false}]},{"origNum":"3","stem":"中國目錄學中，所謂的「別裁」相當於現代編目學中的：","tag":"","orig":"","options":[{"text":"分析","isCorrect":true},{"text":"權威控制","isCorrect":false},{"text":"引用分析","isCorrect":false},{"text":"著錄依據","isCorrect":false}]},{"origNum":"4","stem":"全球最大的網路書店Amazon，於2007 年推出的電子書閱讀器是：","tag":"","orig":"","options":[{"text":"Nook","isCorrect":false},{"text":"Kindle","isCorrect":true},{"text":"e-Reader","isCorrect":false},{"text":"nReader","isCorrect":false}]},{"origNum":"5","stem":"雜誌屬於期刊的範圍，係指刊期在幾日以上、幾月以下，以一定名稱按期發行的刊物？","tag":"","orig":"","options":[{"text":"15 日以上，2 月以下","isCorrect":false},{"text":"15 日以上，3 月以下","isCorrect":false},{"text":"7 日以上，2 月以下","isCorrect":false},{"text":"7 日以上，3 月以下","isCorrect":true}]},{"origNum":"6","stem":"杜威十進分類法 （Dewey Decimal Classification）的第一版是在何時出版？","tag":"","orig":"","options":[{"text":"1866","isCorrect":false},{"text":"1876","isCorrect":true},{"text":"1886","isCorrect":false},{"text":"1896","isCorrect":false}]},{"origNum":"7","stem":"美國國家資訊標準局專業出版學會（NISO/ALPSP），在2008 年4 月公布規劃期刊論文有七種版本。已經接受的稿件，準備出版，而正在對文字、圖片、引用文獻進行審核及版面編輯等稱為：","tag":"","orig":"","options":[{"text":"被接受的稿本（accepted manuscript）","isCorrect":false},{"text":"修訂版（corrected version of record）","isCorrect":false},{"text":"草稿版（version of manuscript）","isCorrect":false},{"text":"編輯審定中的版本（proof）","isCorrect":true}]},{"origNum":"8","stem":"學術出版社群的核心實務參與者，包括：作者、編輯群及：","tag":"","orig":"","options":[{"text":"讀者","isCorrect":false},{"text":"索引者","isCorrect":false},{"text":"傳播者","isCorrect":false},{"text":"評閱者","isCorrect":true}]},{"origNum":"9","stem":"請讀者在圖書館內閱讀書籍或期刊後，將其留置桌上，不必上架，藉以評鑑館藏是屬於那一種館藏評鑑法？","tag":"","orig":"","options":[{"text":"館內使用調查法","isCorrect":true},{"text":"引用文獻分析法","isCorrect":false},{"text":"專家評鑑法","isCorrect":false},{"text":"資料提供能力評鑑法","isCorrect":false}]},{"origNum":"10","stem":"下列那一項是醫學資料庫常用的主題詞彙表？","tag":"","orig":"","options":[{"text":"MeSH","isCorrect":true},{"text":"LCSH","isCorrect":false},{"text":"NLMSH","isCorrect":false},{"text":"NihSH","isCorrect":false}]},{"origNum":"11","stem":"以下何者不是評鑑參考服務常用的方法？","tag":"","orig":"","options":[{"text":"使用者問卷調查","isCorrect":false},{"text":"觀察參考館員進行參考服務的過程，以評估館員之表現","isCorrect":false},{"text":"分析及統計參考服務紀錄單","isCorrect":false},{"text":"引用文獻分析","isCorrect":true}]},{"origNum":"12","stem":"以下有關Taylor 所提出之問題諮商理論（question-negotiation）之敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"是有關圖書館參考晤談過程之探討","isCorrect":false},{"text":"資訊尋求者有不同層次的資訊需求，其資訊需求可能會隨時間或環境異動","isCorrect":false},{"text":"資訊尋求者之真正需求與其提出的參考問題，往往是有差距的","isCorrect":false},{"text":"資訊尋求者通常可以清楚表達本身的資訊需求","isCorrect":true}]},{"origNum":"13","stem":"計算圖書館工作人員時，必須利用全時等量（full-time equivalent, FTE）的觀念，請問若某圖書館僱用三位館員，其中一位的工作時數為全職人員的四分之一，一位的工作時數為全職人員的二分之一，一位為全職人員，這三位的工作時數加起來共有多少個全時等量人員？","tag":"","orig":"","options":[{"text":"4","isCorrect":false},{"text":"3","isCorrect":false},{"text":"2.5","isCorrect":false},{"text":"1.75","isCorrect":true}]},{"origNum":"14","stem":"在網路資源整理中，俗民分類（Folksonomy）的概念是指：","tag":"","orig":"","options":[{"text":"民俗資源分類表","isCorrect":false},{"text":"社會性分類法","isCorrect":true},{"text":"美國原住民分類法","isCorrect":false},{"text":"特藏分類法","isCorrect":false}]},{"origNum":"15","stem":"將資訊素養融入各科教學的課程設計，常用的模式為下列何者？","tag":"","orig":"","options":[{"text":"Big 3","isCorrect":false},{"text":"Big 4","isCorrect":false},{"text":"Big 5","isCorrect":false},{"text":"Big 6","isCorrect":true}]},{"origNum":"16","stem":"下列那一個管理學派認為人類社會及生活複雜多變，沒有單一原則可放諸四海皆準，因而主張管理者應該考慮組織內外的各種可能變項？","tag":"","orig":"","options":[{"text":"系統學派","isCorrect":false},{"text":"程序學派","isCorrect":false},{"text":"情境學派","isCorrect":true},{"text":"行為學派","isCorrect":false}]},{"origNum":"17","stem":"下列何者屬於綠建築圖書館的概念？①採用無毒建材 ②採用自然光 ③館內外綠化 ④廢水回收再利用 ⑤採用密閉空調","tag":"","orig":"","options":[{"text":"①②③④","isCorrect":true},{"text":"①②③⑤","isCorrect":false},{"text":"②③④⑤","isCorrect":false},{"text":"①②④⑤","isCorrect":false}]},{"origNum":"18","stem":"圖書館在擬定計畫、分配資源及作決策時都應當以下列那一項為最高指導原則？","tag":"","orig":"","options":[{"text":"業務預算方式（operating budget）","isCorrect":false},{"text":"組織文化（organizational culture）","isCorrect":false},{"text":"考核標準（staff evaluation）","isCorrect":false},{"text":"任務宣言（mission statement）","isCorrect":true}]},{"origNum":"19","stem":"以下何者不是專門圖書館？","tag":"","orig":"","options":[{"text":"宗教圖書館","isCorrect":false},{"text":"醫學圖書館","isCorrect":false},{"text":"學校圖書館","isCorrect":true},{"text":"公司圖書館","isCorrect":false}]},{"origNum":"20","stem":"某圖書館之組織結構分成採編、閱覽、典藏、參考、推廣等部門，該館是採用下列那一種部門劃分方式？","tag":"","orig":"","options":[{"text":"功能","isCorrect":true},{"text":"顧客","isCorrect":false},{"text":"地區","isCorrect":false},{"text":"學科","isCorrect":false}]},{"origNum":"21","stem":"公共圖書館地理位置的選擇，應考慮下列那些事項？①位置適中，交通方便 ②便於日後的發展、擴建 ③環境安靜、優雅，防止各種干擾和污染 ④社區人士的社經地位","tag":"","orig":"","options":[{"text":"①②③","isCorrect":true},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false},{"text":"①②④","isCorrect":false}]},{"origNum":"22","stem":"某圖書館附近開了一家租書店，吸引很多青少年前往，並造成該館使用率下降。根據SWOT 分析，這家租書店帶給圖書館的是下列何者？","tag":"","orig":"","options":[{"text":"優勢","isCorrect":false},{"text":"劣勢","isCorrect":false},{"text":"機會","isCorrect":false},{"text":"威脅","isCorrect":true}]},{"origNum":"23","stem":"用以擴大檢索結果的布林邏輯運算元為下列何者？","tag":"","orig":"","options":[{"text":"AND","isCorrect":false},{"text":"OR","isCorrect":true},{"text":"NOT","isCorrect":false},{"text":"XOR","isCorrect":false}]},{"origNum":"24","stem":"以下何者為我國出版品之法定送存機關？","tag":"","orig":"","options":[{"text":"市立圖書館","isCorrect":false},{"text":"中央研究院","isCorrect":false},{"text":"國家檔案局","isCorrect":false},{"text":"國家圖書館","isCorrect":true}]},{"origNum":"25","stem":"假設你的圖書館採用杜威十進分類法，若讀者詢問要找尋地理資料，請問你應該請他到那一類的書架瀏覽？","tag":"","orig":"","options":[{"text":"200 類","isCorrect":false},{"text":"400 類","isCorrect":false},{"text":"700 類","isCorrect":false},{"text":"900 類","isCorrect":true}]}]},{"id":"y103","year":"103 年","meta":"公務人員普通考試｜圖書資訊學概要｜測驗題代號 2424｜25 題","questions":[{"origNum":"1","stem":"依據「公共圖書館設立及營運基準」，圖書館每週開放時數以不少於多少小時為原則？","tag":"","orig":"","options":[{"text":"40 小時","isCorrect":false},{"text":"44 小時","isCorrect":true},{"text":"48 小時","isCorrect":false},{"text":"52 小時","isCorrect":false}]},{"origNum":"2","stem":"在圖書館標示系統中，下列何者是向讀者（使用者）提供一些和館舍服務有關的訊息，如開放時間、服務項目和設施規則等？","tag":"","orig":"","options":[{"text":"告示性標示","isCorrect":true},{"text":"指引性標示","isCorrect":false},{"text":"辨識性標示","isCorrect":false},{"text":"方向性標示","isCorrect":false}]},{"origNum":"3","stem":"劉歆繼承父親劉向校書事業，所完成的綜合性分類書目為下列何者？","tag":"","orig":"","options":[{"text":"中經新簿","isCorrect":false},{"text":"別錄","isCorrect":false},{"text":"七略","isCorrect":true},{"text":"漢書藝文志","isCorrect":false}]},{"origNum":"4","stem":"有關大學機構典藏（Institutional Repository）的特徵，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"收錄的內容為數位形式，且多以學術性內容為主","isCorrect":false},{"text":"典藏內容和運作方式可由機構或機構內的社群來決定","isCorrect":false},{"text":"有來自母機構的支持，更能永續發展","isCorrect":false},{"text":"機構典藏的全文內容可以免費開放取用，在使用上沒有智慧財產權的問題","isCorrect":true}]},{"origNum":"5","stem":"依我國著作權法規定，供公眾使用之圖書館，有關於著作之重製，下列何者錯誤？","tag":"","orig":"","options":[{"text":"基於保存資料之必要，而將著作加以重製","isCorrect":false},{"text":"將絕版或難以購得之著作加以重製","isCorrect":false},{"text":"應閱覽人個人研究之要求，重製已公開發表著作之一部分","isCorrect":false},{"text":"為增加讀者借閱使用的機會而將著作加以重製","isCorrect":true}]},{"origNum":"6","stem":"以下何者不是美國圖書館學會（ALA）「圖書館員專業倫理（Code of Ethics）」的內涵？","tag":"","orig":"","options":[{"text":"提供圖書館讀者最高層次的服務","isCorrect":false},{"text":"站在保護讀者的立場，查禁某些觀點的圖書資源","isCorrect":true},{"text":"保障每位圖書館讀者借閱資料的隱私","isCorrect":false},{"text":"尊重智慧財產權，平衡作者與讀者間的利益","isCorrect":false}]},{"origNum":"7","stem":"都柏林核心集（Dublin Core）是指下列何者？","tag":"","orig":"","options":[{"text":"描述數位資源的核心欄位","isCorrect":true},{"text":"描述電子資源的主題詞表","isCorrect":false},{"text":"描述數位資源的權威檔","isCorrect":false},{"text":"描述電子資源的館藏檔","isCorrect":false}]},{"origNum":"8","stem":"臺灣地區若要申請ISBN 應向那一個單位申請？","tag":"","orig":"","options":[{"text":"立法院","isCorrect":false},{"text":"國家圖書館","isCorrect":true},{"text":"教育部","isCorrect":false},{"text":"文化部","isCorrect":false}]},{"origNum":"9","stem":"圖書編目之主要題名來源，應以何處之記錄為準？","tag":"","orig":"","options":[{"text":"版權頁","isCorrect":false},{"text":"封面","isCorrect":false},{"text":"書名頁","isCorrect":true},{"text":"逐頁題名","isCorrect":false}]},{"origNum":"10","stem":"下列有關圖書分類的基本原則的敘述，一般而言何者為宜？①先依主題，再依形式 ②圖書分類應以圖書內容的主題性質為基本標準 ③如一本書有三個以上主題，應以第一個主題為主 ④同一本書的適用類號不止一個時，應選擇對本館及讀者最有用的類號","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":true},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]},{"origNum":"11","stem":"期刊論文版本是數位時代的新問題，英國VERSIONS 研究計畫將期刊論文依其形成的重要階段，規劃成五個版本，有原始稿本（draft）、投稿本（submitted version）、接受版（accepted version）、正式版（published version）及：","tag":"","orig":"","options":[{"text":"修正版（corrected version）","isCorrect":false},{"text":"完成版（completed version）","isCorrect":false},{"text":"更新版（updated version）","isCorrect":true},{"text":"最終版（final version）","isCorrect":false}]},{"origNum":"12","stem":"查詢歷屆諾貝爾獎得主，及重大地震災難等資料，可利用下列那種參考工具？","tag":"","orig":"","options":[{"text":"目錄","isCorrect":false},{"text":"手冊","isCorrect":false},{"text":"年鑑","isCorrect":true},{"text":"傳記","isCorrect":false}]},{"origNum":"13","stem":"資訊素養網站之設計原則，下列何者錯誤？","tag":"","orig":"","options":[{"text":"每個網頁的版式力求一致","isCorrect":false},{"text":"盡量使用紅色來強調重點","isCorrect":true},{"text":"每張圖都要加上替代文字說明","isCorrect":false},{"text":"每個網頁都要加上網頁路徑標示","isCorrect":false}]},{"origNum":"14","stem":"所謂公開取用（open access）期刊的特性描述，以下何者錯誤？","tag":"","orig":"","options":[{"text":"具有方便大眾取閱的精神","isCorrect":false},{"text":"一般以免費的模式提供讀者使用","isCorrect":false},{"text":"通常是電子形式","isCorrect":false},{"text":"屬於無著作權之期刊","isCorrect":true}]},{"origNum":"15","stem":"若欲查找有關醫藥健康照護的資訊，可用下列那一個免費檢索的資料庫？","tag":"","orig":"","options":[{"text":"Medline","isCorrect":false},{"text":"MDL/ISIS","isCorrect":false},{"text":"PubMed","isCorrect":true},{"text":"ACM Digital Library","isCorrect":false}]},{"origNum":"16","stem":"以下有關高品質參考館藏之特性描述，何者錯誤？","tag":"","orig":"","options":[{"text":"資料新穎","isCorrect":false},{"text":"對讀者有幫助的資料","isCorrect":false},{"text":"為電子形式資料，方便讀者遠端使用","isCorrect":true},{"text":"具高評價之資料","isCorrect":false}]},{"origNum":"17","stem":"以下來自「ISO 11620 資訊與文獻－圖書館績效指標」的部分指標：①每個題名編目的花費 ②每年每人平均館內使用圖書資料量 ③圖書館提供圖書資料流通的平均成本 ④處理資料的平均時間。前述那些指標可評量技術服務之績效？","tag":"","orig":"","options":[{"text":"①③","isCorrect":false},{"text":"①④","isCorrect":true},{"text":"①②③","isCorrect":false},{"text":"①②③④","isCorrect":false}]},{"origNum":"18","stem":"下列那些是有關圖書館人力資源發展的正確敘述？①圖書館需定期實施教育訓練課程，使員工知能持續發展 ②圖書館志工是義務職，人員經常流動，因此無需納入教育訓練課程 ③教育訓練的主題應僅提供專業知能訓練，無需納入自我啟發課程 ④透過教育訓練，可幫助新進館員適應組織文化","tag":"","orig":"","options":[{"text":"①②","isCorrect":false},{"text":"①③","isCorrect":false},{"text":"①④","isCorrect":true},{"text":"②④","isCorrect":false}]},{"origNum":"19","stem":"搜尋引擎優化（SEO, Search Engine Optimization）的主要目的為何？","tag":"","orig":"","options":[{"text":"過濾電腦病毒","isCorrect":false},{"text":"提供推薦服務","isCorrect":false},{"text":"提升網頁排名","isCorrect":true},{"text":"減少垃圾郵件","isCorrect":false}]},{"origNum":"20","stem":"下列何者為機構典藏（Institutional Repository）的主要蒐藏？","tag":"","orig":"","options":[{"text":"機構員工的研究產出或成果","isCorrect":true},{"text":"機構的人力資源資料","isCorrect":false},{"text":"符合機構設置目的的外購資料","isCorrect":false},{"text":"機構交換與贈送所得的資料","isCorrect":false}]},{"origNum":"21","stem":"公共圖書館那些服務空間宜設置在主樓層？①公用目錄查詢區 ②流通服務台 ③專科閱覽室 ④參考服務區","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"②③④","isCorrect":false},{"text":"①②④","isCorrect":true},{"text":"①③④","isCorrect":false}]},{"origNum":"22","stem":"下列那些系統可以統計圖書館入館人次？①編目系統 ②門禁系統 ③刷卡系統 ④複印機計數系統","tag":"","orig":"","options":[{"text":"①②","isCorrect":false},{"text":"②③","isCorrect":true},{"text":"③④","isCorrect":false},{"text":"①④","isCorrect":false}]},{"origNum":"23","stem":"以下何者不符合我國圖書館相關法規對圖書館專業人員的認定？","tag":"","orig":"","options":[{"text":"國內外圖書資訊相關系所畢業者","isCorrect":false},{"text":"國家考試圖書資訊管理類科及格者","isCorrect":false},{"text":"大學畢業且有三年以上圖書館專業工作經驗者","isCorrect":false},{"text":"大學畢業且曾修習大學校院開設的圖書資訊學科目十個學分者","isCorrect":true}]},{"origNum":"24","stem":"某館員經常向館長報告，同時又向其直屬主管報告。從組織設計的角度來看，該館員有違以下何種原則？","tag":"","orig":"","options":[{"text":"專業分工","isCorrect":false},{"text":"指揮統一","isCorrect":true},{"text":"控制幅度","isCorrect":false},{"text":"部門化","isCorrect":false}]},{"origNum":"25","stem":"公共圖書館以社會大眾為主要服務對象，根據我國圖書館法的規範，以下何者不是其成立的目的？","tag":"","orig":"","options":[{"text":"辦理文化活動","isCorrect":false},{"text":"推廣社會教育","isCorrect":false},{"text":"圖書資訊服務","isCorrect":false},{"text":"社區總體營造","isCorrect":true}]}]},{"id":"y102","year":"102 年","meta":"｜圖書資訊學概要｜測驗題代號 2408｜25 題","questions":[{"origNum":"1","stem":"下列何者是全世界第一個成立的圖書館專業學會（協會）？","tag":"","orig":"","options":[{"text":"American Library Association（ALA）","isCorrect":true},{"text":"British Library Association（BLA）","isCorrect":false},{"text":"Library Association of Australia（LAA）","isCorrect":false},{"text":"International Federation of Library Associations and Institutions（IFLA）","isCorrect":false}]},{"origNum":"2","stem":"歷史上首座的公共圖書館是下列何者？","tag":"","orig":"","options":[{"text":"梵諦岡圖書館","isCorrect":false},{"text":"亞歷山大圖書館","isCorrect":true},{"text":"雅典圖書館","isCorrect":false},{"text":"羅馬圖書館","isCorrect":false}]},{"origNum":"3","stem":"圖書文獻的形式可分為黑色文獻、白色文獻和灰色文獻，此一區分方式是依據圖書文獻的何種情況來加以區分？","tag":"","orig":"","options":[{"text":"整理編輯情況","isCorrect":false},{"text":"封面色彩情況","isCorrect":false},{"text":"公開出版情況","isCorrect":true},{"text":"保存典藏情形","isCorrect":false}]},{"origNum":"4","stem":"集結前人在書目著錄方法上的成果，進而明確提出「互著」與「別裁」二法的目錄學家為下列何者？","tag":"","orig":"","options":[{"text":"鄭樵","isCorrect":false},{"text":"劉歆","isCorrect":false},{"text":"王鳴盛","isCorrect":false},{"text":"章學誠","isCorrect":true}]},{"origNum":"5","stem":"決定一本書的主題標目和分類號的過程稱為：","tag":"","orig":"","options":[{"text":"主題編目","isCorrect":true},{"text":"記述編目","isCorrect":false},{"text":"原始編目","isCorrect":false},{"text":"抄錄編目","isCorrect":false}]},{"origNum":"6","stem":"下列何者為採用字母與數字混合標記的圖書分類系統？","tag":"","orig":"","options":[{"text":"杜威十進分類法","isCorrect":false},{"text":"美國國會圖書館分類法","isCorrect":true},{"text":"中國圖書分類法","isCorrect":false},{"text":"國際十進分類法","isCorrect":false}]},{"origNum":"7","stem":"層面（facet）分類法是由那位大師所提出？","tag":"","orig":"","options":[{"text":"Shiyali Ramamrita Ranganathan","isCorrect":true},{"text":"William A. Katz","isCorrect":false},{"text":"John Dewey","isCorrect":false},{"text":"Jesse Hauk Shera","isCorrect":false}]},{"origNum":"8","stem":"四角號碼是由誰發明的？","tag":"","orig":"","options":[{"text":"賴永祥","isCorrect":false},{"text":"王雲五","isCorrect":true},{"text":"王振鵠","isCorrect":false},{"text":"沈祖榮","isCorrect":false}]},{"origNum":"9","stem":"依我國圖書館統計標準（CNS:13151-2007），下列何者不列入「圖書館的閱覽席位」計算？","tag":"","orig":"","options":[{"text":"研究小間","isCorrect":false},{"text":"讀者休憩沙發","isCorrect":false},{"text":"簡報室","isCorrect":true},{"text":"檢索區座位","isCorrect":false}]},{"origNum":"10","stem":"依我國圖書館統計標準，下列有關「國內館際互借」的敘述，何者不正確？","tag":"","orig":"","options":[{"text":"館際互借分為他館請求借出的總件數及向他館請求貸入的數量，分別統計","isCorrect":false},{"text":"借出數量，只計算借出原件，不含影印文獻","isCorrect":true},{"text":"向他館申請借書，不論最終是否能滿足請求，均計入「向他館請求貸入的總件數」","isCorrect":false},{"text":"使用者直接檢索而下載的圖書館電子化資源，不列入館際互借類 科： 圖書資訊管理","isCorrect":false}]},{"origNum":"11","stem":"請問「世界圖書與版權日」是由那一個組織制定發起？","tag":"","orig":"","options":[{"text":"美國圖書館學會（ALA）","isCorrect":false},{"text":"聯合國教科文組織（UNESCO）","isCorrect":true},{"text":"國際圖書館協會聯盟（IFLA）","isCorrect":false},{"text":"美國國會圖書館（LC）","isCorrect":false}]},{"origNum":"12","stem":"Web 2.0 已經應用在許多圖書館的服務，有關Web 2.0 特性的描述，以下何者錯誤？","tag":"","orig":"","options":[{"text":"部落格是Web 2.0 的一種應用","isCorrect":false},{"text":"強調互動及參與","isCorrect":false},{"text":"以使用者為核心","isCorrect":false},{"text":"單向傳遞的服務模式","isCorrect":true}]},{"origNum":"13","stem":"下列何者不是訂定圖書館統計標準的目的？","tag":"","orig":"","options":[{"text":"定義圖書館統計的項目名稱、內容與範圍，作為圖書館記錄與報告圖書館服務數據","isCorrect":false},{"text":"圖書館館員創新能力評鑑工具，以利圖書館推展多元化的服務","isCorrect":true},{"text":"使各種圖書館業務與服務項目有統一定義與一致化的計量單位","isCorrect":false},{"text":"提供主管及圖書館工作人員決策、執行各項服務之依據","isCorrect":false}]},{"origNum":"14","stem":"依據教育部頒布之「公共圖書館設立及營運基準」規定，公立公共圖書館依人口總數配置適當之人力，人口總數在一百萬人以上者，縣市圖書館之專任人員以不低於多少人為原則？","tag":"","orig":"","options":[{"text":"10 人","isCorrect":false},{"text":"15 人","isCorrect":false},{"text":"25 人","isCorrect":true},{"text":"35 人","isCorrect":false}]},{"origNum":"15","stem":"中國圖書分類法類號500 為：","tag":"","orig":"","options":[{"text":"宗教","isCorrect":false},{"text":"社會科學","isCorrect":true},{"text":"語言","isCorrect":false},{"text":"自然科學","isCorrect":false}]},{"origNum":"16","stem":"下列對於Z39.50 的敘述，何者正確？","tag":"","orig":"","options":[{"text":"無法從事地圖書目資料的檢索","isCorrect":false},{"text":"使用者需使用不同的系統指令以檢索不同的資料庫","isCorrect":false},{"text":"是一種主從模式（client/server）分散式架構的通訊協定","isCorrect":true},{"text":"其作業方式是針對單一資料庫檢索使用","isCorrect":false}]},{"origNum":"17","stem":"Unicode 屬於下列何者？","tag":"","orig":"","options":[{"text":"網路資源分類法","isCorrect":false},{"text":"網路資源編目規則","isCorrect":false},{"text":"字集編碼標準","isCorrect":true},{"text":"網路通訊協定","isCorrect":false}]},{"origNum":"18","stem":"數位資訊保存的方法有很多，然而，最好的方法應該是與電腦的軟體及硬體都沒有關係。為了達到此一目標，下列何者方法最佳？","tag":"","orig":"","options":[{"text":"模擬策略","isCorrect":false},{"text":"轉置策略","isCorrect":false},{"text":"系統保存策略","isCorrect":false},{"text":"封裝策略","isCorrect":true}]},{"origNum":"19","stem":"圖書館專業人員在工作生涯中，藉由在職訓練與外部課程，有系統地提升專業知能，稱為：","tag":"","orig":"","options":[{"text":"通識教育","isCorrect":false},{"text":"繼續教育","isCorrect":true},{"text":"職前教育","isCorrect":false},{"text":"生涯教育","isCorrect":false}]},{"origNum":"20","stem":"下列何者不屬於國家圖書館？","tag":"","orig":"","options":[{"text":"The Library of Congress","isCorrect":false},{"text":"National Diet Library","isCorrect":false},{"text":"The British Library","isCorrect":false},{"text":"George Bush Presidential Library and Museum","isCorrect":true}]},{"origNum":"21","stem":"下列有關我國圖書館法規之陳述，何者正確？","tag":"","orig":"","options":[{"text":"大學圖書館設立與營運基準依大學法之規定，由各大學訂定之","isCorrect":false},{"text":"圖書資訊分類編目規則依圖書館法之規定，由教育部修訂頒布","isCorrect":false},{"text":"全國圖書出版品法定送存機關依法由教育部主管，委由國家圖書館保存","isCorrect":false},{"text":"依圖書館法由教育部建立圖書館輔導體系","isCorrect":true}]},{"origNum":"22","stem":"依據我國大學法相關規定，下列何者為錯誤的敘述？","tag":"","orig":"","options":[{"text":"圖書館為得設單位","isCorrect":true},{"text":"圖書館負責蒐集教學研究資料，提供資訊服務","isCorrect":false},{"text":"圖書館置館長一人","isCorrect":false},{"text":"館長由校長聘請職級相當之人兼任或擔任之","isCorrect":false}]},{"origNum":"23","stem":"著作權所授與的人格權，其有效期間為何？","tag":"","orig":"","options":[{"text":"著作人生存期間，死後不再保護","isCorrect":false},{"text":"著作人生存期間，及其死後存續50 年","isCorrect":false},{"text":"著作人生存期間，及其死後永久延續","isCorrect":true},{"text":"著作人生存期間，其死後可指定他人繼承","isCorrect":false}]},{"origNum":"24","stem":"依我國著作權法第48 條規定，供公眾使用之圖書館、博物館、歷史館、科學館、藝術館或其他文教機構，於下列那種情形下，得就其收藏之著作重製之？","tag":"","orig":"","options":[{"text":"基於保存資料之必要者","isCorrect":true},{"text":"價格昂貴者","isCorrect":false},{"text":"基於複本典藏之考量","isCorrect":false},{"text":"網路傳輸需要","isCorrect":false}]},{"origNum":"25","stem":"根據我國公共圖書館相關法規，下列對期刊館藏規範的描述，何者有誤？","tag":"","orig":"","options":[{"text":"國立圖書館應有期刊一千五百種以上","isCorrect":true},{"text":"直轄市立圖書館應有期刊一千種以上","isCorrect":false},{"text":"縣市圖書館應有期刊三百種以上","isCorrect":false},{"text":"鄉鎮圖書館應有期刊三十種以上","isCorrect":false}]}]},{"id":"y101","year":"101 年","meta":"｜圖書資訊學概要｜測驗題代號 2407｜25 題","questions":[{"origNum":"1","stem":"圖書館網站若提供「記得我的帳號與密碼」，方便讀者自動登入的功能，主要是利用以下何種技術？","tag":"","orig":"","options":[{"text":"cookie","isCorrect":true},{"text":"P2P","isCorrect":false},{"text":"spam","isCorrect":false},{"text":"SSL","isCorrect":false}]},{"origNum":"2","stem":"下列有關關聯式資料庫（Relational Database）的敘述，何者正確？","tag":"","orig":"","options":[{"text":"資料以表格形式呈現","isCorrect":true},{"text":"PHP 為其標準查詢語言","isCorrect":false},{"text":"資料表格的主鍵值可以重複","isCorrect":false},{"text":"資料表格間的關聯屬階層式","isCorrect":false}]},{"origNum":"3","stem":"數位圖像顯示的基本單位為：","tag":"","orig":"","options":[{"text":"圖框（frame）","isCorrect":false},{"text":"位元（bit）","isCorrect":false},{"text":"位元組（byte）","isCorrect":false},{"text":"畫素（pixel）","isCorrect":true}]},{"origNum":"4","stem":"下列何者不屬於政府資訊的功能？","tag":"","orig":"","options":[{"text":"記錄政府業務運作情況","isCorrect":false},{"text":"提供民生物資購買優惠","isCorrect":true},{"text":"促進各機關的聯繫協作","isCorrect":false},{"text":"顯示國家建設發展概況","isCorrect":false}]},{"origNum":"5","stem":"下列何者為Web Archiving 的主要功能？","tag":"","orig":"","options":[{"text":"網路資源的法定送存","isCorrect":false},{"text":"網路資源的編目","isCorrect":false},{"text":"網站資源的典藏","isCorrect":true},{"text":"網站流量的統計","isCorrect":false}]},{"origNum":"6","stem":"開放取用出版型態中的Open Access Journal（OAJ）又稱為：","tag":"","orig":"","options":[{"text":"Green OA","isCorrect":false},{"text":"Gold OA","isCorrect":true},{"text":"Grey OA","isCorrect":false},{"text":"Google OA","isCorrect":false}]},{"origNum":"7","stem":"下列何種檢索策略可避免以“Library School＂為檢索語，而檢索結果中出現“School Library＂的資料？","tag":"","orig":"","options":[{"text":"AND","isCorrect":false},{"text":"OR","isCorrect":false},{"text":"Adjacency","isCorrect":true},{"text":"XOR","isCorrect":false}]},{"origNum":"8","stem":"某大學圖書館有正式人員7 人，臨時人員3 人（其中2 人工作時數為全職人員的1/2），志工20 人每人每週工時10 小時，工讀生10 人每人每週工時20 小時，依全時等量（Full Time Equivalent, FTE）方式計算，該館工作人員總數為：","tag":"","orig":"","options":[{"text":"9 人","isCorrect":true},{"text":"10 人","isCorrect":false},{"text":"14 人","isCorrect":false},{"text":"19 人","isCorrect":false}]},{"origNum":"9","stem":"每一會計年度開始前各部門要分別列舉每一項要做的工作項目及其所需費用，再報給上級裁決；這種預算編列方式為：","tag":"[更正：一律給分]","orig":"（原公告答案 D）","options":[{"text":"分項預算","isCorrect":true},{"text":"公式預算","isCorrect":true},{"text":"履行預算","isCorrect":true},{"text":"零基預算","isCorrect":true}]},{"origNum":"10","stem":"「爾雅」最主要的功能為何？","tag":"","orig":"","options":[{"text":"辨形","isCorrect":false},{"text":"探義","isCorrect":true},{"text":"審音","isCorrect":false},{"text":"辨韻","isCorrect":false}]},{"origNum":"11","stem":"NBINet 系統主要提供下列何種功能？","tag":"","orig":"","options":[{"text":"線上聯合目錄","isCorrect":true},{"text":"線上電子出版品","isCorrect":false},{"text":"線上即時參考服務","isCorrect":false},{"text":"合作典藏服務類 科： 圖書資訊管理","isCorrect":false}]},{"origNum":"12","stem":"下列何者不是進行館藏淘汰的目的？","tag":"","orig":"","options":[{"text":"節省圖書館空間","isCorrect":false},{"text":"提昇圖書的使用率","isCorrect":false},{"text":"節省館藏的維護費用","isCorrect":false},{"text":"節省購書經費","isCorrect":true}]},{"origNum":"13","stem":"為建立圖書館書目資料檢索款目的一致性，並能維護其各種參照關係，以確保書目品質及提高檢索之效率，必須進行：","tag":"","orig":"","options":[{"text":"複本控制","isCorrect":false},{"text":"權威控制","isCorrect":true},{"text":"款目控制","isCorrect":false},{"text":"標目控制","isCorrect":false}]},{"origNum":"14","stem":"請問下列何者為後設資料格式（metadata format）？","tag":"","orig":"","options":[{"text":"URL","isCorrect":false},{"text":"EAD","isCorrect":true},{"text":"XML","isCorrect":false},{"text":"OAI","isCorrect":false}]},{"origNum":"15","stem":"國際標準書號（簡稱ISBN），是因應圖書出版、行銷管理的需要，並便於國際間出版品交流與統計所發展的一套國際統一編號制度，下列那兩組3 位數號碼，分別代表臺灣圖書出版品的群體識別號？","tag":"","orig":"","options":[{"text":"「957」及「986」","isCorrect":true},{"text":"「968」及「970」","isCorrect":false},{"text":"「967」及「983」","isCorrect":false},{"text":"「958」及「974」","isCorrect":false}]},{"origNum":"16","stem":"下列何者為中華民國國家標準的英文名稱縮寫？","tag":"","orig":"","options":[{"text":"CNS","isCorrect":true},{"text":"GB","isCorrect":false},{"text":"ISO","isCorrect":false},{"text":"ANSI","isCorrect":false}]},{"origNum":"17","stem":"某大學圖書館進用專業館員，有四位非圖書館學系所畢業的應徵者，各自提出其專業證明。甲生：修習大學校院開之圖書資訊學科目四十學分的證明；乙生：修習圖書館專業團體辦理圖書資訊學科目三百六十小時證明；丙生：出版「圖書管理學理論與實務」專書一冊；丁生：在鄉鎮圖書館從事參考流通服務二年之證明書。以上應徵者何者不符合大學圖書館專業人員之資格？","tag":"","orig":"","options":[{"text":"甲生","isCorrect":false},{"text":"乙生","isCorrect":false},{"text":"丙生","isCorrect":false},{"text":"丁生","isCorrect":true}]},{"origNum":"18","stem":"公共圖書館設定與營運基準中，對於員額編制、館藏量與建築面積等基準的劃分，是依據那項指標？","tag":"","orig":"","options":[{"text":"人口總數","isCorrect":true},{"text":"預算編制","isCorrect":false},{"text":"機關員額","isCorrect":false},{"text":"地理位置","isCorrect":false}]},{"origNum":"19","stem":"依民國九十二年公布的「高級中學圖書館設立及營運基準」，高級中學每年圖書購置費至少應占教學設備費的多少比例？","tag":"","orig":"","options":[{"text":"百分之十以上","isCorrect":false},{"text":"百分之十五以上","isCorrect":true},{"text":"百分之二十以上","isCorrect":false},{"text":"百分之二十五以上","isCorrect":false}]},{"origNum":"20","stem":"圖書館擬定資訊服務政策時，下列那些項目必須包括在內？①資訊服務政策的說明 ②資訊服務的範圍 ③資訊服務的內容 ④資訊服務的行動方案","tag":"","orig":"","options":[{"text":"①②③","isCorrect":true},{"text":"①②④","isCorrect":false},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]},{"origNum":"21","stem":"全面品質管理（Total Quality Management）所倡導的PDCA，是指：","tag":"","orig":"","options":[{"text":"People, Development, Curate, Act","isCorrect":false},{"text":"Plan, Do, Check, Act","isCorrect":true},{"text":"Program, Digital, Circulation, Act","isCorrect":false},{"text":"Project, Document, Circulation, Administration","isCorrect":false}]},{"origNum":"22","stem":"圖書館實施目標管理時，需具備那三項要素，才能提高工作品質及發揮積極的激勵作用？①設立目標 ②建立團隊<br>③及時回饋 ④鼓勵參與 ⑤實質獎勵","tag":"","orig":"","options":[{"text":"①③⑤","isCorrect":false},{"text":"①③④","isCorrect":true},{"text":"②③④","isCorrect":false},{"text":"②④⑤","isCorrect":false}]},{"origNum":"23","stem":"圖書館管理時程的工具除甘特圖（Gantt Chart），尚有下列何者？","tag":"","orig":"","options":[{"text":"魚骨圖（Fishbone Chart）","isCorrect":false},{"text":"計畫評核術（PERT）","isCorrect":true},{"text":"決策樹（Decision Trees）","isCorrect":false},{"text":"柏拉圖（Pareto Chart）","isCorrect":false}]},{"origNum":"24","stem":"下列何者為亞歷山大圖書館引進圖書編目法，編纂《卷錄》，被稱為古代第一位目錄學家？","tag":"","orig":"","options":[{"text":"埃拉托色尼（Eratosthenes）","isCorrect":false},{"text":"阿里斯托芬（Aristophanes）","isCorrect":false},{"text":"阿基米德（Archimedes）","isCorrect":false},{"text":"卡利馬科斯（Callimachus）","isCorrect":true}]},{"origNum":"25","stem":"「四庫全書」屬於下列那一種類型的資源？","tag":"","orig":"","options":[{"text":"類書","isCorrect":false},{"text":"叢書","isCorrect":true},{"text":"經籍志","isCorrect":false},{"text":"解題書目","isCorrect":false}]}]},{"id":"y100","year":"100 年","meta":"｜圖書資訊學概要｜測驗題代號 2407｜25 題","questions":[{"origNum":"1","stem":"臺灣歷史最悠久，是國內最大的公共圖書館也是臺灣學研究資料最為豐富的公辦圖書館是：","tag":"","orig":"","options":[{"text":"國史館臺灣文獻館","isCorrect":false},{"text":"國家圖書館","isCorrect":false},{"text":"國立臺中圖書館","isCorrect":false},{"text":"國立中央圖書館臺灣分館","isCorrect":true}]},{"origNum":"2","stem":"我國最早探討字源的專著是：","tag":"","orig":"","options":[{"text":"康熙字典","isCorrect":false},{"text":"甲骨文字集釋","isCorrect":false},{"text":"說文解字","isCorrect":true},{"text":"古文字類編","isCorrect":false}]},{"origNum":"3","stem":"有關電子期刊商業出版的特色，下列敘述何者錯誤？","tag":"","orig":"","options":[{"text":"各電子期刊資料庫與代理商採同一計價模式","isCorrect":true},{"text":"匯集資料庫收錄電子期刊並非全部期刊論文","isCorrect":false},{"text":"有些匯集資料庫廠商為競爭而爭取期刊出版社獨家代理","isCorrect":false},{"text":"電子期刊資料庫有部分期刊論文禁刊（Embargo）","isCorrect":false}]},{"origNum":"4","stem":"成立於1995 年，最初設想為解決期刊的儲存問題而專門收錄「過期」學術期刊之全文資料庫是：","tag":"","orig":"","options":[{"text":"CEPS","isCorrect":false},{"text":"OVID","isCorrect":false},{"text":"SDOS","isCorrect":false},{"text":"JSTOR","isCorrect":true}]},{"origNum":"5","stem":"下列何者是我國收錄圖書資訊學文獻的引文索引資料庫？","tag":"","orig":"","options":[{"text":"SCI","isCorrect":false},{"text":"SSCI","isCorrect":false},{"text":"THCI","isCorrect":true},{"text":"TSCI","isCorrect":false}]},{"origNum":"6","stem":"圖書館參與式管理的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"鼓勵員工參與管理及決策","isCorrect":false},{"text":"節省時間，增加機構生產力","isCorrect":true},{"text":"使圖書館的行政能夠民主化、透明化","isCorrect":false},{"text":"重視組織人性化","isCorrect":false}]},{"origNum":"7","stem":"電子資源共享的最大障礙是：","tag":"","orig":"","options":[{"text":"技術問題","isCorrect":false},{"text":"傳遞方式","isCorrect":false},{"text":"距離與時間","isCorrect":false},{"text":"授權合約","isCorrect":true}]},{"origNum":"8","stem":"下列何者並非書目計量學的基本定律？","tag":"","orig":"","options":[{"text":"資訊帕金森定律","isCorrect":true},{"text":"布萊德福定律","isCorrect":false},{"text":"洛卡定律","isCorrect":false},{"text":"齊夫定律","isCorrect":false}]},{"origNum":"9","stem":"下列類書何者最適合於查檢中國古代的典章制度？","tag":"","orig":"","options":[{"text":"冊府元龜","isCorrect":false},{"text":"太平御覽","isCorrect":false},{"text":"皇覽","isCorrect":false},{"text":"十通","isCorrect":true}]},{"origNum":"10","stem":"有關資訊素養的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"資訊素養讓人可以更有效地選擇、尋找及評估傳統或網路資源的技巧","isCorrect":false},{"text":"資訊素養讓人可以具備邏輯推理、批判思考的能力","isCorrect":false},{"text":"資訊素養即為電腦素養","isCorrect":true},{"text":"Big 6 是培養K12 學生資訊素養的技能之一類 科： 圖書資訊管理","isCorrect":false}]},{"origNum":"11","stem":"臺灣日據時期擔任臺灣總督府圖書館館長任期最長，對當時圖書館事業有鉅大貢獻的人是：","tag":"","orig":"","options":[{"text":"辜顯榮","isCorrect":false},{"text":"山中樵","isCorrect":true},{"text":"並河直廣","isCorrect":false},{"text":"太田為三郎","isCorrect":false}]},{"origNum":"12","stem":"下列標準何者與圖書館自動化系統無關？","tag":"","orig":"","options":[{"text":"CCCII","isCorrect":false},{"text":"ISO2709","isCorrect":false},{"text":"ISO9001","isCorrect":true},{"text":"Z39.50","isCorrect":false}]},{"origNum":"13","stem":"下列何者是經過同儕評論，以免費的方式提供讀者或機構取用、下載、複製、列印、分享、發行或檢索的電子期刊？","tag":"","orig":"","options":[{"text":"Open Access Journal","isCorrect":true},{"text":"Open Repository Journal","isCorrect":false},{"text":"Institutional Repository","isCorrect":false},{"text":"Journal Archive","isCorrect":false}]},{"origNum":"14","stem":"出版人未將出版品送存國家圖書館，經國家圖書館通知限期寄送，屆期仍不寄送者，由國家圖書館處該出版品定價幾倍之罰鍰？","tag":"","orig":"","options":[{"text":"二倍","isCorrect":false},{"text":"五倍","isCorrect":false},{"text":"十倍","isCorrect":true},{"text":"二十倍","isCorrect":false}]},{"origNum":"15","stem":"作為各國發展公共圖書館事業準則的「公共圖書館宣言（UNESCO Public Library Manifesto）」，是由聯合國教科文組織與那個組織所共同訂定？","tag":"","orig":"","options":[{"text":"美國圖書館學會（ALA）","isCorrect":false},{"text":"國際圖書館協會聯盟（IFLA）","isCorrect":true},{"text":"公共圖書館學會（PLA）","isCorrect":false},{"text":"英國圖書館學會（LA）","isCorrect":false}]},{"origNum":"16","stem":"為幫助搜尋引擎正確地搜尋與詮釋網頁內容，圖書館網站的每個網頁都應該提供下列那項資訊？","tag":"","orig":"","options":[{"text":"Coredata","isCorrect":false},{"text":"Leaddata","isCorrect":false},{"text":"Metadata","isCorrect":true},{"text":"SEOdata","isCorrect":false}]},{"origNum":"17","stem":"依據我國圖書館統計標準CNS13151，圖書館機能的實際使用面積，可以分為那四種：①置物保管服務區 ②使用者服務區 ③行政及業務處理區 ④資料儲存區 ⑤文教活動區","tag":"","orig":"","options":[{"text":"①②③④","isCorrect":false},{"text":"②③④⑤","isCorrect":true},{"text":"①③④⑤","isCorrect":false},{"text":"①②③⑤","isCorrect":false}]},{"origNum":"18","stem":"下列何者係專為了解讀者對圖書館服務品質評估而設計之量表？","tag":"","orig":"","options":[{"text":"RATER","isCorrect":false},{"text":"SERVQUAL","isCorrect":false},{"text":"LibQUAL+®","isCorrect":true},{"text":"LibPERF","isCorrect":false}]},{"origNum":"19","stem":"根據我國「公共圖書館設立及營運基準」，公共圖書館之圖書資料購置費不得低於該館全年預算經常支出總額之多少？","tag":"","orig":"","options":[{"text":"百分之五","isCorrect":false},{"text":"百分之十五","isCorrect":true},{"text":"百分之二十五","isCorrect":false},{"text":"百分之三十五","isCorrect":false}]},{"origNum":"20","stem":"下列何者為臺灣學術成果入口網站？","tag":"","orig":"","options":[{"text":"電子資源整合查詢系統MUSE","isCorrect":false},{"text":"臺灣網站典藏庫NTUWAS","isCorrect":false},{"text":"臺灣數位典藏聯盟TDDC","isCorrect":false},{"text":"臺灣機構典藏TAIR","isCorrect":true}]},{"origNum":"21","stem":"下列那一個網站可以查到世界各個國家的人口、政治、經濟、軍事等周詳的基本資料？","tag":"","orig":"","options":[{"text":"CIA World Fact Book","isCorrect":true},{"text":"Information Please","isCorrect":false},{"text":"WorldCat","isCorrect":false},{"text":"WorldCraft","isCorrect":false}]},{"origNum":"22","stem":"下列何者為國內外圖書館常用之資訊素養教學策略？","tag":"","orig":"","options":[{"text":"Big 5","isCorrect":false},{"text":"Big 6","isCorrect":true},{"text":"Six Sigma","isCorrect":false},{"text":"Six Senses","isCorrect":false}]},{"origNum":"23","stem":"下列何者可檢知某書國內有那幾所圖書館收藏？","tag":"","orig":"","options":[{"text":"BitNet","isCorrect":false},{"text":"CIPNet","isCorrect":false},{"text":"ISBNNet","isCorrect":false},{"text":"NBINet","isCorrect":true}]},{"origNum":"24","stem":"根據我國「公共圖書館設立及營運基準」，鄉鎮圖書館之基本館藏量應有二萬冊（件），年增加量每年至少應增加多少冊（件）？","tag":"","orig":"","options":[{"text":"一千冊（件）","isCorrect":true},{"text":"二千冊（件）","isCorrect":false},{"text":"三千冊（件）","isCorrect":false},{"text":"五千冊（件）","isCorrect":false}]},{"origNum":"25","stem":"下列何者可查檢行政院所屬各機關委託研究計畫與報告？","tag":"","orig":"","options":[{"text":"ProQuest智慧搜尋系統","isCorrect":false},{"text":"Emporia智慧搜尋系統","isCorrect":false},{"text":"BSP 智慧搜尋系統","isCorrect":false},{"text":"GRB 智慧搜尋系統","isCorrect":true}]}]},{"id":"y98","year":"98 年","meta":"｜圖書館管理概要｜測驗題代號 3403｜25 題","questions":[{"origNum":"1","stem":"有關圖書館應提供的資訊服務，下列敘述何者不正確？","tag":"","orig":"","options":[{"text":"政府資訊應公開民眾使用","isCorrect":false},{"text":"知識自由應予以保障","isCorrect":false},{"text":"所有圖書館服務都可收取費用","isCorrect":true},{"text":"培養國民的基本資訊素養","isCorrect":false}]},{"origNum":"2","stem":"下列何者適合用來評鑑館藏的多寡、深度及範圍？①專家評鑑法 ②書目查核法 ③流通統計分析法 ④引用文獻分析法","tag":"","orig":"","options":[{"text":"①②③","isCorrect":false},{"text":"①②④","isCorrect":true},{"text":"①③④","isCorrect":false},{"text":"②③④","isCorrect":false}]},{"origNum":"3","stem":"那一位美國人士被尊稱為「捐助圖書館的聖人」（Patron Saint of Libraries）？","tag":"","orig":"","options":[{"text":"Robert M. Pierson","isCorrect":false},{"text":"A. S. McDonald","isCorrect":false},{"text":"Andrew Carnegie","isCorrect":true},{"text":"H. Faulkner-Brown","isCorrect":false}]},{"origNum":"4","stem":"依據國際圖書館協會聯盟（IFLA）的標準，每多少人應有一所公共圖書館較為理想？","tag":"","orig":"","options":[{"text":"3000 人","isCorrect":true},{"text":"5000 人","isCorrect":false},{"text":"7000 人","isCorrect":false},{"text":"10000 人","isCorrect":false}]},{"origNum":"5","stem":"下列有關ISRC（International Standard Recording Code）的敘述，何者正確？","tag":"","orig":"","options":[{"text":"由美國國會圖書館制訂的國際標準代碼","isCorrect":false},{"text":"屬於ISO 9002 服務品質標準","isCorrect":false},{"text":"具有著作權保護作用","isCorrect":true},{"text":"規範檔案登錄的標準","isCorrect":false}]},{"origNum":"6","stem":"ISBN 自2007 年起修改為多少碼？","tag":"","orig":"","options":[{"text":"10 碼","isCorrect":false},{"text":"11 碼","isCorrect":false},{"text":"12 碼","isCorrect":false},{"text":"13 碼","isCorrect":true}]},{"origNum":"7","stem":"以下何者不屬於國際書目著錄標準（ISBD）的項目之一？","tag":"","orig":"","options":[{"text":"稽核項","isCorrect":false},{"text":"出版項","isCorrect":false},{"text":"追尋項","isCorrect":true},{"text":"集叢項","isCorrect":false}]},{"origNum":"8","stem":"圖書館經常採用引用文獻分析來評估期刊的品質，下列何者是引文索引資料庫？","tag":"","orig":"","options":[{"text":"ABI/Inform","isCorrect":false},{"text":"EI","isCorrect":false},{"text":"ERIC","isCorrect":false},{"text":"SSCI","isCorrect":true}]},{"origNum":"9","stem":"下列何者可以改善現行書目記錄的缺失？","tag":"","orig":"","options":[{"text":"AACR2","isCorrect":false},{"text":"ISBD","isCorrect":false},{"text":"FRBR","isCorrect":true},{"text":"MARC","isCorrect":false}]},{"origNum":"10","stem":"杜威十進分類法採用下列何種結構？","tag":"","orig":"","options":[{"text":"階層式","isCorrect":true},{"text":"列舉式","isCorrect":false},{"text":"層面式","isCorrect":false},{"text":"混合式","isCorrect":false}]},{"origNum":"11","stem":"下列有關政府出版品的敘述，何者錯誤？","tag":"","orig":"","options":[{"text":"作為一國政府施政運作與績效的重要紀錄","isCorrect":false},{"text":"是民眾瞭解政府施政成果的主要橋樑","isCorrect":false},{"text":"都具有相當程度的權威性、時效性、及營利性等特性","isCorrect":true},{"text":"研考會開辦優良政府出版品獎類 科 ：圖書資訊管理","isCorrect":false}]},{"origNum":"12","stem":"下列何者屬於「類書」？","tag":"","orig":"","options":[{"text":"論語","isCorrect":false},{"text":"冊府元龜","isCorrect":true},{"text":"史記","isCorrect":false},{"text":"莊子","isCorrect":false}]},{"origNum":"13","stem":"為查證下列書目資料是否正確，最適宜採用的工具為何？陳正忠、石豐銘。「無線射頻辨識技術之過去、現在與未來」。中興工程，102 期，（民98 年），頁7-13。","tag":"","orig":"","options":[{"text":"全國博碩士論文資訊網","isCorrect":false},{"text":"全國圖書書目資訊網","isCorrect":false},{"text":"中文期刊篇目索引","isCorrect":true},{"text":"政府公報資訊網","isCorrect":false}]},{"origNum":"14","stem":"下列何者編纂之初的主要目的是在校正康熙字典的錯誤？","tag":"","orig":"","options":[{"text":"中華大字典","isCorrect":true},{"text":"漢語大字典","isCorrect":false},{"text":"辭通","isCorrect":false},{"text":"辭海","isCorrect":false}]},{"origNum":"15","stem":"資料庫廠商所稱「本系統統計資料依COUNTER 規定提供」，係指下列何種統計資料？","tag":"","orig":"","options":[{"text":"圖書的館際互借量","isCorrect":false},{"text":"圖書的流通情況","isCorrect":false},{"text":"資料被引用的情況","isCorrect":false},{"text":"電子資源被使用的情況","isCorrect":true}]},{"origNum":"16","stem":"PDF（Portable Document Format）是：","tag":"","orig":"","options":[{"text":"標籤影像檔案格式","isCorrect":false},{"text":"可攜式網路圖形","isCorrect":false},{"text":"可攜式文件格式","isCorrect":true},{"text":"圖形交換格式","isCorrect":false}]},{"origNum":"17","stem":"俗民分類法（Folksonomy）是指：","tag":"","orig":"","options":[{"text":"由下而上的民俗資源分類法","isCorrect":false},{"text":"由下而上的社會性分類法","isCorrect":true},{"text":"由上而下的特藏分類法","isCorrect":false},{"text":"由上而下的原住民分類法","isCorrect":false}]},{"origNum":"18","stem":"將資訊主動傳給使用者，自動追蹤新資訊的推播（push）工具為：","tag":"","orig":"","options":[{"text":"OPAC","isCorrect":false},{"text":"BBS","isCorrect":false},{"text":"RSS","isCorrect":true},{"text":"ILL","isCorrect":false}]},{"origNum":"19","stem":"下列何者為驗證資訊系統安全和持續運作的國際標準？","tag":"","orig":"","options":[{"text":"ISO 27001","isCorrect":true},{"text":"ISO 14001","isCorrect":false},{"text":"ISO 9001","isCorrect":false},{"text":"ISO 17025","isCorrect":false}]},{"origNum":"20","stem":"Dublin Core 屬於何種metadata 類型？","tag":"","orig":"","options":[{"text":"管理型metadata","isCorrect":false},{"text":"描述型metadata","isCorrect":true},{"text":"保存型metadata","isCorrect":false},{"text":"技術型metadata","isCorrect":false}]},{"origNum":"21","stem":"某一圖書館藏書有五十萬冊，某年因水災導致館藏毀損，擬報廢喪失保存價值且不堪使用的圖書。該館當年可自行報廢圖書之最高冊數為何？","tag":"","orig":"","options":[{"text":"五千冊","isCorrect":false},{"text":"一萬冊","isCorrect":false},{"text":"一萬五千冊","isCorrect":true},{"text":"二萬冊","isCorrect":false}]},{"origNum":"22","stem":"我國主管著作權的單位為何？","tag":"","orig":"","options":[{"text":"教育部","isCorrect":false},{"text":"經濟部","isCorrect":true},{"text":"國家圖書館","isCorrect":false},{"text":"行政院新聞局","isCorrect":false}]},{"origNum":"23","stem":"下列有關大學圖書館設立及營運基準的敘述，何者正確？","tag":"","orig":"","options":[{"text":"大學圖書館館藏以分散典藏為原則，並應定期清點","isCorrect":false},{"text":"大學圖書館為大學教學及研究資料之統一管理及服務單位","isCorrect":true},{"text":"大學圖書館每年之業務費及獎助學金應不低於全校年度總預算20%","isCorrect":false},{"text":"大學圖書館應有二分之一以上之專業人員","isCorrect":false}]},{"origNum":"24","stem":"有關創用CC（Creative Commons）的敘述，下列何者錯誤？","tag":"","orig":"","options":[{"text":"著作的著作權保護期間永久有效","isCorrect":true},{"text":"著作人所選擇的條款適用於全世界","isCorrect":false},{"text":"著作人對該著作所選定的授權條款，事後不得撤回","isCorrect":false},{"text":"著作人可以對同一著作採用兩種或兩種以上不同的授權條款","isCorrect":false}]},{"origNum":"25","stem":"ICOLC 為國際著名的何種組織？","tag":"","orig":"","options":[{"text":"世界閱讀協會聯盟","isCorrect":false},{"text":"圖書館聯盟的聯盟","isCorrect":true},{"text":"國際圖書聯合編目","isCorrect":false},{"text":"圖書館自動化系統合作計畫","isCorrect":false}]}]},{"id":"y97","year":"97 年","meta":"公務人員普通考試｜圖書館管理概要｜測驗題代號 3403｜25 題","questions":[{"origNum":"1","stem":"書目核對法可用來評估：","tag":"","orig":"","options":[{"text":"圖書館館藏","isCorrect":true},{"text":"參考服務","isCorrect":false},{"text":"資訊檢索","isCorrect":false},{"text":"目錄使用","isCorrect":false}]},{"origNum":"2","stem":"下列有關合作採訪的敘述，何者正確？","tag":"","orig":"","options":[{"text":"合作採訪主要在提供線上聯合目錄功能，讓各合作館可透過連線查詢他館的館藏紀錄","isCorrect":false},{"text":"合作採訪乃指參與圖書館的採購圖書資料經費集中編在一個機構，並由該機構負責統一採購所有參與圖書館的圖書資料","isCorrect":false},{"text":"合作採訪乃在善用圖書經費，讓參加的圖書館藉由分工合作來增加館藏","isCorrect":true},{"text":"只有在圖書經費普遍不足時，圖書館彼此之間才需要合作採訪","isCorrect":false}]},{"origNum":"3","stem":"休閒娛樂方面的圖書歸於中國圖書分類法中那一類？","tag":"","orig":"","options":[{"text":"社會科學類（500）","isCorrect":false},{"text":"美術類（900）","isCorrect":true},{"text":"總類（000）","isCorrect":false},{"text":"應用科學類（400）","isCorrect":false}]},{"origNum":"4","stem":"出版社將擬出版的圖書，先行送至國家圖書館予以分類編目，並於書上印出此書目資料，以減少圖書館編目的負擔，此措施為下列何者？","tag":"","orig":"","options":[{"text":"ISBD","isCorrect":false},{"text":"ISO","isCorrect":false},{"text":"CIP","isCorrect":true},{"text":"ISRC","isCorrect":false}]},{"origNum":"5","stem":"何謂劃一題名？","tag":"","orig":"","options":[{"text":"在題名下畫一條線","isCorrect":false},{"text":"經典等著作往往有不同的版本及題名，根據編目規則擇定一個一致的題名","isCorrect":true},{"text":"亦即並列題名","isCorrect":false},{"text":"亦即又名","isCorrect":false}]},{"origNum":"6","stem":"Familiar Quotations 較適合用來查詢下列何者？","tag":"","orig":"","options":[{"text":"網際網路的術語","isCorrect":false},{"text":"文豪的名句","isCorrect":true},{"text":"縮寫語","isCorrect":false},{"text":"同音與同義詞","isCorrect":false}]},{"origNum":"7","stem":"ProQuest 的文獻提供服務較不適合用來取得下列何者？","tag":"","orig":"","options":[{"text":"博士論文","isCorrect":false},{"text":"期刊論文索引","isCorrect":false},{"text":"期刊全文","isCorrect":false},{"text":"專利與標準","isCorrect":true}]},{"origNum":"8","stem":"就圖書館行銷而言，下列何者不是應用市場區隔的目的？","tag":"","orig":"","options":[{"text":"找出同質化讀者群","isCorrect":false},{"text":"瞭解不同讀者群的需求","isCorrect":false},{"text":"將資源平均分配至各讀者群","isCorrect":true},{"text":"針對不同讀者群發展不同的服務","isCorrect":false}]},{"origNum":"9","stem":"下列何者是以「讀者為中心」的作法？①根據讀者的需求採購②館內標示抽象化，以激發讀者的創意③編製專題書目導讀手冊④儘量不提供館內各項設施的使用說明，以維護讀者的自尊心","tag":"","orig":"","options":[{"text":"①④","isCorrect":false},{"text":"②④","isCorrect":false},{"text":"①③","isCorrect":true},{"text":"②③","isCorrect":false}]},{"origNum":"10","stem":"我國之「全國圖書資訊網路」目前最主要的功能在於：","tag":"","orig":"","options":[{"text":"支援館際互借","isCorrect":false},{"text":"支援合作編目","isCorrect":true},{"text":"支援合作發展館藏","isCorrect":false},{"text":"支援合作典藏","isCorrect":false}]},{"origNum":"11","stem":"下列何種檔案形式可獲得與紙本期刊完全相同的版面？","tag":"","orig":"","options":[{"text":"HTML","isCorrect":false},{"text":"PDF","isCorrect":true},{"text":"WAV","isCorrect":false},{"text":"SRF","isCorrect":false}]},{"origNum":"12","stem":"下列有關OAI-PMH 的敘述中，何者正確？","tag":"","orig":"","options":[{"text":"是一種metadata 著錄格式","isCorrect":false},{"text":"是metadata 擷取（harvesting）協定","isCorrect":true},{"text":"是metadata 詮釋語法","isCorrect":false},{"text":"是metadata 檔案描述格式","isCorrect":false}]},{"origNum":"13","stem":"圖書館設置個人視聽區，以下那一項考量較正確？","tag":"","orig":"","options":[{"text":"整體空間照明以自然光為主，盡量讓陽光照射整區","isCorrect":false},{"text":"個人視聽卡座光源以60-70 燭光為宜","isCorrect":true},{"text":"個人視聽卡座盡量靠窗戶以利採光","isCorrect":false},{"text":"人工照明越亮越好","isCorrect":false}]},{"origNum":"14","stem":"權變理論是1970 年代管理學的主流思想，它的主要理論為下列那一項？","tag":"","orig":"","options":[{"text":"規劃業務時需大量運用數學預測技術","isCorrect":false},{"text":"管理需大量運用經濟理論及消費者選擇理論","isCorrect":false},{"text":"主管需大量授權於具專業知識的員工，而不需干涉","isCorrect":false},{"text":"管理者依不同的情況及條件而採取不同的管理方法","isCorrect":true}]},{"origNum":"15","stem":"圖書館負責徵集圖書資料的是那一個單位？","tag":"","orig":"","options":[{"text":"典藏組","isCorrect":false},{"text":"參考組","isCorrect":false},{"text":"採訪組","isCorrect":true},{"text":"閱覽組","isCorrect":false}]},{"origNum":"16","stem":"圖書館之友（Friends of Library）是什麼？","tag":"","orig":"","options":[{"text":"協助圖書館相關活動之非營利性的民間組織及個人","isCorrect":true},{"text":"指圖書館所有的讀者","isCorrect":false},{"text":"監督圖書館的機構","isCorrect":false},{"text":"圖書館相關的社教機構","isCorrect":false}]},{"origNum":"17","stem":"下列有關領導的敘述，何者是錯誤的？","tag":"","orig":"","options":[{"text":"領導的本質是影響力","isCorrect":false},{"text":"圖書館組織中只有館長能發揮領導作用","isCorrect":true},{"text":"領導是領導者與部屬間的互動關係","isCorrect":false},{"text":"成功的領導者通常具有較佳的人際關係技能","isCorrect":false}]},{"origNum":"18","stem":"使用盜版軟體的後果：","tag":"","orig":"","options":[{"text":"並不會傷害任何人","isCorrect":false},{"text":"在家庭中使用是可接受的","isCorrect":false},{"text":"被抓到時只須照原價賠償","isCorrect":false},{"text":"須承擔法律責任","isCorrect":true}]},{"origNum":"19","stem":"協助資訊社會因應資訊超載現象，圖書館可以做什麼事？","tag":"","orig":"","options":[{"text":"透過資訊的加值與知識組織的工作，對過多的資訊進行過濾與篩選","isCorrect":true},{"text":"盡量使用手邊現有的資料","isCorrect":false},{"text":"多使用搜尋引擎大量收集資料","isCorrect":false},{"text":"只擷取少數網站的資源","isCorrect":false}]},{"origNum":"20","stem":"下列那種法案與圖書館資訊服務政策無關？","tag":"","orig":"","options":[{"text":"電腦處理個人資料保護法","isCorrect":false},{"text":"行政程序法","isCorrect":false},{"text":"著作權法","isCorrect":false},{"text":"來源識別碼管理辦法","isCorrect":true}]},{"origNum":"21","stem":"根據我國「公共圖書館設立及營運基準」，有關公共圖書館專業人員的敘述，下列何者不正確？","tag":"","orig":"","options":[{"text":"國家公務人員高等考試圖書資訊管理類科及格","isCorrect":false},{"text":"專業人員以不少於全館總員額三分之一為原則","isCorrect":false},{"text":"國內外大學圖書資訊學系本科系畢業","isCorrect":false},{"text":"國內外大學畢業，並修習圖書館專業團體開授的專業訓練二十個小時以上","isCorrect":true}]},{"origNum":"22","stem":"圖書館視聽資料需要儲存在適當的溫濕度控制環境下，一般而言，其溫度為攝氏多少度？","tag":"","orig":"","options":[{"text":"18～19 度","isCorrect":false},{"text":"20～24 度","isCorrect":true},{"text":"25～27 度","isCorrect":false},{"text":"28～30 度","isCorrect":false}]},{"origNum":"23","stem":"根據我國著作權法之規定，圖書館應閱覽人個人研究之要求，重製已公開發表著作之一部分，或期刊之單篇著作，每人應以幾份為限？","tag":"","orig":"","options":[{"text":"一份","isCorrect":true},{"text":"二份","isCorrect":false},{"text":"三份","isCorrect":false},{"text":"四份","isCorrect":false}]},{"origNum":"24","stem":"大型圖書館之空間規劃，下列何者為錯誤之措施？","tag":"","orig":"","options":[{"text":"線上公用目錄檢索終端機宜採集中配置","isCorrect":true},{"text":"閱覽組辦公室宜鄰近流通服務台","isCorrect":false},{"text":"閱覽區之動線以讀者之需求為考量","isCorrect":false},{"text":"技術服務空間之規劃應以圖書資料之處理流程為依據","isCorrect":false}]},{"origNum":"25","stem":"讀者使用圖書館需付出時間、金錢等實際成本，就大學圖書館而言，下列那些作法可減輕讀者的實際成本：①對大一新生主動發放借書證②借書證申請由本人至總館辦理③各分館可受理代借還書④續借須至圖書館親自辦理","tag":"","orig":"","options":[{"text":"①④","isCorrect":false},{"text":"③④","isCorrect":false},{"text":"①③","isCorrect":true},{"text":"②③","isCorrect":false}]}]},{"id":"y96","year":"96 年","meta":"｜圖書館管理概要｜測驗題代號 3403｜25 題","questions":[{"origNum":"1","stem":"我國公布的圖書館法規定圖書館如因館藏毀損滅失、喪失保存價值或不堪使用，每年在不超過館藏量的多少百分比內，圖書館得自行報廢？","tag":"","orig":"","options":[{"text":"3%","isCorrect":true},{"text":"5%","isCorrect":false},{"text":"7%","isCorrect":false},{"text":"9%","isCorrect":false}]},{"origNum":"2","stem":"臺灣第一個設立完整的圖書館學系，是那一所大學？","tag":"","orig":"","options":[{"text":"國立臺灣師範大學","isCorrect":false},{"text":"國立臺灣大學","isCorrect":true},{"text":"輔仁大學","isCorrect":false},{"text":"淡江大學","isCorrect":false}]},{"origNum":"3","stem":"請問四部分類法第一個類別是：","tag":"","orig":"","options":[{"text":"哲學類","isCorrect":false},{"text":"宗教類","isCorrect":false},{"text":"總類","isCorrect":false},{"text":"經部","isCorrect":true}]},{"origNum":"4","stem":"想查英國有那些期刊出版商，何者最為適合？","tag":"","orig":"","options":[{"text":"Ulrich’s International Periodical Directory","isCorrect":true},{"text":"LISA","isCorrect":false},{"text":"Poole Indexes","isCorrect":false},{"text":"Library Journal","isCorrect":false}]},{"origNum":"5","stem":"下列有關於參考服務的敘述，何者最為適宜？","tag":"","orig":"","options":[{"text":"編輯參考工具書屬於採編的工作，不屬於參考服務的工作","isCorrect":false},{"text":"參考館員可以利用特定資料，來解答讀者有關醫學與法律的問題","isCorrect":false},{"text":"大學圖書館參考館員可給予大學生適度的課業查尋資料的指導","isCorrect":true},{"text":"參考館員得代為計算有關數學與統計的資料","isCorrect":false}]},{"origNum":"6","stem":"期刊被引半衰期（cited half-life）是指：","tag":"","orig":"","options":[{"text":"期刊開始呈現破損之時","isCorrect":false},{"text":"期刊被淘汰之時間","isCorrect":false},{"text":"期刊被一半的使用者閱讀之時期","isCorrect":false},{"text":"期刊被引次數達全部被引次數的50%之時間","isCorrect":true}]},{"origNum":"7","stem":"第十五版英文版大英百科全書不包括：","tag":"","orig":"","options":[{"text":"Alphapaedia","isCorrect":true},{"text":"Propaedia","isCorrect":false},{"text":"Micropaedia","isCorrect":false},{"text":"Macropaedia","isCorrect":false}]},{"origNum":"8","stem":"將各書中原文摘錄、彙集，再依內容性質按類或韻排比，以供查檢事物典故之工具書，為：","tag":"","orig":"","options":[{"text":"百科全書","isCorrect":false},{"text":"辭典","isCorrect":false},{"text":"類書","isCorrect":true},{"text":"曆書","isCorrect":false}]},{"origNum":"9","stem":"書目答問的作者是：","tag":"","orig":"","options":[{"text":"袁世凱","isCorrect":false},{"text":"張之洞","isCorrect":true},{"text":"曾國藩","isCorrect":false},{"text":"紀昀","isCorrect":false}]},{"origNum":"10","stem":"就圖書館行銷而言，以下有關價格的敘述，何者是正確的？","tag":"","orig":"","options":[{"text":"由於圖書館是非營利事業，因此價格的概念不適用於圖書館","isCorrect":false},{"text":"圖書館服務沒有價格問題","isCorrect":false},{"text":"價格是指讀者為了使用圖書館服務而付出的成本","isCorrect":true},{"text":"圖書館服務皆為免費","isCorrect":false}]},{"origNum":"11","stem":"下列何者為我國的書目中心？","tag":"","orig":"","options":[{"text":"OCLC","isCorrect":false},{"text":"RLIN","isCorrect":false},{"text":"STICNet","isCorrect":false},{"text":"NBINet類 科 ：圖書資訊管理","isCorrect":true}]},{"origNum":"12","stem":"美國那一位學者有感於資訊科技進步，呼籲現代圖書館員要調整角色，從「圖書資料保管者」改為「網路圖書館員」與「知識工程師」？","tag":"","orig":"","options":[{"text":"F. Wilfrid Lancaster","isCorrect":true},{"text":"William A. Katz","isCorrect":false},{"text":"Michael Gorman","isCorrect":false},{"text":"Ruth A. Fraley","isCorrect":false}]},{"origNum":"13","stem":"影響我國公共圖書館發展的外在因素，下列之敘述何者不正確？","tag":"","orig":"","options":[{"text":"社會的文化價值觀","isCorrect":false},{"text":"政府的政策與措施","isCorrect":false},{"text":"圖書館員的資訊素養","isCorrect":true},{"text":"國家的經濟環境","isCorrect":false}]},{"origNum":"14","stem":"下列那一個定律指出少數核心期刊即可占期刊使用的相當比例，如超過一定的比例以後，將呈現一種報酬遞減的趨勢？","tag":"","orig":"","options":[{"text":"Bradford’s Law","isCorrect":true},{"text":"Galvin’s Law","isCorrect":false},{"text":"Dewey’s Law","isCorrect":false},{"text":"Allen’s Law","isCorrect":false}]},{"origNum":"15","stem":"根據民國91 年教育部公布之公共圖書館設立及營運基準，公共圖書館專業人員之員額不得少於全館總員額：","tag":"","orig":"","options":[{"text":"二分之一","isCorrect":false},{"text":"三分之一","isCorrect":true},{"text":"四分之一","isCorrect":false},{"text":"五分之一","isCorrect":false}]},{"origNum":"16","stem":"依照公共圖書館設立及營運基準，公共圖書館館舍面積，得依人口總數與館藏數量多寡決定之，其中直轄市立圖書館總館宜有多少平方公尺？","tag":"","orig":"","options":[{"text":"一萬平方公尺","isCorrect":false},{"text":"一萬五千平方公尺","isCorrect":false},{"text":"二萬平方公尺","isCorrect":true},{"text":"三萬平方公尺","isCorrect":false}]},{"origNum":"17","stem":"社區自然環境對圖書館建築的影響有那些？①建築型態 ②空調 ③照明 ④閱覽席位","tag":"","orig":"","options":[{"text":"①②③","isCorrect":true},{"text":"②③④","isCorrect":false},{"text":"①③④","isCorrect":false},{"text":"①②④","isCorrect":false}]},{"origNum":"18","stem":"圖書館一般成人用的閱覽座椅及閱覽桌離地多少公分較為適宜？","tag":"","orig":"","options":[{"text":"閱覽座椅離地35 公分、閱覽桌離地65 公分","isCorrect":false},{"text":"閱覽座椅離地45 公分、閱覽桌離地75 公分","isCorrect":true},{"text":"閱覽座椅離地50 公分、閱覽桌離地75 公分","isCorrect":false},{"text":"閱覽座椅離地45 公分、閱覽桌離地80 公分","isCorrect":false}]},{"origNum":"19","stem":"下列何者為官修編年體史料長編，專門記錄皇帝言行及國家大事與施政？","tag":"","orig":"","options":[{"text":"實錄","isCorrect":true},{"text":"類書","isCorrect":false},{"text":"會要","isCorrect":false},{"text":"皇覽","isCorrect":false}]},{"origNum":"20","stem":"下列何者均為灰色文獻？","tag":"","orig":"","options":[{"text":"專利報告、學位論文、專書","isCorrect":false},{"text":"期刊文獻、升等著作、技術報告","isCorrect":false},{"text":"會議文獻、學位論文、技術報告","isCorrect":true},{"text":"政府機關內部報告、專利報告、期刊文獻","isCorrect":false}]},{"origNum":"21","stem":"以「老人與」為檢索語，得到「老人與海」、「老人與社會」、「老人與小孩」的檢索結果，係應用下列何種指令所致？","tag":"","orig":"","options":[{"text":"交集（AND）","isCorrect":false},{"text":"聯集（OR）","isCorrect":false},{"text":"空集（NOT）","isCorrect":false},{"text":"切截（truncation）","isCorrect":true}]},{"origNum":"22","stem":"依民國92 年公布的高級中學圖書館設立及營運基準，高級中學圖書館的基本館藏量為多少冊（件）？","tag":"","orig":"","options":[{"text":"八千冊（件）","isCorrect":false},{"text":"一萬二千冊（件）","isCorrect":true},{"text":"一萬五千冊（件）","isCorrect":false},{"text":"二萬冊（件）","isCorrect":false}]},{"origNum":"23","stem":"Metadata 意指：","tag":"","orig":"","options":[{"text":"描述資訊之資訊","isCorrect":true},{"text":"數據資訊","isCorrect":false},{"text":"電子化的資訊","isCorrect":false},{"text":"未經整理的資訊","isCorrect":false}]},{"origNum":"24","stem":"下列有關電子書（e-book）的敘述，何者是正確的？","tag":"","orig":"","options":[{"text":"電子書不是紙本書，不在圖書館服務之內","isCorrect":false},{"text":"已經有圖書館開始提供電子書閱讀的服務","isCorrect":true},{"text":"目前國內尚無銷售電子書的書商","isCorrect":false},{"text":"電子書只能在網路上閱讀","isCorrect":false}]},{"origNum":"25","stem":"下列有關多媒體（multimedia）的敘述，何者是錯誤的？","tag":"","orig":"","options":[{"text":"是以電腦操控數位化的各種文字、聲像、圖畫的綜合體","isCorrect":false},{"text":"多媒體資訊可以在Internet 上交流","isCorrect":false},{"text":"不適合用在圖書館的資訊服務","isCorrect":true},{"text":"可以用WWW 瀏覽","isCorrect":false}]}]},{"id":"y95","year":"95 年","meta":"｜圖書館管理概要｜測驗題代號 3403｜25 題","questions":[{"origNum":"1","stem":"書商包括出版社、代理商與經銷商，在選擇書商時必須考慮一些重要原則，下列何者不是主要原則之一？","tag":"","orig":"","options":[{"text":"折扣","isCorrect":false},{"text":"規模","isCorrect":false},{"text":"距離","isCorrect":true},{"text":"服務","isCorrect":false}]},{"origNum":"2","stem":"下列圖書資料中，何者屬於「通常有一定刊期，號數連續不斷，預計無限期出版之連續性刊行之出版品」？","tag":"","orig":"","options":[{"text":"目錄","isCorrect":false},{"text":"叢書","isCorrect":false},{"text":"期刊","isCorrect":true},{"text":"指南","isCorrect":false}]},{"origNum":"3","stem":"下列那一種方法不屬於從質的方面來評鑑館藏？","tag":"","orig":"","options":[{"text":"書目核對法","isCorrect":false},{"text":"專家諮詢","isCorrect":false},{"text":"館藏成長率","isCorrect":true},{"text":"引用文獻分析法","isCorrect":false}]},{"origNum":"4","stem":"中國圖書分類法中，類號800 是什麼類？","tag":"","orig":"","options":[{"text":"自然科學類","isCorrect":false},{"text":"應用科學類","isCorrect":false},{"text":"語文類","isCorrect":true},{"text":"社會科學類","isCorrect":false}]},{"origNum":"5","stem":"美國國會圖書館分類法，依學科將人類知識分為多少大類？","tag":"","orig":"","options":[{"text":"26 大類","isCorrect":false},{"text":"21 大類","isCorrect":true},{"text":"18 大類","isCorrect":false},{"text":"10 大類","isCorrect":false}]},{"origNum":"6","stem":"「汽車安全駕駛」一書，應歸入何類？","tag":"","orig":"","options":[{"text":"應用科學","isCorrect":true},{"text":"社會科學","isCorrect":false},{"text":"自然科學","isCorrect":false},{"text":"總類","isCorrect":false}]},{"origNum":"7","stem":"下列何者最適宜作為釐清某一主題的核心觀念？","tag":"","orig":"","options":[{"text":"名錄","isCorrect":false},{"text":"書目","isCorrect":false},{"text":"年鑑","isCorrect":false},{"text":"百科全書","isCorrect":true}]},{"origNum":"8","stem":"中國目錄學淵源於：","tag":"","orig":"","options":[{"text":"七略別錄","isCorrect":true},{"text":"崇文總目","isCorrect":false},{"text":"漢書藝文志","isCorrect":false},{"text":"春秋","isCorrect":false}]},{"origNum":"9","stem":"有關於參考服務空間設計與設施配置，下列何者正確？","tag":"","orig":"","options":[{"text":"電腦檢索區與參考服務區應分開，甚至在不同樓層，以免相互干擾","isCorrect":false},{"text":"不宜採用旋轉式書架，以免降低服務效率","isCorrect":false},{"text":"參考櫃檯後面不宜布置書架","isCorrect":false},{"text":"參考櫃檯後面適宜布置微量的書架","isCorrect":true}]},{"origNum":"10","stem":"傳遞圖書館的專業形象常用的工具：①電視廣告 ②宣傳手冊 ③電玩 ④館訊","tag":"","orig":"","options":[{"text":"①③","isCorrect":false},{"text":"③④","isCorrect":false},{"text":"①②","isCorrect":false},{"text":"②④","isCorrect":true}]},{"origNum":"11","stem":"就圖書館經營而言，所謂外部行銷係指下列何者？","tag":"","orig":"","options":[{"text":"圖書館與使用者間所有的溝通","isCorrect":true},{"text":"在圖書館推銷外界廠商的產品","isCorrect":false},{"text":"館員在外界所有的行為","isCorrect":false},{"text":"圖書館對外的採購","isCorrect":false}]},{"origNum":"12","stem":"當圖書館館員表示壓力過大時，管理者的第一步應該是：","tag":"","orig":"","options":[{"text":"加薪","isCorrect":false},{"text":"訓斥該館員","isCorrect":false},{"text":"找出壓力的確切來源","isCorrect":true},{"text":"將此館員調離目前單位","isCorrect":false}]},{"origNum":"13","stem":"下列敘述，何者正確？①客製應用軟體（customized application software）是依特定需求規格為基礎而研發的軟體 ②客製應用軟體的成本花費通常比現成應用軟體高 ③現成應用軟體的成本花費通常比客製應用軟體高 ④現成應用軟體是不受智慧財產權保護的軟體","tag":"","orig":"","options":[{"text":"①②","isCorrect":true},{"text":"①③","isCorrect":false},{"text":"②③","isCorrect":false},{"text":"②④類 科： 圖書資訊管理","isCorrect":false}]},{"origNum":"14","stem":"專家系統的定義中，下列何者為非？","tag":"","orig":"","options":[{"text":"專家系統內必須含有某一特定領域的事實依據","isCorrect":false},{"text":"專家系統是全方位跨領域的大範圍人工智慧的電腦系統","isCorrect":true},{"text":"專家系統之典型功能是在某一特定領域幫使用者解決問題與找到答案","isCorrect":false},{"text":"專家系統具備某一特定領域的啟發引導式知識","isCorrect":false}]},{"origNum":"15","stem":"下列那一個法則與布拉福定律（Bradford’s Law）類似，同樣指出少數核心期刊即可滿足期刊使用的相當比例，超過前述比例後，將呈現報酬遞減的趨勢？","tag":"","orig":"","options":[{"text":"八十/二十 Law","isCorrect":true},{"text":"Galvin’s Law","isCorrect":false},{"text":"Dewey’s Law","isCorrect":false},{"text":"Allen’s Law","isCorrect":false}]},{"origNum":"16","stem":"限制字詞出現的順序之運算元為：","tag":"","orig":"","options":[{"text":"布林邏輯運算元","isCorrect":false},{"text":"鄰近運算元","isCorrect":true},{"text":"切截運算元","isCorrect":false},{"text":"限制運算元","isCorrect":false}]},{"origNum":"17","stem":"下列那一種媒體的資料儲存量最大？","tag":"","orig":"","options":[{"text":"DVD","isCorrect":true},{"text":"VCD","isCorrect":false},{"text":"CD-ROM","isCorrect":false},{"text":"CD-I","isCorrect":false}]},{"origNum":"18","stem":"MIDI 檔案是記錄多媒體中的那一部分？","tag":"","orig":"","options":[{"text":"動畫","isCorrect":false},{"text":"視訊","isCorrect":false},{"text":"聲音","isCorrect":true},{"text":"影像格式","isCorrect":false}]},{"origNum":"19","stem":"下列那一項是隨選視訊系統（VOD systems）的主要特色之一？","tag":"","orig":"","options":[{"text":"由使用者主導","isCorrect":true},{"text":"無須藉由電腦控制即可播放","isCorrect":false},{"text":"需由專人播放使用者指定的節目","isCorrect":false},{"text":"系統無須配置大量的儲存空間，因為VOD 非常省空間","isCorrect":false}]},{"origNum":"20","stem":"下列何者是圖書館統計的主要功能？","tag":"","orig":"","options":[{"text":"奠立保存文化的基礎","isCorrect":false},{"text":"反應圖書館管理現況","isCorrect":true},{"text":"作為教育讀者的條件","isCorrect":false},{"text":"提供休閒娛樂的訊息","isCorrect":false}]},{"origNum":"21","stem":"圖書館組織設計中，有一種組織結構，一方面保有功能式結構，一方面，把圖書館中的館員按工作或作業的需要分成若干方案，或依產品、小組由一位組長負責，小組在執行任務時得接受一些依功能的部門人員指導與協助，此種組織結構為下列何者？","tag":"","orig":"","options":[{"text":"分散式組織","isCorrect":false},{"text":"矩陣式組織","isCorrect":true},{"text":"金字塔組織","isCorrect":false},{"text":"對角線組織","isCorrect":false}]},{"origNum":"22","stem":"根據某次公共圖書館對讀者使用調查顯示，高涉入讀者（使用查詢資料庫、館際合作）約占所有使用者的百分之三，中涉入讀者（借閱圖書、影印資料）約占百分之十九，低涉入讀者（自修、看報紙）占百分之七十八。根據此結果，圖書館採取下列那些作法較為正確？","tag":"","orig":"","options":[{"text":"限制低涉入讀者進館人數","isCorrect":false},{"text":"使用資料庫與館際合作讀者稀少，為節省經費人力應裁併此兩項服務","isCorrect":false},{"text":"中涉入讀者只有百分之十九，表示館藏利用欠佳，應裁撤書架","isCorrect":false},{"text":"加強圖書館利用教育與行銷策略，提升讀者利用層次","isCorrect":true}]},{"origNum":"23","stem":"數位圖書館之特性，下列何者為非？","tag":"","orig":"","options":[{"text":"提供電子化資訊","isCorrect":false},{"text":"可由任何地方蒐尋資訊","isCorrect":false},{"text":"可提供二十四小時服務","isCorrect":false},{"text":"沒有版權問題，可以完全免費地獲取資料","isCorrect":true}]},{"origNum":"24","stem":"下列有關資訊商品化的敘述，何者是錯誤的？","tag":"","orig":"","options":[{"text":"資訊商品化使資訊富有與資訊貧窮兩個階級的界線更明顯","isCorrect":false},{"text":"加強公共資訊系統有助於克服資訊商品化的危機","isCorrect":false},{"text":"公共圖書館的服務目標「所有人皆能平等檢索全國的資訊資源」受到資訊商品化的挑戰","isCorrect":false},{"text":"資訊商品化有助於社會大眾對於資訊的平等使用","isCorrect":true}]},{"origNum":"25","stem":"中國圖書館學會在民國八十九年發表《圖書館事業發展白皮書》，提出我國圖書館事業發展的四個策略，分別為：","tag":"","orig":"","options":[{"text":"政策面、資源面、經營面、專業面","isCorrect":true},{"text":"政策面、經營面、實務面、專業面","isCorrect":false},{"text":"政策面、教育面、經營面、專業面","isCorrect":false},{"text":"政策面、教育面、經濟面、專業面","isCorrect":false}]}]}]/*__BANK_END__*/;
+  </script>
+
+  <script>
+    (function () {
+      // Capture clean HTML template BEFORE any dynamic DOM rendering for offline export
+      const CLEAN_TEMPLATE_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const STORAGE_KEY = 'lis_quiz_bank_v1';
+      const OPTION_LABELS = ['(A)', '(B)', '(C)', '(D)', '(E)', '(F)'];
+
+      // App State
+      let bank = [];
+      let currentExamId = null;
+      let activeQuestions = []; // Shuffled questions for current session
+      let userAnswers = {};     // { displayIdx: selectedOptionIdx }
+      let isSubmitted = false;
+      let isWrongPracticeMode = false;
+      let reviewFilter = 'wrong'; // 'wrong' | 'all'
+      let timerInterval = null;
+      let elapsedSeconds = 0;
+
+      // DOM Elements
+      const els = {
+        headerSubtitle: document.getElementById('header-subtitle'),
+        fileInput: document.getElementById('file-input'),
+        btnImport: document.getElementById('btn-import'),
+        btnBannerImport: document.getElementById('btn-banner-import'),
+        btnExport: document.getElementById('btn-export'),
+        btnResetBank: document.getElementById('btn-reset-bank'),
+        yearSelect: document.getElementById('year-select'),
+        yearPills: document.getElementById('year-pills'),
+        examMeta: document.getElementById('exam-meta'),
+        timerDisplay: document.getElementById('timer-display'),
+        progressText: document.getElementById('progress-text'),
+        progressBar: document.getElementById('progress-bar'),
+        importBanner: document.getElementById('import-banner'),
+        resultSummary: document.getElementById('result-summary'),
+        resultModeBadge: document.getElementById('result-mode-badge'),
+        resultTitle: document.getElementById('result-title'),
+        resultScore: document.getElementById('result-score'),
+        resultCorrect: document.getElementById('result-correct'),
+        resultAccuracy: document.getElementById('result-accuracy'),
+        resultTime: document.getElementById('result-time'),
+        tabWrong: document.getElementById('tab-wrong'),
+        tabAll: document.getElementById('tab-all'),
+        btnRetryWrong: document.getElementById('btn-retry-wrong'),
+        btnRetryAll: document.getElementById('btn-retry-all'),
+        quizControls: document.getElementById('quiz-controls'),
+        practiceWrongBadge: document.getElementById('practice-wrong-badge'),
+        btnToggleNav: document.getElementById('btn-toggle-nav'),
+        btnReshuffle: document.getElementById('btn-reshuffle'),
+        questionNavPanel: document.getElementById('question-nav-panel'),
+        questionNavGrid: document.getElementById('question-nav-grid'),
+        btnJumpUnanswered: document.getElementById('btn-jump-unanswered'),
+        questionsContainer: document.getElementById('questions-container'),
+        perfectBanner: document.getElementById('perfect-banner'),
+        submitBar: document.getElementById('submit-bar'),
+        btnSubmit: document.getElementById('btn-submit'),
+        modalOverlay: document.getElementById('modal-overlay'),
+        modalTitle: document.getElementById('modal-title'),
+        modalMessage: document.getElementById('modal-message'),
+        modalActions: document.getElementById('modal-actions'),
+        toast: document.getElementById('toast'),
+        toastText: document.getElementById('toast-text')
+      };
+
+      // --- Utility Functions ---
+
+      function shuffleArray(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function formatTime(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, '0');
+        const s = String(sec % 60).padStart(2, '0');
+        return `${m}:${s}`;
+      }
+
+      let toastTimeout = null;
+      function showToast(msg) {
+        els.toastText.textContent = msg;
+        els.toast.classList.remove('opacity-0', 'translate-y-2');
+        els.toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          els.toast.classList.add('opacity-0', 'translate-y-2');
+          els.toast.classList.remove('opacity-100', 'translate-y-0');
+        }, 3000);
+      }
+
+      function showModal(title, message, buttons) {
+        els.modalTitle.textContent = title;
+        els.modalMessage.innerHTML = message;
+        els.modalActions.innerHTML = '';
+        buttons.forEach(btn => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = btn.label;
+          b.className = btn.className || 'px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer';
+          b.addEventListener('click', () => {
+            closeModal();
+            if (btn.onClick) btn.onClick();
+          });
+          els.modalActions.appendChild(b);
+        });
+        els.modalOverlay.classList.remove('hidden');
+      }
+
+      function closeModal() {
+        els.modalOverlay.classList.add('hidden');
+      }
+
+      // --- Timer ---
+
+      function startTimer() {
+        stopTimer();
+        elapsedSeconds = 0;
+        els.timerDisplay.textContent = '00:00';
+        timerInterval = setInterval(() => {
+          elapsedSeconds++;
+          els.timerDisplay.textContent = formatTime(elapsedSeconds);
+        }, 1000);
+      }
+
+      function stopTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+      }
+
+      // --- Bank Loading & Parsing ---
+
+      function loadBank() {
+        const embedded = Array.isArray(window.__EMBEDDED_BANK__) ? window.__EMBEDDED_BANK__ : [];
+        let stored = null;
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length > 0) stored = parsed;
+          }
+        } catch (e) {
+          console.warn('無法讀取 localStorage:', e);
+        }
+
+        // Prefer whichever has more years (or stored if user imported)
+        if (stored && stored.length >= embedded.length) {
+          bank = stored;
+          els.btnResetBank.classList.remove('hidden');
+        } else {
+          bank = embedded;
+          els.btnResetBank.classList.add('hidden');
+        }
+
+        updateBankUI();
+      }
+
+      function parseSourceHTML(htmlString) {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(htmlString, 'text/html');
+        const sections = Array.from(doc.querySelectorAll('section.yr'));
+        if (sections.length === 0) {
+          throw new Error('找不到 <section class="yr"> 考卷區塊，請確認上傳的是「館藏發展_圖書資訊學_選擇題總整理.html」。');
+        }
+
+        const parsedBank = [];
+        sections.forEach((sec, idx) => {
+          const id = sec.id || ('yr_' + idx);
+          const yearEl = sec.querySelector('h2 .y');
+          const metaEl = sec.querySelector('h2 .meta');
+          const year = yearEl ? yearEl.textContent.trim() : `考卷 ${idx + 1}`;
+          const meta = metaEl ? metaEl.textContent.trim() : '';
+
+          const qEls = Array.from(sec.querySelectorAll('.q'));
+          const questions = [];
+
+          qEls.forEach((qEl, qIdx) => {
+            const stEl = qEl.querySelector('.st');
+            if (!stEl) return;
+
+            const stClone = stEl.cloneNode(true);
+            const qnEl = stClone.querySelector('.qn');
+            const tagEl = stClone.querySelector('.tag');
+            const origEl = stClone.querySelector('.orig');
+
+            const origNum = qnEl ? qnEl.textContent.replace(/[.．\s]/g, '').trim() : String(qIdx + 1);
+            const tag = tagEl ? tagEl.textContent.trim() : '';
+            const orig = origEl ? origEl.textContent.trim() : '';
+
+            if (qnEl) qnEl.remove();
+            if (tagEl) tagEl.remove();
+            if (origEl) origEl.remove();
+
+            const stem = stClone.innerHTML.trim();
+
+            const opEls = Array.from(qEl.querySelectorAll('.ops .op'));
+            const options = opEls.map(opEl => {
+              const isCorrect = opEl.classList.contains('ans');
+              const opClone = opEl.cloneNode(true);
+              const olEl = opClone.querySelector('b.ol');
+              if (olEl) olEl.remove();
+              return {
+                text: opClone.innerHTML.trim(),
+                isCorrect: isCorrect
+              };
+            });
+
+            if (stem && options.length > 0) {
+              questions.push({ origNum, stem, tag, orig, options });
+            }
+          });
+
+          if (questions.length > 0) {
+            parsedBank.push({ id, year, meta, questions });
+          }
+        });
+
+        if (parsedBank.length === 0) {
+          throw new Error('解析失敗：未在檔案中找到任何有效題目。');
+        }
+        return parsedBank;
+      }
+
+      function handleFileImport(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          try {
+            const parsed = parseSourceHTML(e.target.result);
+            bank = parsed;
+            const totalQ = bank.reduce((acc, item) => acc + item.questions.length, 0);
+            try {
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(bank));
+              els.btnResetBank.classList.remove('hidden');
+            } catch (err) {
+              console.warn('localStorage 空間不足，僅於本次工作階段載入:', err);
+            }
+            updateBankUI();
+            startExam(bank[0].id);
+            showToast(`成功匯入 ${bank.length} 份考卷，共 ${totalQ} 題！`);
+          } catch (err) {
+            showModal('匯入失敗', err.message, [{ label: '我知道了' }]);
+          }
+        };
+        reader.readAsText(file, 'utf-8');
+      }
+
+      function exportStandaloneHTML() {
+        try {
+          const jsonStr = JSON.stringify(bank);
+          // 避免 JSON 內容中的結束標籤提早中斷 HTML 腳本區塊
+          const safeJson = jsonStr.replace(new RegExp('<' + '/script', 'gi'), '<' + '\\/script');
+          const markerRegex = /\/\*__BANK_START__\*\/[\s\S]*?\/\*__BANK_END__\*\//;
+          if (!markerRegex.test(CLEAN_TEMPLATE_HTML)) {
+            throw new Error('找不到內嵌資料標記，無法封裝。');
+          }
+          const exported = CLEAN_TEMPLATE_HTML.replace(
+            markerRegex,
+            '/*__BANK_START__*/' + safeJson + '/*__BANK_END__*/'
+          );
+          const blob = new Blob([exported], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `館藏發展_考古題作答遊戲_全${bank.length}年份.html`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          showToast('已開始下載獨立離線 HTML 遊戲檔！');
+        } catch (err) {
+          showModal('匯出失敗', err.message, [{ label: '確定' }]);
+        }
+      }
+
+      // --- UI Rendering ---
+
+      function updateBankUI() {
+        const totalQ = bank.reduce((sum, y) => sum + y.questions.length, 0);
+        els.headerSubtitle.textContent = `已載入 ${bank.length} 份考卷｜共 ${totalQ} 題`;
+
+        // Show import banner if only 1 year is loaded; show export button if > 1 year
+        if (bank.length <= 1) {
+          els.importBanner.classList.remove('hidden');
+          els.btnExport.classList.add('hidden');
+        } else {
+          els.importBanner.classList.add('hidden');
+          els.btnExport.classList.remove('hidden');
+        }
+
+        // Render Year Select & Pills
+        els.yearSelect.innerHTML = '';
+        els.yearPills.innerHTML = '';
+
+        bank.forEach(item => {
+          const opt = document.createElement('option');
+          opt.value = item.id;
+          opt.textContent = `${item.year}（${item.questions.length} 題）`;
+          els.yearSelect.appendChild(opt);
+
+          const pill = document.createElement('button');
+          pill.type = 'button';
+          pill.dataset.id = item.id;
+          pill.textContent = item.year.replace(/\s*年$/, '');
+          pill.className = 'year-pill shrink-0 px-2.5 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer';
+          pill.addEventListener('click', () => {
+            if (item.id === currentExamId && !isSubmitted && Object.keys(userAnswers).length > 0) {
+              return;
+            }
+            confirmSwitchExam(item.id);
+          });
+          els.yearPills.appendChild(pill);
+        });
+      }
+
+      function highlightActiveYear() {
+        els.yearSelect.value = currentExamId;
+        const pills = els.yearPills.querySelectorAll('.year-pill');
+        pills.forEach(p => {
+          if (p.dataset.id === currentExamId) {
+            p.className = 'year-pill shrink-0 px-2.5 py-1 rounded-lg text-xs font-bold border bg-indigo-600 text-white border-indigo-600 shadow-xs transition cursor-pointer';
+          } else {
+            p.className = 'year-pill shrink-0 px-2.5 py-1 rounded-lg text-xs font-semibold border bg-white text-slate-600 border-slate-200 hover:border-indigo-300 hover:text-indigo-600 transition cursor-pointer';
+          }
+        });
+      }
+
+      function confirmSwitchExam(targetId) {
+        if (!isSubmitted && Object.keys(userAnswers).length > 0) {
+          showModal(
+            '切換考卷確認',
+            '你目前的作答尚未交卷，切換年份將會重新洗牌並清空目前進度，確定要切換嗎？',
+            [
+              { label: '取消', onClick: () => { els.yearSelect.value = currentExamId; } },
+              {
+                label: '確定切換',
+                className: 'px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer',
+                onClick: () => startExam(targetId)
+              }
+            ]
+          );
+        } else {
+          startExam(targetId);
+        }
+      }
+
+      function startExam(examId, customQuestions = null) {
+        const exam = bank.find(b => b.id === examId) || bank[0];
+        if (!exam) return;
+
+        currentExamId = exam.id;
+        isSubmitted = false;
+        isWrongPracticeMode = Boolean(customQuestions);
+        userAnswers = {};
+
+        const sourceList = customQuestions || exam.questions;
+        // Fisher-Yates shuffle questions AND each question's options
+        activeQuestions = shuffleArray(sourceList).map(q => ({
+          origNum: q.origNum,
+          stem: q.stem,
+          tag: q.tag,
+          orig: q.orig,
+          options: shuffleArray(q.options)
+        }));
+
+        highlightActiveYear();
+        els.examMeta.textContent = isWrongPracticeMode
+          ? `${exam.year}｜錯題重練（共 ${activeQuestions.length} 題）`
+          : `${exam.year}｜${exam.meta || ('共 ' + activeQuestions.length + ' 題')}`;
+
+        els.resultSummary.classList.add('hidden');
+        els.perfectBanner.classList.add('hidden');
+        els.quizControls.classList.remove('hidden');
+        els.submitBar.classList.remove('hidden');
+        els.questionNavPanel.classList.add('hidden');
+        els.practiceWrongBadge.classList.toggle('hidden', !isWrongPracticeMode);
+
+        updateProgress();
+        renderQuestions();
+        renderNavGrid();
+        startTimer();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function updateProgress() {
+        const total = activeQuestions.length;
+        const answered = Object.keys(userAnswers).length;
+        const pct = total > 0 ? Math.round((answered / total) * 100) : 0;
+        els.progressText.textContent = `已作答 ${answered} / ${total} 題`;
+        els.progressBar.style.width = `${pct}%`;
+      }
+
+      function renderNavGrid() {
+        els.questionNavGrid.innerHTML = '';
+        activeQuestions.forEach((_, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = idx + 1;
+          const isAns = userAnswers[idx] !== undefined;
+          btn.className = isAns
+            ? 'h-8 rounded-lg text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer'
+            : 'h-8 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 border border-slate-200 hover:border-indigo-400 transition cursor-pointer';
+          btn.addEventListener('click', () => {
+            const card = document.getElementById(`q-card-${idx}`);
+            if (card) {
+              card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+          });
+          els.questionNavGrid.appendChild(btn);
+        });
+      }
+
+      function isQuestionCorrect(idx) {
+        const sel = userAnswers[idx];
+        if (sel === undefined) return false;
+        const opt = activeQuestions[idx].options[sel];
+        return Boolean(opt && opt.isCorrect);
+      }
+
+      function renderQuestions() {
+        els.questionsContainer.innerHTML = '';
+        let renderedCount = 0;
+
+        activeQuestions.forEach((q, idx) => {
+          const correct = isSubmitted ? isQuestionCorrect(idx) : false;
+
+          if (isSubmitted && reviewFilter === 'wrong' && correct) {
+            return;
+          }
+          renderedCount++;
+
+          const card = document.createElement('article');
+          card.id = `q-card-${idx}`;
+          card.className = 'bg-white rounded-2xl border p-4 sm:p-5 shadow-sm fade-in ' + (
+            !isSubmitted
+              ? 'border-slate-200'
+              : (correct ? 'border-emerald-300 ring-1 ring-emerald-100' : 'border-rose-300 ring-1 ring-rose-100')
+          );
+
+          // Card Header
+          const header = document.createElement('div');
+          header.className = 'flex flex-wrap items-center justify-between gap-2 mb-2.5';
+
+          const leftMeta = document.createElement('div');
+          leftMeta.className = 'flex flex-wrap items-center gap-2';
+
+          const numBadge = document.createElement('span');
+          numBadge.className = 'inline-flex items-center px-2.5 py-0.5 rounded-lg text-xs font-bold ' + (
+            !isSubmitted
+              ? 'bg-slate-800 text-white'
+              : (correct ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white')
+          );
+          numBadge.textContent = `第 ${idx + 1} 題`;
+          leftMeta.appendChild(numBadge);
+
+          if (isSubmitted) {
+            const origBadge = document.createElement('span');
+            origBadge.className = 'text-xs font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md';
+            origBadge.textContent = `原卷第 ${q.origNum} 題`;
+            leftMeta.appendChild(origBadge);
+
+            if (q.tag) {
+              const tagBadge = document.createElement('span');
+              tagBadge.className = 'text-xs font-bold text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded-md';
+              tagBadge.textContent = q.tag + (q.orig ? ` ${q.orig}` : '');
+              leftMeta.appendChild(tagBadge);
+            }
+          }
+
+          header.appendChild(leftMeta);
+
+          if (isSubmitted) {
+            const statusBadge = document.createElement('span');
+            statusBadge.className = 'text-xs font-bold ' + (correct ? 'text-emerald-600' : 'text-rose-600');
+            if (correct) {
+              statusBadge.textContent = '✓ 答對';
+            } else if (userAnswers[idx] === undefined) {
+              statusBadge.textContent = '✗ 未作答';
+            } else {
+              statusBadge.textContent = '✗ 答錯';
+            }
+            header.appendChild(statusBadge);
+          }
+
+          card.appendChild(header);
+
+          // Stem
+          const stemDiv = document.createElement('div');
+          stemDiv.className = 'text-sm sm:text-base font-medium text-slate-800 leading-relaxed mb-3.5';
+          stemDiv.innerHTML = q.stem;
+          card.appendChild(stemDiv);
+
+          // Options
+          const opsWrap = document.createElement('div');
+          opsWrap.className = 'space-y-2';
+
+          q.options.forEach((op, opIdx) => {
+            const isSelected = userAnswers[idx] === opIdx;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.disabled = isSubmitted;
+
+            let cardCls = 'option-card w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border text-sm sm:text-[15px] leading-snug flex items-start justify-between gap-3 ';
+            let badgeHtml = '';
+
+            if (!isSubmitted) {
+              cardCls += isSelected
+                ? 'bg-indigo-50 border-indigo-500 ring-2 ring-indigo-500/20 text-indigo-950 font-medium cursor-pointer'
+                : 'bg-slate-50/70 border-slate-200 hover:bg-indigo-50/40 hover:border-indigo-300 text-slate-700 cursor-pointer';
+            } else {
+              if (op.isCorrect) {
+                cardCls += 'bg-emerald-50 border-emerald-400 text-emerald-950 font-semibold';
+                badgeHtml = isSelected
+                  ? '<span class="shrink-0 text-xs font-bold px-2 py-0.5 rounded-md bg-emerald-600 text-white">✓ 你的作答（正確）</span>'
+                  : '<span class="shrink-0 text-xs font-bold px-2 py-0.5 rounded-md bg-amber-300 text-slate-900">✓ 正確答案</span>';
+              } else if (isSelected && !op.isCorrect) {
+                cardCls += 'bg-rose-50 border-rose-400 text-rose-950 font-medium';
+                badgeHtml = '<span class="shrink-0 text-xs font-bold px-2 py-0.5 rounded-md bg-rose-600 text-white">✗ 你的作答</span>';
+              } else {
+                cardCls += 'bg-white border-slate-200/80 text-slate-500';
+              }
+            }
+
+            btn.className = cardCls;
+
+            const leftContent = document.createElement('div');
+            leftContent.className = 'flex items-start gap-2';
+            const labelSpan = document.createElement('span');
+            labelSpan.className = 'font-bold shrink-0 ' + (!isSubmitted && isSelected ? 'text-indigo-700' : '');
+            labelSpan.textContent = OPTION_LABELS[opIdx] || `(${opIdx + 1})`;
+
+            const textSpan = document.createElement('span');
+            textSpan.innerHTML = op.text;
+
+            leftContent.appendChild(labelSpan);
+            leftContent.appendChild(textSpan);
+            btn.appendChild(leftContent);
+
+            if (badgeHtml) {
+              const rightWrap = document.createElement('div');
+              rightWrap.innerHTML = badgeHtml;
+              btn.appendChild(rightWrap.firstElementChild);
+            }
+
+            if (!isSubmitted) {
+              btn.addEventListener('click', () => {
+                userAnswers[idx] = opIdx;
+                updateProgress();
+                renderNavGrid();
+                // Update visual state of options within this card without full re-render
+                const siblings = opsWrap.querySelectorAll('button');
+                siblings.forEach((sib, sIdx) => {
+                  const sel = sIdx === opIdx;
+                  sib.className = 'option-card w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border text-sm sm:text-[15px] leading-snug flex items-start justify-between gap-3 ' + (
+                    sel
+                      ? 'bg-indigo-50 border-indigo-500 ring-2 ring-indigo-500/20 text-indigo-950 font-medium cursor-pointer'
+                      : 'bg-slate-50/70 border-slate-200 hover:bg-indigo-50/40 hover:border-indigo-300 text-slate-700 cursor-pointer'
+                  );
+                });
+              });
+            }
+
+            opsWrap.appendChild(btn);
+          });
+
+          card.appendChild(opsWrap);
+          els.questionsContainer.appendChild(card);
+        });
+
+        if (isSubmitted && reviewFilter === 'wrong' && renderedCount === 0) {
+          els.perfectBanner.classList.remove('hidden');
+        } else {
+          els.perfectBanner.classList.add('hidden');
+        }
+      }
+
+      // --- Submission & Scoring ---
+
+      function handleSubmitClick() {
+        const unanswered = [];
+        activeQuestions.forEach((_, idx) => {
+          if (userAnswers[idx] === undefined) unanswered.push(idx + 1);
+        });
+
+        if (unanswered.length > 0) {
+          const preview = unanswered.slice(0, 10).join('、') + (unanswered.length > 10 ? ` 等共 ${unanswered.length} 題` : '');
+          showModal(
+            '尚有未作答題目',
+            `你還有 <strong>${unanswered.length} 題</strong> 尚未作答（第 ${preview} 題）。確定要直接交卷嗎？`,
+            [
+              {
+                label: '跳至第一題未作答',
+                className: 'px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer',
+                onClick: () => {
+                  const card = document.getElementById(`q-card-${unanswered[0] - 1}`);
+                  if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+              },
+              {
+                label: '直接交卷',
+                className: 'px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer',
+                onClick: finalizeSubmission
+              }
+            ]
+          );
+        } else {
+          finalizeSubmission();
+        }
+      }
+
+      function finalizeSubmission() {
+        stopTimer();
+        isSubmitted = true;
+
+        const total = activeQuestions.length;
+        let correctCount = 0;
+        const wrongQuestions = [];
+
+        activeQuestions.forEach((q, idx) => {
+          if (isQuestionCorrect(idx)) {
+            correctCount++;
+          } else {
+            wrongQuestions.push(q);
+          }
+        });
+
+        const rawScore = total > 0 ? (correctCount / total) * 100 : 0;
+        const displayScore = Number.isInteger(rawScore) ? rawScore : Math.round(rawScore * 10) / 10;
+        const accuracy = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+
+        const exam = bank.find(b => b.id === currentExamId);
+        els.resultModeBadge.textContent = isWrongPracticeMode ? '錯題重練完成' : '測驗完成';
+        els.resultTitle.textContent = `${exam ? exam.year : ''} 成績報告`;
+        els.resultScore.textContent = `${displayScore} 分`;
+        els.resultCorrect.textContent = `${correctCount} / ${total}`;
+        els.resultAccuracy.textContent = `${accuracy}%`;
+        els.resultTime.textContent = formatTime(elapsedSeconds);
+
+        els.tabWrong.textContent = `只看錯題 (${wrongQuestions.length} 題)`;
+        els.tabAll.textContent = `檢視全部題目 (${total} 題)`;
+
+        if (wrongQuestions.length > 0) {
+          els.btnRetryWrong.classList.remove('hidden');
+          reviewFilter = 'wrong';
+        } else {
+          els.btnRetryWrong.classList.add('hidden');
+          reviewFilter = 'all';
+        }
+
+        els.quizControls.classList.add('hidden');
+        els.questionNavPanel.classList.add('hidden');
+        els.submitBar.classList.add('hidden');
+        els.resultSummary.classList.remove('hidden');
+
+        updateReviewTabsUI();
+        renderQuestions();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function updateReviewTabsUI() {
+        const activeCls = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-white text-indigo-700 shadow-xs transition cursor-pointer';
+        const idleCls = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-800 transition cursor-pointer';
+        els.tabWrong.className = reviewFilter === 'wrong' ? activeCls : idleCls;
+        els.tabAll.className = reviewFilter === 'all' ? activeCls : idleCls;
+      }
+
+      // --- Event Listeners ---
+
+      els.btnImport.addEventListener('click', () => els.fileInput.click());
+      els.btnBannerImport.addEventListener('click', () => els.fileInput.click());
+      els.fileInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files[0]) {
+          handleFileImport(e.target.files[0]);
+          e.target.value = '';
+        }
+      });
+
+      els.btnExport.addEventListener('click', exportStandaloneHTML);
+
+      els.btnResetBank.addEventListener('click', () => {
+        showModal(
+          '重設題庫',
+          '確定要清除瀏覽器中暫存的匯入題庫，恢復為初始內建題庫嗎？',
+          [
+            { label: '取消' },
+            {
+              label: '確定重設',
+              className: 'px-4 py-2 rounded-xl text-sm font-semibold bg-rose-600 text-white hover:bg-rose-700 transition cursor-pointer',
+              onClick: () => {
+                localStorage.removeItem(STORAGE_KEY);
+                loadBank();
+                startExam(bank[0].id);
+                showToast('已恢復為初始題庫');
+              }
+            }
+          ]
+        );
+      });
+
+      els.yearSelect.addEventListener('change', (e) => {
+        confirmSwitchExam(e.target.value);
+      });
+
+      els.btnToggleNav.addEventListener('click', () => {
+        els.questionNavPanel.classList.toggle('hidden');
+      });
+
+      els.btnJumpUnanswered.addEventListener('click', () => {
+        const idx = activeQuestions.findIndex((_, i) => userAnswers[i] === undefined);
+        if (idx >= 0) {
+          const card = document.getElementById(`q-card-${idx}`);
+          if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          showToast('所有題目都已作答完成！');
+        }
+      });
+
+      els.btnReshuffle.addEventListener('click', () => {
+        if (Object.keys(userAnswers).length > 0) {
+          showModal(
+            '重新洗牌確認',
+            '重新洗牌將會清空目前的作答進度，確定要重新開始嗎？',
+            [
+              { label: '取消' },
+              {
+                label: '重新洗牌',
+                className: 'px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer',
+                onClick: () => startExam(currentExamId, isWrongPracticeMode ? activeQuestions : null)
+              }
+            ]
+          );
+        } else {
+          startExam(currentExamId, isWrongPracticeMode ? activeQuestions : null);
+          showToast('已重新洗牌題目與選項！');
+        }
+      });
+
+      els.btnSubmit.addEventListener('click', handleSubmitClick);
+
+      els.tabWrong.addEventListener('click', () => {
+        reviewFilter = 'wrong';
+        updateReviewTabsUI();
+        renderQuestions();
+      });
+
+      els.tabAll.addEventListener('click', () => {
+        reviewFilter = 'all';
+        updateReviewTabsUI();
+        renderQuestions();
+      });
+
+      els.btnRetryAll.addEventListener('click', () => {
+        startExam(currentExamId);
+        showToast('已重新洗牌本年份考卷！');
+      });
+
+      els.btnRetryWrong.addEventListener('click', () => {
+        const wrongQs = activeQuestions.filter((_, idx) => !isQuestionCorrect(idx));
+        if (wrongQs.length > 0) {
+          startExam(currentExamId, wrongQs);
+          showToast(`已進入錯題重練（共 ${wrongQs.length} 題，已重新洗牌）`);
+        }
+      });
+
+      // Drag & Drop HTML file anywhere on page
+      let dragCounter = 0;
+      window.addEventListener('dragenter', (e) => {
+        e.preventDefault();
+        dragCounter++;
+        document.body.classList.add('drop-active');
+      });
+      window.addEventListener('dragover', (e) => {
+        e.preventDefault();
+      });
+      window.addEventListener('dragleave', (e) => {
+        e.preventDefault();
+        dragCounter--;
+        if (dragCounter <= 0) {
+          dragCounter = 0;
+          document.body.classList.remove('drop-active');
+        }
+      });
+      window.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dragCounter = 0;
+        document.body.classList.remove('drop-active');
+        if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+          handleFileImport(e.dataTransfer.files[0]);
+        }
+      });
+
+      // Close modal on backdrop click
+      els.modalOverlay.addEventListener('click', (e) => {
+        if (e.target === els.modalOverlay) closeModal();
+      });
+
+      // Initialize
+      loadBank();
+      if (bank.length > 0) {
+        startExam(bank[0].id);
+      }
+    })();
+  </script></body></html>
